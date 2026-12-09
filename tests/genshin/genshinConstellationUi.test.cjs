@@ -1,8 +1,12 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
 const {
     createBrowserScriptHarness,
-    loadCalcData
+    loadCalcData,
+    repositoryRoot
 } = require("./helpers/browserScriptHarness.cjs");
 const {
     createScenarioHarness,
@@ -103,25 +107,41 @@ test("Linnea C2 labels both scopes and displays their separate amounts", () => {
     assert.match(detail, /100万トンハンマーの会心ダメージ/);
 });
 
-test("Skirk C6 renderer outputs the description and shared input only once", () => {
-    const elements = { genshinJsonConditionCards: { innerHTML: "" } };
-    const harness = createBrowserScriptHarness([
-        "games/js/genshinModifierAnalyzer.js",
-        "games/js/genshinCalcConditions.js",
-        "games/js/genshinCalcEngine.js",
-        "games/js/genshinCalcRenderer.js"
-    ], elements);
-    const calcData = loadCalcData();
+test("Skirk C6 renderer outputs the description and shared input only once", async () => {
+    const { sandbox, elements } = createScenarioHarness();
+    sandbox.console = { ...console, info() {} };
+    sandbox.fetch = async (url) => {
+        const file = path.join(repositoryRoot, url);
+        return { ok: fs.existsSync(file), status: 404, json: async () => JSON.parse(fs.readFileSync(file, "utf8")) };
+    };
+    for (const script of ["genshinIdResolver.js", "genshinDataContract.js", "genshinCalcData.js", "genshinCalcRenderer.js"]) {
+        const filename = path.join(repositoryRoot, "games/js", script);
+        vm.runInContext(fs.readFileSync(filename, "utf8"), sandbox, { filename });
+    }
+    await sandbox.GenshinIdResolver.ready;
     prepareScenarioInputs(elements, { characterId: "10000114", constellation: 6 });
     elements.genshinJsonConditionCards = { innerHTML: "" };
-    const context = harness.sandbox.GenshinCalcEngine.buildCharacterCalcContext();
-    const state = harness.sandbox.GenshinCalcConditions.conditionPanelState(context, calcData);
-    harness.sandbox.GenshinCalcRenderer.renderConditionCards(state, context);
+
+    await sandbox.GenshinCalcRenderer.prepareConditions();
+
     const html = elements.genshinJsonConditionCards.innerHTML;
     assert.equal((html.match(/data-constellation-level="C6"/g) || []).length, 1);
-    assert.equal((html.match(/極悪技・斬の現在層数/g) || []).length, 1);
-    assert.equal((html.match(/元素爆発極悪技・滅を発動時/g) || []).length, 1);
+    const c6 = html.match(/<article[^>]*data-constellation-level="C6"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+    assert.ok(c6, "C6 section is rendered");
+    assert.match(c6, /<h5>至源<\/h5>/);
+    assert.equal((c6.match(/data-genshin-resource-key=/g) || []).length, 1);
+    assert.equal((c6.match(/極悪技・斬の現在層数/g) || []).length, 1);
+    assert.match(c6, /入力範囲は0～3層です/);
+    assert.match(c6, /元素爆発の追加ダメージでは入力した層をすべて消費/);
+    assert.match(c6, /通常攻撃の追加ダメージでは1層消費/);
+    assert.match(c6, /被弾時の反撃では1層消費/);
+    const descriptions = [...c6.matchAll(/<p class="genshin-original-text">([\s\S]*?)<\/p>/g)];
+    assert.equal(descriptions.length, 1);
+    const original = descriptions[0][1];
+    assert.match(original, /元素爆発極悪技・滅を発動時、すべての極悪技・斬を消費/);
+    assert.match(original, /通常攻撃を発動した時、3段目または5段目の攻撃が敵に命中すると、極悪技・斬を1層消費/);
+    assert.match(original, /ダメージを受けた時、極悪技・斬を1層消費/);
+    assert.doesNotMatch(c6, /原文未取得/);
     assert.doesNotMatch(html, /genshin-constellation-summary/);
-    assert.equal((html.match(/genshin-constellation-impact-row/g) || []).length >= 4, true);
     assert.doesNotMatch(html, /resourceGeneratedEffect|extraDamage/);
 });
