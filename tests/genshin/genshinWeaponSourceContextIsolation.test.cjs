@@ -11,7 +11,6 @@ const affectedByWeapon = new Map([
     ["11416", ["w_11416_stat_2"]],
     ["11420", ["w_11420_extra_damage_1"]],
     ["11421", ["w_11421_extra_damage_1"]],
-    ["15304", ["w_15304_damage_2"]],
     ["15415", ["w_15415_damage_1", "w_15415_stat_2", "w_15415_stat_flat_3"]],
     ["15501", ["w_15501_extraDamage_29b93c67"]]
 ]);

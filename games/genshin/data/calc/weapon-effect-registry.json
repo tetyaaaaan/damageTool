@@ -175,6 +175,52 @@
         }
       ]
     },
+    "15304": {
+      "groups": [
+        {
+          "id": "slingshot_flight_time",
+          "name": "弾弓",
+          "description": "通常攻撃・重撃の矢の命中に、矢ごとの飛翔時間に応じた補正を適用します。",
+          "targetOwner": "self",
+          "inputPolicy": "calculate",
+          "activation": {
+            "type": "option",
+            "stateKey": "slingshotFlightTime",
+            "label": "矢の飛翔時間",
+            "options": [
+              { "value": "inactive", "label": "未指定（補正なし）" },
+              { "value": "short", "label": "短い（約0.3秒以内・ダメージ増加）" },
+              { "value": "boundary", "label": "境界域（補正なし）" },
+              { "value": "long", "label": "長い（約0.3秒超・ダメージ−10%）" }
+            ]
+          },
+          "modifierIds": ["w_15304_damage_1", "w_15304_damageBonus_f4fa036a", "w_15304_damage_2"],
+          "modifierOverrides": {
+            "w_15304_damage_1": {
+              "applyTo": ["normalAttackDamageBonus", "chargedAttackDamageBonus"],
+              "targetGroups": ["normalAttack"],
+              "excludeTargetEffectsByCharacter": {
+                "10000033": ["damage", "damage_2"],
+                "10000037": ["damage_2"],
+                "10000084": ["damage_2", "damage_3"],
+                "10000095": ["damage"]
+              },
+              "conditionOptionValues": ["short", "long"],
+              "valueByRefinement": null,
+              "valueByRefinementByCondition": {
+                "1": { "short": 36, "long": -10 },
+                "2": { "short": 42, "long": -10 },
+                "3": { "short": 48, "long": -10 },
+                "4": { "short": 54, "long": -10 },
+                "5": { "short": 60, "long": -10 }
+              }
+            },
+            "w_15304_damageBonus_f4fa036a": { "auditDisposition": "supersededByStructuredRecord", "stack": null },
+            "w_15304_damage_2": { "auditDisposition": "supersededByStructuredRecord" }
+          }
+        }
+      ]
+    },
     "15502": {
       "groups": [
         {

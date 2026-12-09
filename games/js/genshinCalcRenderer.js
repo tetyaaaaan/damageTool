@@ -1243,7 +1243,7 @@
         if (row.value === null) return row.label + '：' + row.reason;
         const value = Number(Number(row.value).toPrecision(12));
         const displayValue = value.toLocaleString("ja-JP", { maximumFractionDigits: 4 });
-        const sign = /敵の.*(?:耐性|低下)/.test(row.label) ? '-' : '+';
+        const sign = value < 0 ? '' : /敵の.*(?:耐性|低下)/.test(row.label) ? '-' : '+';
         return row.label + ' ' + (row.unit === 'multiplier' ? '×' + displayValue : row.unit === 'fixedPercent' ? displayValue + '%' : sign + displayValue + (row.unit === 'percent' ? '%' : '')) + (row.reason ? '　' + row.reason : '');
     }
     function renderRuntimeImpact(effect) {
