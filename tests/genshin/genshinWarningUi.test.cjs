@@ -4,8 +4,8 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { createBrowserScriptHarness, repositoryRoot } = require("./helpers/browserScriptHarness.cjs");
 
-test("calculation warnings use the current label and escape their messages", () => {
-    const warningWrap = { hidden: true, innerHTML: "" };
+test("calculation warnings render an escaped list and clear when empty", () => {
+    const warningWrap = { hidden: true, innerHTML: "", classList: { toggle() {} } };
     const { sandbox } = createBrowserScriptHarness(["games/js/genshinCalcRenderer.js"], {
         genshinJsonCalcWarnings: warningWrap
     });
@@ -13,9 +13,7 @@ test("calculation warnings use the current label and escape their messages", () 
     sandbox.GenshinCalcRenderer.renderWarnings([{ message: "キャラクターが未選択です。<unsafe>" }]);
 
     assert.equal(warningWrap.hidden, false);
-    assert.match(warningWrap.innerHTML, /^<strong>警告<\/strong><ul>/);
-    assert.doesNotMatch(warningWrap.innerHTML, /JSON警告/);
-    assert.match(warningWrap.innerHTML, /<li>キャラクターが未選択です。&lt;unsafe&gt;<\/li>/);
+    assert.equal(warningWrap.innerHTML, "<ul><li>キャラクターが未選択です。&lt;unsafe&gt;</li></ul>");
 
     sandbox.GenshinCalcRenderer.renderWarnings([]);
     assert.equal(warningWrap.hidden, true);

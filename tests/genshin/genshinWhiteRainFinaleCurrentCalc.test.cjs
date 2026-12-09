@@ -71,7 +71,7 @@ test("15513 shares one manual HP stack input and gates burst crit to 3 stacks", 
 
     assert.equal(group.length, 1, "HP stacks and crit must share one manual input");
     const whiteRainSection = panel.cards.find((card) => card.id === "weapon").sections
-        .find((section) => section.id === "whiteRainExistingHPstack");
+        .find((section) => section.id === "15513");
     assert.ok(whiteRainSection, "both White Rain effects should share one weapon section");
     assert.deepEqual(Array.from(whiteRainSection.effects, (effect) => effect.modifier.id).sort(),
         [IDS.whiteRainCrit, IDS.whiteRainHp].sort());

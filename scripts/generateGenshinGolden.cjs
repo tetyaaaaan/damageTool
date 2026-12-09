@@ -112,6 +112,7 @@ async function buildGoldenScenarios() {
     {
         const { sandbox, elements } = createScenarioHarness();
         prepareScenarioInputs(elements, { characterId: "10000070", constellation: 6, stats: { hp: 60000 } });
+        setConditionElement(elements, "character:10000070:group:nilouC2HydroHit", "option", "active");
         const payload = await sandbox.GenshinCalcEngine.runGenshinJsonCalc();
         const normal = payload.results.find((result) => result.entry.attackType === "normalAttack");
         golden.nilouThresholdCrit = {
