@@ -964,7 +964,7 @@
                 step: configured?.step ?? 1,
                 min: Number(configured?.min ?? modifier.stack?.min ?? 0),
                 max: Number(constellationMaximum ?? configured?.max ?? effectiveStackMax ?? 0),
-                options: configured?.options || [],
+                options: window.GenshinModifierAnalyzer.conditionOptionsAtConstellation(configured?.options, context.constellation),
                 configured: Boolean(configured),
                 activationDefaultMax: type === "stack" && Number(effectiveStackMax) > 1 && Number(effectiveStackMax) <= 20
                     && !["人", "HP", "%"].includes(configured?.unit)
@@ -1004,7 +1004,11 @@
                 : definition.type === "option" && definition.options.length
                     ? { option: typeof definition.options[0] === "object" ? definition.options[0].value : definition.options[0] }
                     : null;
-            const state = incomingState || storedState || configuredDefault;
+            const requestedState = incomingState || storedState || configuredDefault;
+            const unavailable = (definition.modifier.conditionInput?.options || []).some((option) =>
+                option?.minimumConstellation && String(option.value) === String(requestedState?.option)
+                && Number(context.constellation || 0) < Number(option.minimumConstellation));
+            const state = unavailable ? configuredDefault : requestedState;
             if (!state) return;
             nextState[definition.key] = { ...state };
             const numericValue = Number(state[definition.type]);

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "assetPath": "games/images/genshin/characters/10000136.webp",
+  "gameAssetName": "UI_AvatarIcon_Mitya",
+  "avatarId": 10000136,
+  "sourceSpriteUrl": "https://ghost.mwb.moe/sprite/1607731774ca908595c05ad2cf07cd7ba82e302fed6c12eed7bb29c7e8fac3a1.png",
+  "sourceEvidenceUrl": "https://ghost.mwb.moe/ja/genshin/first_meeting/1016",
+  "sourceEvidence": "Published game sprite is identified as UI_AvatarIcon_Mitya; the character record lists avatarID 10000136 and iconName UI_AvatarIcon_Mitya (NpcFirstMetExcelConfigData, pointer /130).",
+  "notes": "Converted from the 256×256 published game icon to the existing 96×96 WebP character selection asset format."
+}

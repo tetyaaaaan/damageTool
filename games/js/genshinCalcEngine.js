@@ -10,13 +10,19 @@
     };
 
     function hydrateReactionContext(context, calcData) {
-        const key = context.reactionOptionKey || "none";
+        const fieldProviders = (context.party?.members || []).filter((member) => member.enabled !== false)
+            .map((member) => member.characterId);
+        const field = [context.characterId, ...fieldProviders]
+            .map((id) => calcData?.characters?.[id]?.stellarConductField).find(Boolean);
+        const selectedKey = context.reactionOptionKey || "none";
+        const key = selectedKey === "superconduct" && field?.convertsSuperconduct ? "stellarConduct" : selectedKey;
         const definition = calcData?.reactionDefinitions?.options?.[key] || REACTION_OPTIONS[key] || REACTION_OPTIONS.none;
         const family = definition.family || definition.reactionType || "none";
         const damageElement = definition.damageElement === "select"
             ? context.reactionElement || "炎"
             : definition.damageElement || "";
         context.reactionDefinitions = calcData?.reactionDefinitions || {};
+        context.stellarConductZeroStackCoefficient = field?.zeroStackCoefficient ?? null;
         context.reactionOption = {
             ...definition,
             key,
@@ -612,7 +618,7 @@
         const optionNormalized = normalizeExclusiveTalentOptions(constellationNormalized, sourceId, calcData, context);
         const normalized = normalizeElementOverrideModifier(optionNormalized, source, calcData, context);
         if (!String(source).startsWith("talent:")) return normalized;
-        if (!["combat2", "combat3"].includes(sourceId)) return normalized;
+        if (!["combat2", "combat3"].includes(sourceId) || normalized.preserveConditionGroupId) return normalized;
         if (!["active", "stateActive", "duringBurst"].includes(normalized.condition)) return normalized;
         return {
             ...normalized,
@@ -1031,8 +1037,12 @@
                 if (Array.isArray(entry.conditionSelectors) && entry.conditionSelectors.some((selector) => {
                     const key = `character:${context.characterId}:group:${selector.groupId}`;
                     const selected = context.uiState?.conditionByModifier?.[key]?.[selector.type === "stack" ? "stack" : "option"] ?? selector.defaultValue;
-                    if (selector.defaultValue !== undefined) return !selector.values.map(String).includes(String(selected));
-                    return selected && selected !== "inactive" && !selector.values.map(String).includes(String(selected));
+                    const unlocked = Object.entries(selector.valuesByConstellation || {})
+                        .filter(([minimum]) => Number(minimum) <= Number(context.constellation || 0))
+                        .sort(([left], [right]) => Number(right) - Number(left))[0];
+                    const values = (unlocked?.[1] || selector.values).map(String);
+                    if (selector.defaultValue !== undefined) return !values.includes(String(selected));
+                    return selected && selected !== "inactive" && !values.includes(String(selected));
                 })) return;
                 if (group === "skill" && skillMode?.attackTypes.includes(entry.attackType) && !skillModeEnabled) return;
                 if (group === "normalAttack" && skillModeEnabled
@@ -1151,7 +1161,7 @@
         return current;
     }
 
-    function resolveModifierValue(modifier, context, uiState = context.uiState || {}, analysis = {}) {
+    function requiredModifierConditionMatches(modifier, context, uiState) {
         const required = modifier.requiredCondition;
         // Descriptive constellation/state metadata is not a linked condition input.
         // Only an explicit group can be looked up in the provider's saved state.
@@ -1161,16 +1171,21 @@
                 : `${required.source}:group:${required.conditionGroupId}`;
             const requiredState = context.party?.conditionStates?.[key] || uiState.conditionByModifier?.[key];
             const allowedOptions = Array.isArray(required.options) ? required.options.map(String) : [String(required.option)];
-            if (!allowedOptions.includes(String(requiredState?.option))) return 0;
+            if (!allowedOptions.includes(String(requiredState?.option))) return false;
             if (modifier.partySource) {
                 const member = context.party?.members?.find((item) => Number(item.slot) === Number(modifier.partyProviderSlot));
                 const candidateKey = `party:${modifier.partyProviderSlot}:${context.characterId}:${required.source}:${required.modifierId}`;
                 const inputActivated = required.allowConditionInputActivation === true
                     && requiredState?.enabled !== false
                     && !["", "none", "inactive", "off"].includes(String(requiredState?.option || ""));
-                if (!inputActivated && member?.buffStates?.[key] !== true && member?.buffStates?.[candidateKey] !== true) return 0;
+                if (!inputActivated && member?.buffStates?.[key] !== true && member?.buffStates?.[candidateKey] !== true) return false;
             }
         }
+        return true;
+    }
+
+    function resolveModifierValue(modifier, context, uiState = context.uiState || {}, analysis = {}) {
+        if (!requiredModifierConditionMatches(modifier, context, uiState)) return 0;
         if (Number.isFinite(Number(modifier.minimumConditionStack))) {
             const state = context.party?.conditionStates?.[analysis.conditionStateKey]
                 || uiState.conditionByModifier?.[analysis.conditionStateKey];
@@ -1327,6 +1342,10 @@
             return levelValue * Math.min(Math.max(Number(stack) || 0, min), max);
         }
         if (modifier.valueByStack) {
+            if (modifier.stack?.type === "stellarConductField") {
+                const stack = Math.min(12, Math.max(0, Math.trunc(Number(context.manualInputs?.stellarConductStacks) || 0)));
+                return numericModifierValue(modifier.valueByStack[String(stack)]);
+            }
             const stack = resourceStack ?? conditionStack
                 ?? uiState.resolvedConditionByGroup?.[modifier.conditionGroupId]
                 ?? uiState.stackByModifier?.[modifier.id] ?? uiState.stack ?? modifier.stack?.default ?? 0;
@@ -1460,7 +1479,8 @@
             const uiEnabled = options.preconditioned
                 ? options.enabled !== false
                 : modifierConditionEnabled(modifier, source, context, calcData);
-            if (analysis.requiresConditionEvaluation && !uiEnabled) {
+            if ((analysis.requiresConditionEvaluation && !uiEnabled)
+                || !requiredModifierConditionMatches(modifier, valueContext, context.uiState)) {
                 addCandidate(modifier, source, "条件OFF", analysis);
                 return;
             }
@@ -2208,6 +2228,7 @@
         if (reaction?.enabled !== true || reaction?.calculationStatus !== "supported") return 0;
         if (reaction.reactionId !== "stellarConduct") return Number(reaction.directCoefficient) || 1;
         const stacks = Math.min(Math.max(Number(context.manualInputs?.stellarConductStacks) || 0, 0), Number(reaction.maxFieldStacks) || 12);
+        if (stacks === 0 && Number.isFinite(context.stellarConductZeroStackCoefficient)) return context.stellarConductZeroStackCoefficient;
         return (Number(reaction.directCoefficientBase) || 1.4) + stacks * (Number(reaction.directCoefficientPerStack) || 0.05);
     }
 

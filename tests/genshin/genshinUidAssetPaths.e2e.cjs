@@ -5,6 +5,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const { spawn } = require("node:child_process");
+const mityaAvatar = require("./fixtures/mitya-numeric-uid-avatar.json").avatar;
 
 const root = path.resolve(__dirname, "../..");
 const baseUrl = process.env.GENSHIN_E2E_URL || "http://127.0.0.1:4173/games/genshin/";
@@ -52,7 +53,8 @@ const profileFixture = {
         avatar("10000005", "505", "11501", "15042", 5),
         avatar("10000007", "705", "11502", "15042", 6),
         avatar("10000150", "", "11437", "15047", 7),
-        { ...avatar("10000148", "", "11436", "15042", 8), skillLevelMap: { unmappedNormal: 9, unmappedSkill: 8, unmappedBurst: 7 } }
+        { ...avatar("10000148", "", "11436", "15042", 8), skillLevelMap: { unmappedNormal: 9, unmappedSkill: 8, unmappedBurst: 7 } },
+        mityaAvatar
     ]
 };
 
@@ -183,9 +185,10 @@ async function main() {
         await waitFor(client, 'document.querySelectorAll(".genshin-uid-character-image").length === 1');
         await waitFor(client, 'document.querySelector(".genshin-uid-character-image")?.complete === true');
         await waitFor(client, 'document.getElementById("genshinUidMessage")?.dataset.type === "success"');
-        assert.deepEqual(await evaluate(client, '[...document.getElementById("genshinProfileCharacterSelect").options].map(option=>Number(option.value))'), [0, 1, 2, 6, 3, 7, 4, 5], "UID character list follows the shared implementation order");
+        assert.deepEqual(await evaluate(client, '[...document.getElementById("genshinProfileCharacterSelect").options].map(option=>Number(option.value))'), [8, 0, 1, 2, 6, 3, 7, 4, 5], "UID character list follows the shared implementation order");
 
         const cases = [
+            { index: 8, id: "10000136", name: "ミティヤ", character: "10000136", weapon: "14520", artifact: "15042" },
             { index: 0, id: "10000140", name: "ヴォジャニーツァ", character: "10000140", weapon: "14524", artifact: "15047" },
             { index: 1, id: "10000143", name: "ヴェスナ", character: "10000143", weapon: "11522", artifact: "15048" },
             { index: 2, id: "10000150", name: "オデット", character: "10000150", weapon: "11520", artifact: "15042" },
@@ -223,6 +226,15 @@ async function main() {
             })()`);
             assert.equal(calculation.characterId, item.id, `${item.name} calculation uses selected UID identity`);
             assert.ok(calculation.results.length > 0 && calculation.results.some((value) => value > 0), `${item.name} produces a nonzero calculated hit`);
+            if (item.id === "10000136") {
+                const expected = { normal: 12, skill: 11, burst: 7 };
+                assert.deepEqual(await evaluate(client, "window.__uidAssetCalcPayload.calculationRequest.talentLevels"), expected);
+                assert.equal(await evaluate(client, "window.__uidAssetCalcPayload.context.constellation"), 5);
+                assert.equal(await evaluate(client, 'Number(document.getElementById("genshinReflectLevel").value)'), 90);
+                assert.equal(await evaluate(client, 'document.getElementById("genshinWeaponRefinement").value'), "R1");
+                const levels = await evaluate(client, 'Object.fromEntries(["mitya_normal_1","mitya_skill_tap","mitya_burst"].map(id => [id,window.__uidAssetCalcPayload.results.find(row=>row.entry.id===id).breakdown.talentLevel]))');
+                assert.deepEqual(levels, { mitya_normal_1: 12, mitya_skill_tap: 11, mitya_burst: 7 });
+            }
             if (item.index === 2 || item.index === 3) {
                 const expectedLevels = item.index === 2 ? { normal: 1, skill: 8, burst: 6 } : { normal: 1, skill: 1, burst: 1 };
                 assert.deepEqual(await evaluate(client, "window.__uidAssetCalcPayload.calculationRequest.talentLevels"), expectedLevels);
@@ -253,7 +265,7 @@ async function main() {
                 await evaluate(client, 'document.getElementById("genshinReflectCharacter").click()');
                 await waitFor(client, 'document.getElementById("genshinSelectionDialog").open');
                 const ordered = await evaluate(client, '[...document.querySelectorAll("#genshinSelectionList [data-selection-id]")].map(e=>e.dataset.selectionId)');
-                assert.deepEqual(ordered.slice(0, 4), ["10000140","10000143","10000150","10000148"]);
+                assert.deepEqual(ordered.slice(0, 5), ["10000136","10000140","10000143","10000150","10000148"]);
                 assert.deepEqual(ordered, await evaluate(client, 'window.GenshinIdResolver.listCharacters().map(character=>character.id)'), "main modal uses the shared inventory order after reload");
                 assert.doesNotMatch(await evaluate(client, 'document.getElementById("genshinSelectionList").innerText'), /検証中|暫定仕様/);
                 await evaluate(client, 'document.querySelector(\'#genshinSelectionList [data-selection-id="10000143"]\').click()');
@@ -261,7 +273,11 @@ async function main() {
                 await evaluate(client, 'document.getElementById("genshinPartyCharacterTrigger2").click()');
                 await waitFor(client, 'document.getElementById("genshinSelectionDialog").open');
                 const excluded = await evaluate(client, 'window.GenshinPartyState.selectedCharacterIds(2)');
-                assert.deepEqual(await evaluate(client, '[...document.querySelectorAll("#genshinSelectionList [data-selection-id]")].map(element=>element.dataset.selectionId)'), ordered.filter(id=>!excluded.includes(id)), "party/provider picker preserves the shared order while filtering selected characters");
+                const uidIds = await evaluate(client, 'window.GenshinPartyState.getUidCharacterIds()');
+                const available = ordered.filter(id => !excluded.includes(id));
+                const expectedPartyOrder = [...available.filter(id => uidIds.includes(id)), ...available.filter(id => !uidIds.includes(id))];
+                assert.ok(expectedPartyOrder.includes("10000136"), "Mitya remains selectable as support");
+                assert.deepEqual(await evaluate(client, '[...document.querySelectorAll("#genshinSelectionList [data-selection-id]")].map(element=>element.dataset.selectionId)'), expectedPartyOrder, "party/provider picker keeps implementation order within the UID and other groups");
                 await evaluate(client, 'document.getElementById("genshinSelectionDialog").close()');
                 await evaluate(client, `(() => {const input=document.getElementById("genshinUidInput");input.value="800000000";document.getElementById("genshinUidSearchButton").click()})()`);
                 await waitFor(client, 'document.getElementById("genshinUidMessage").dataset.type==="success"');

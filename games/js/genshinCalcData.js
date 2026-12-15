@@ -33,6 +33,10 @@
         provisional71WeaponsBatch2: "/games/genshin/data/v2/version-transitions/7.0-to-7.1/weapons-currentcalc-batch2.json"
     };
 
+    const PROVISIONAL_72_PATHS = {
+        provisional72Mitya: "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json"
+    };
+
     const DISPLAY_DATA_PATHS = {
         originalEffectTexts: "/games/genshin/data/original/effect-texts-ja.json",
         characterConstellations: "/games/genshin/data/character-constellations.json",
@@ -993,6 +997,15 @@
                 "talentScalings", "talentModifiers", "constellationModifiers",
                 "weaponEffects", "weaponModifiers"
             ].forEach((dataset) => mergeMissingMap(dataset, document[dataset], document));
+            if (document.originalEffectTexts?.characters) {
+                data.originalEffectTexts ||= {};
+                data.originalEffectTexts.characters ||= {};
+                Object.entries(document.originalEffectTexts.characters).forEach(([id, value]) => {
+                    if (summary.targets["characters:" + id] === "provisional") {
+                        data.originalEffectTexts.characters[id] ??= value;
+                    }
+                });
+            }
             if (targetVersion === "7.0" && Object.keys(document.provisionalCurrentCalcSpecs || {}).length) {
                 Object.keys(document.characters || {}).forEach((characterId) => warnings.push({
                     level: "info", kind: "provisional", characterId,
@@ -1106,7 +1119,7 @@
         if (cache) return cache;
         const warnings = [];
         const entries = await Promise.all(
-            Object.entries({ ...CALC_PATHS, ...DISPLAY_DATA_PATHS, ...PROVISIONAL_70_PATHS, ...PROVISIONAL_71_PATHS }).map(async ([key, path]) => [key, await fetchJson(key, path, warnings)])
+            Object.entries({ ...CALC_PATHS, ...DISPLAY_DATA_PATHS, ...PROVISIONAL_70_PATHS, ...PROVISIONAL_71_PATHS, ...PROVISIONAL_72_PATHS }).map(async ([key, path]) => [key, await fetchJson(key, path, warnings)])
         );
         const data = Object.fromEntries(entries);
         data.provisionalRuntimeSummary = applyProvisional70Data(data, [
@@ -1116,6 +1129,7 @@
             data.provisional70StellarSwirl
         ], warnings);
         data.provisional71RuntimeSummary = applyProvisional71Data(data, [data.provisional71Vesna, data.provisional71Vodyanitsa, data.provisional71WeaponsBatch1, data.provisional71Weapon14524, data.provisional71WeaponsBatch2], warnings);
+        data.provisional72RuntimeSummary = applyProvisional70Data(data, [data.provisional72Mitya], warnings, "7.2");
         data.canonicalRuntimeSummary = applyCanonicalRuntime(data, data.canonicalRuntime, warnings, data.versionBaseline, data.upstreamVersionHead);
         data.warnings = warnings.concat(validateCalcData(data));
         cache = data;

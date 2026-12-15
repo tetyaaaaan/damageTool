@@ -1415,8 +1415,9 @@
         }
         if (reaction.reactionId === "stellarConduct") {
             const current = Number(context.manualInputs?.stellarConductStacks) || 0;
-            const options = Array.from({ length: 13 }, (_, stack) => `<option value="${stack}"${stack === current ? " selected" : ""}>${stack}回（係数 ${(1.4 + stack * 0.05).toFixed(2)}）</option>`).join("");
-            return `<div class="genshin-reaction-dedicated"><label class="genshin-reaction-control"><span>直前4秒の氷・雷付着回数</span><select id="genshinStellarConductStacks">${options}</select></label><p>0～12回を係数1.40～2.00へ変換し、星電導扱いの天賦ダメージだけに適用します。</p></div>`;
+            const minimum = context.stellarConductZeroStackCoefficient ?? 1.4;
+            const options = Array.from({ length: 13 }, (_, stack) => `<option value="${stack}"${stack === current ? " selected" : ""}>${stack}回（係数 ${(stack === 0 ? minimum : 1.4 + stack * 0.05).toFixed(2)}）</option>`).join("");
+            return `<div class="genshin-reaction-dedicated"><label class="genshin-reaction-control"><span>直前4秒の氷・雷付着回数</span><select id="genshinStellarConductStacks">${options}</select></label><p>0～12回を係数${minimum.toFixed(2)}～2.00へ変換し、星電導扱いの天賦ダメージだけに適用します。</p></div>`;
         }
         return "";
     }

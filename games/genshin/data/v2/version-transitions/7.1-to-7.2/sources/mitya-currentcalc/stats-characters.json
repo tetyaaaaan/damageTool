@@ -1,0 +1,70 @@
+{
+  "sourceUrl": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/stats/characters.json",
+  "selection": "/mitya",
+  "record": {
+    "base": {
+      "hp": 905.654,
+      "attack": 20.482,
+      "defense": 61.6249,
+      "critrate": 0.05,
+      "critdmg": 0.5
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_S5",
+      "attack": "GROW_CURVE_ATTACK_S5",
+      "defense": "GROW_CURVE_HP_S5"
+    },
+    "specialized": "FIGHT_PROP_CRITICAL_HURT",
+    "promotion": [
+      {
+        "maxlevel": 20,
+        "hp": 0,
+        "attack": 0,
+        "defense": 0,
+        "specialized": 0
+      },
+      {
+        "maxlevel": 40,
+        "hp": 776.5164,
+        "attack": 17.56018,
+        "defense": 52.839,
+        "specialized": 0
+      },
+      {
+        "maxlevel": 50,
+        "hp": 1328.2517,
+        "attack": 30.03715,
+        "defense": 90.3825,
+        "specialized": 0.096
+      },
+      {
+        "maxlevel": 60,
+        "hp": 2063.899,
+        "attack": 46.67311,
+        "defense": 140.4405,
+        "specialized": 0.192
+      },
+      {
+        "maxlevel": 70,
+        "hp": 2615.6343,
+        "attack": 59.15008,
+        "defense": 177.984,
+        "specialized": 0.192
+      },
+      {
+        "maxlevel": 80,
+        "hp": 3167.3696,
+        "attack": 71.62705,
+        "defense": 215.5275,
+        "specialized": 0.288
+      },
+      {
+        "maxlevel": 90,
+        "hp": 3719.105,
+        "attack": 84.10402,
+        "defense": 253.071,
+        "specialized": 0.384
+      }
+    ]
+  }
+}

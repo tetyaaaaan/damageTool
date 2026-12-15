@@ -1,0 +1,89 @@
+{
+  "fixtureKind": "syntheticNumericUidAvatar",
+  "note": "Uses numeric skill and proud-skill keys from the pinned 7.2 resource row; values are test inputs, not a captured player profile.",
+  "source": {
+    "provider": "MeChen618/AstaPS-Resource",
+    "revision": "228a5c3f22bf61702f419a5665508c7d24fae92d",
+    "gameVersion": "7.2",
+    "files": {
+      "avatarSkillDepot": "ExcelBinOutput/AvatarSkillDepotExcelConfigData.json",
+      "avatarSkill": "ExcelBinOutput/AvatarSkillExcelConfigData.json"
+    }
+  },
+  "avatar": {
+    "avatarId": "10000136",
+    "skillDepotId": 13601,
+    "propMap": {
+      "4001": {
+        "val": 90
+      }
+    },
+    "skillLevelMap": {
+      "11361": 9,
+      "11362": 8,
+      "11364": 7
+    },
+    "proudSkillExtraLevelMap": {
+      "13631": 3,
+      "13632": 3
+    },
+    "talentIdList": [
+      1361,
+      1362,
+      1363,
+      1364,
+      1365
+    ],
+    "fightPropMap": {
+      "1": 11634,
+      "4": 263,
+      "7": 792,
+      "20": 50,
+      "22": 100,
+      "23": 100,
+      "28": 100,
+      "41": 46.6,
+      "2000": 20000,
+      "2001": 1800,
+      "2002": 900
+    },
+    "equipList": [
+      {
+        "itemId": "14520",
+        "weapon": {
+          "level": 90,
+          "affixMap": {
+            "14520": 0
+          }
+        },
+        "flat": {
+          "itemType": "ITEM_WEAPON",
+          "rankLevel": 5,
+          "weaponType": "WEAPON_CATALYST"
+        }
+      },
+      {
+        "itemId": "72001",
+        "reliquary": {
+          "level": 20
+        },
+        "flat": {
+          "itemType": "ITEM_RELIQUARY",
+          "setId": "15042",
+          "equipType": "EQUIP_BRACER"
+        }
+      },
+      {
+        "itemId": "72002",
+        "reliquary": {
+          "level": 20
+        },
+        "flat": {
+          "itemType": "ITEM_RELIQUARY",
+          "setId": "15042",
+          "equipType": "EQUIP_RING"
+        }
+      }
+    ]
+  }
+}

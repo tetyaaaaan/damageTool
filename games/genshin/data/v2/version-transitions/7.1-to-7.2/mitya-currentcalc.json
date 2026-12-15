@@ -1,0 +1,1875 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional72CurrentCalcCandidate",
+  "candidateId": "provisional:7.2:character:10000136",
+  "targetGameVersion": "7.2",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "検証中",
+  "characterId": "10000136",
+  "sourceRefs": [
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/capture-manifest.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-characters.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-characters.json"
+  ],
+  "currentCalcScope": {
+    "referenceDamage": "単発。通常の雷元素ヒットと、雷元素の星電導扱いのヒットを分離。",
+    "manualState": "星電導係数用の直前4秒の付着回数、検知コアの状態、ビーコン所持数および会心率の有効層数を個別に入力。",
+    "notSimulated": [
+      "ビーコンの生成・継続時間・更新",
+      "元素エネルギー回復",
+      "C4の累積消費カウント",
+      "C6オーバーロード時の34%再生成",
+      "地形・移動・敵との位置関係"
+    ],
+    "externalConfirmationRequired": [
+      "実機ダメージ比較",
+      "C4追撃とC6安定状態の115%補正の重なり",
+      "安定状態コアがビーコンを全消費する瞬間の元素熟知の更新順。計算は入力した現在状態の熟知を使用。"
+    ]
+  },
+  "characters": {
+    "10000136": {
+      "nameJa": "ミティヤ",
+      "rarity": 5,
+      "element": "雷",
+      "weaponType": "法器",
+      "constellationJa": "ゴルディアスの結び目座",
+      "imagePath": "/games/images/genshin/characters/10000136.webp",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-characters.json"
+      ],
+      "stellarConductField": {
+        "convertsSuperconduct": true,
+        "zeroStackCoefficient": 1
+      }
+    }
+  },
+  "baseStats": {
+    "characters": {
+      "10000136": {
+        "baseProps": {
+          "1": 905.654,
+          "4": 20.482,
+          "7": 61.6249
+        },
+        "curveIds": {
+          "1": 105,
+          "4": 205,
+          "7": 105
+        },
+        "promoteProps": [
+          {
+            "1": 0,
+            "4": 0,
+            "7": 0
+          },
+          {
+            "1": 776.5164,
+            "4": 17.56018,
+            "7": 52.839
+          },
+          {
+            "1": 1328.2517,
+            "4": 30.03715,
+            "7": 90.3825
+          },
+          {
+            "1": 2063.899,
+            "4": 46.67311,
+            "7": 140.4405
+          },
+          {
+            "1": 2615.6343,
+            "4": 59.15008,
+            "7": 177.984
+          },
+          {
+            "1": 3167.3696,
+            "4": 71.62705,
+            "7": 215.5275
+          },
+          {
+            "1": 3719.105,
+            "4": 84.10402,
+            "7": 253.071
+          }
+        ]
+      }
+    }
+  },
+  "talentScalings": {
+    "10000136": {
+      "normalAttack": {
+        "entries": [
+          {
+            "id": "mitya_normal_1",
+            "label": "1段ダメージ",
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param1"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 58.7984,
+                  "2": 63.2083,
+                  "3": 67.6182,
+                  "4": 73.498,
+                  "5": 77.9079,
+                  "6": 82.3178,
+                  "7": 88.1976,
+                  "8": 94.0774,
+                  "9": 99.9573,
+                  "10": 105.8371,
+                  "11": 111.717,
+                  "12": 117.5968,
+                  "13": 124.9466,
+                  "14": 132.2964,
+                  "15": 139.6462
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_normal_2",
+            "label": "2段ダメージ",
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param2"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 48.3008,
+                  "2": 51.9234,
+                  "3": 55.5459,
+                  "4": 60.376,
+                  "5": 63.9986,
+                  "6": 67.6211,
+                  "7": 72.4512,
+                  "8": 77.2813,
+                  "9": 82.1114,
+                  "10": 86.9414,
+                  "11": 91.7715,
+                  "12": 96.6016,
+                  "13": 102.6392,
+                  "14": 108.6768,
+                  "15": 114.7144
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_normal_3",
+            "label": "3段ダメージ",
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param3"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 69.0224,
+                  "2": 74.1991,
+                  "3": 79.3758,
+                  "4": 86.278,
+                  "5": 91.4547,
+                  "6": 96.6314,
+                  "7": 103.5336,
+                  "8": 110.4358,
+                  "9": 117.3381,
+                  "10": 124.2403,
+                  "11": 131.1426,
+                  "12": 138.0448,
+                  "13": 146.6726,
+                  "14": 155.3004,
+                  "15": 163.9282
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_charged",
+            "label": "重撃ダメージ",
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param4"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 136.88,
+                  "2": 147.146,
+                  "3": 157.412,
+                  "4": 171.1,
+                  "5": 181.366,
+                  "6": 191.632,
+                  "7": 205.32,
+                  "8": 219.008,
+                  "9": 232.696,
+                  "10": 246.384,
+                  "11": 260.072,
+                  "12": 273.76,
+                  "13": 290.87,
+                  "14": 307.98,
+                  "15": 325.09
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "inactive",
+                  "steady0",
+                  "steady1",
+                  "steady2",
+                  "steady3",
+                  "steady4",
+                  "steady5",
+                  "overloadEmpty"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "mitya_plunge",
+            "label": "落下期間のダメージ",
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param6"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 56.8288,
+                  "2": 61.4544,
+                  "3": 66.08,
+                  "4": 72.688,
+                  "5": 77.3136,
+                  "6": 82.6,
+                  "7": 89.8688,
+                  "8": 97.1376,
+                  "9": 104.4064,
+                  "10": 112.336,
+                  "11": 120.2656,
+                  "12": 128.1952,
+                  "13": 136.1248,
+                  "14": 144.0544,
+                  "15": 151.984
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_plunge_low",
+            "label": "低空落下攻撃ダメージ",
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param7"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 113.6335,
+                  "2": 122.8828,
+                  "3": 132.132,
+                  "4": 145.3452,
+                  "5": 154.5944,
+                  "6": 165.165,
+                  "7": 179.6995,
+                  "8": 194.234,
+                  "9": 208.7686,
+                  "10": 224.6244,
+                  "11": 240.4802,
+                  "12": 256.3361,
+                  "13": 272.1919,
+                  "14": 288.0478,
+                  "15": 303.9036
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_plunge_high",
+            "label": "高空落下攻撃ダメージ",
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param8"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 141.9344,
+                  "2": 153.4872,
+                  "3": 165.04,
+                  "4": 181.544,
+                  "5": 193.0968,
+                  "6": 206.3,
+                  "7": 224.4544,
+                  "8": 242.6088,
+                  "9": 260.7632,
+                  "10": 280.568,
+                  "11": 300.3728,
+                  "12": 320.1776,
+                  "13": 339.9824,
+                  "14": 359.7872,
+                  "15": 379.592
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_gradient_initial",
+            "label": "段階的爆破・初撃",
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param9"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 168,
+                  "2": 180.6,
+                  "3": 193.2,
+                  "4": 210,
+                  "5": 222.6,
+                  "6": 235.2,
+                  "7": 252,
+                  "8": 268.8,
+                  "9": 285.6,
+                  "10": 302.4,
+                  "11": 319.2,
+                  "12": 336,
+                  "13": 357,
+                  "14": 378,
+                  "15": 399
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "overload"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "mitya_gradient_stellar",
+            "label": "段階的爆破・星電導（ビーコン1個）",
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param10"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "elementalMastery",
+                "valuesByLevel": {
+                  "1": 224,
+                  "2": 240.8,
+                  "3": 257.6,
+                  "4": 280,
+                  "5": 296.8,
+                  "6": 313.6,
+                  "7": 336,
+                  "8": 358.4,
+                  "9": 380.8,
+                  "10": 403.2,
+                  "11": 425.6,
+                  "12": 448,
+                  "13": 476,
+                  "14": 504,
+                  "15": 532
+                }
+              }
+            ],
+            "directReactionId": "stellarConduct",
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "overload"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          }
+        ]
+      },
+      "skill": {
+        "entries": [
+          {
+            "id": "mitya_skill_tap",
+            "label": "一回押しスキルダメージ",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat2",
+              "param": "param1"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 90.72,
+                  "2": 97.524,
+                  "3": 104.328,
+                  "4": 113.4,
+                  "5": 120.204,
+                  "6": 127.008,
+                  "7": 136.08,
+                  "8": 145.152,
+                  "9": 154.224,
+                  "10": 163.296,
+                  "11": 172.368,
+                  "12": 181.44,
+                  "13": 192.78,
+                  "14": 204.12,
+                  "15": 215.46
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_skill_hold",
+            "label": "長押しスキルダメージ",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat2",
+              "param": "param2"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 129.6,
+                  "2": 139.32,
+                  "3": 149.04,
+                  "4": 162,
+                  "5": 171.72,
+                  "6": 181.44,
+                  "7": 194.4,
+                  "8": 207.36,
+                  "9": 220.32,
+                  "10": 233.28,
+                  "11": 246.24,
+                  "12": 259.2,
+                  "13": 275.4,
+                  "14": 291.6,
+                  "15": 307.8
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_core_pulse",
+            "label": "安定状態コアダメージ",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat2",
+              "param": "param3"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 72,
+                  "2": 77.4,
+                  "3": 82.8,
+                  "4": 90,
+                  "5": 95.4,
+                  "6": 100.8,
+                  "7": 108,
+                  "8": 115.2,
+                  "9": 122.4,
+                  "10": 129.6,
+                  "11": 136.8,
+                  "12": 144,
+                  "13": 153,
+                  "14": 162,
+                  "15": 171
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "steady0",
+                  "steady1",
+                  "steady2",
+                  "steady3",
+                  "steady4",
+                  "steady5"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "mitya_core_overflow",
+            "label": "安定状態コア・上限超過時の星電導",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat2",
+              "param": "param4"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "elementalMastery",
+                "valuesByLevel": {
+                  "1": 80,
+                  "2": 86,
+                  "3": 92,
+                  "4": 100,
+                  "5": 106,
+                  "6": 112,
+                  "7": 120,
+                  "8": 128,
+                  "9": 136,
+                  "10": 144,
+                  "11": 152,
+                  "12": 160,
+                  "13": 170,
+                  "14": 180,
+                  "15": 190
+                }
+              }
+            ],
+            "directReactionId": "stellarConduct",
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "steady4"
+                ],
+                "defaultValue": "inactive",
+                "valuesByConstellation": {
+                  "1": [
+                    "steady5"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "mitya_core_detonation",
+            "label": "安定状態コアの爆破・星電導（所持ビーコン全消費）",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat2",
+              "param": "param5"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json",
+              "https://library.keqingmains.com/characters/electro/mitya"
+            ],
+            "scalings": [
+              {
+                "stat": "elementalMastery",
+                "valuesByLevel": {
+                  "1": 92,
+                  "2": 98.9,
+                  "3": 105.8,
+                  "4": 115,
+                  "5": 121.9,
+                  "6": 128.8,
+                  "7": 138,
+                  "8": 147.2,
+                  "9": 156.4,
+                  "10": 165.6,
+                  "11": 174.8,
+                  "12": 184,
+                  "13": 195.5,
+                  "14": 207,
+                  "15": 218.5
+                }
+              }
+            ],
+            "directReactionId": "stellarConduct",
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "steady1",
+                  "steady2",
+                  "steady3",
+                  "steady4",
+                  "steady5"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "mitya_c4_stellar",
+            "label": "C4 星電導（ビーコンを累計5個消費した時）",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "directReactionId": "stellarConduct",
+            "minimumConstellation": 4,
+            "conditionSelectors": [
+              {
+                "groupId": "mitya_detection_core",
+                "values": [
+                  "steady0",
+                  "steady1",
+                  "steady2",
+                  "steady3",
+                  "steady4",
+                  "steady5",
+                  "overloadEmpty",
+                  "overload"
+                ],
+                "defaultValue": "inactive"
+              }
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "scalings": [
+              {
+                "stat": "elementalMastery",
+                "valuesByLevel": {
+                  "1": 300,
+                  "2": 300,
+                  "3": 300,
+                  "4": 300,
+                  "5": 300,
+                  "6": 300,
+                  "7": 300,
+                  "8": 300,
+                  "9": 300,
+                  "10": 300,
+                  "11": 300,
+                  "12": 300,
+                  "13": 300,
+                  "14": 300,
+                  "15": 300
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "burst": {
+        "entries": [
+          {
+            "id": "mitya_burst",
+            "label": "元素爆発ダメージ",
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat3",
+              "param": "param1+param2"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 333.6,
+                  "2": 358.62,
+                  "3": 383.64,
+                  "4": 417,
+                  "5": 442.02,
+                  "6": 467.04,
+                  "7": 500.4,
+                  "8": 533.76,
+                  "9": 567.12,
+                  "10": 600.48,
+                  "11": 633.84,
+                  "12": 667.2,
+                  "13": 708.9,
+                  "14": 750.6,
+                  "15": 792.3
+                }
+              },
+              {
+                "stat": "elementalMastery",
+                "valuesByLevel": {
+                  "1": 667.2,
+                  "2": 717.24,
+                  "3": 767.28,
+                  "4": 834,
+                  "5": 884.04,
+                  "6": 934.08,
+                  "7": 1000.8,
+                  "8": 1067.52,
+                  "9": 1134.24,
+                  "10": 1200.96,
+                  "11": 1267.68,
+                  "12": 1334.4,
+                  "13": 1417.8,
+                  "14": 1501.2,
+                  "15": 1584.6
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "characterTalents": {
+    "10000136": {
+      "normalAttack": {
+        "nameJa": "連鎖反応",
+        "normalDescriptionJa": "通常攻撃\n最大3段の攻撃を行い、雷元素ダメージを与える。\n\n重撃\n一定のスタミナを消費し、短い詠唱をした後、前方の敵に雷元素範囲ダメージを与える。\nフィールド上にミティヤ自身が生成した**検知コア・オーバーロード**が存在し、かつミティヤが1つ以上の**変形ビーコン**を所持している場合、ミティヤは代わりにスタミナを消費しない特殊重撃段階的爆破を繰り出す。段階的爆破は前方エリアに雷元素範囲ダメージを1回与える。長押し中は継続して変形ビーコンを消費し、変形ビーコンを1つ消費するごとに、前方エリアに星電導反応ダメージと見なされる雷元素範囲ダメージを1回与える。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に雷元素範囲ダメージを与える。"
+      },
+      "skill": {
+        "nameJa": "定律・変数検知",
+        "descriptionJa": "理論上比較的安全な当量で、理論上比較的安全な実験を適度に行い、雷元素範囲ダメージを与える。さらに、一回押しと長押しによって異なる方法で**検知コア**を生成する。\n\n元素スキル定律・変数検知を発動してから6秒以内に再度元素スキルを一回押しすると、検知コアの状態を切り替えることができる。この方法で状態を切り替えることができるのは、1.5秒ごとに一回のみ。"
+      },
+      "burst": {
+        "nameJa": "解析・変化ノ理",
+        "descriptionJa": "元素をインスピレーションのように爆発させよう！雷元素範囲ダメージを与え、**変形ビーコン**を3つ生成する。"
+      },
+      "passives": [
+        {
+          "sourceId": "passive1",
+          "nameJa": "基準耐圧テスト",
+          "descriptionJa": "元素スキル定律・変数検知によって生成された**検知コア**が強化される。生成された検知コアの状態に応じて、以下の効果が発動する。\n・安定状態の場合、**変形ビーコン**を1つ獲得するごとに、付近にいるチームのキャラクター全員の元素熟知+30。\n・オーバーロードの場合、付近にいるチームのキャラクターが星電導反応を起こした後に獲得できる変形ビーコンの数が増加し、6秒間、1.5秒ごとに変形ビーコンを1つ獲得するようになる。"
+        },
+        {
+          "sourceId": "passive2",
+          "nameJa": "臨界爆発性試薬",
+          "descriptionJa": "**変形ビーコン**の継続時間が10秒まで延長される。さらに、変形ビーコンを生成してから15秒間、ミティヤの会心率+5%。この効果は最大4層まで重ね掛け可能。"
+        },
+        {
+          "sourceId": "passive3",
+          "nameJa": "星光の祝福・極秘プロトコル",
+          "descriptionJa": "チーム内のキャラクターが超電導反応を起こすと、星電導反応へと変わる。星電導反応を起こした時、スターライトプリズムは生成されず、代わりに星電導反応を起こしてから3秒間、周囲に1.5秒ごとにミティヤと共に移動する**変形ビーコン**を1つ生成し、その付近のさらに広いエリアを極星フィールドにする。再び星超電導反応を起こすと、上記効果の継続時間がリセットされる。\nまた、ミティヤの元素熟知1につき、付近にいるチームのキャラクターが起こす星電導反応の基礎ダメージ+0.028%。この方法でアップできる基礎ダメージは最大14%まで。極星フィールド内にいる時、ミティヤは輝映・星電導状態に入る。"
+        },
+        {
+          "sourceId": "passive4",
+          "nameJa": "エネルギー活性触媒",
+          "descriptionJa": "周囲に破壊可能な岩が存在する場合、**検知コア・安定状態**で素早く岩を壊せる。\nまた、ミティヤがチームにいる時、真氷創造物・簡易熱源を作る際にクルースニクエネルギーを消費しない。"
+        }
+      ]
+    }
+  },
+  "characterConstellations": {
+    "10000136": {
+      "constellations": {
+        "1": {
+          "nameJa": "欠落の痕跡を追う観察者",
+          "effectText": "**変形ビーコン**の所持上限が5つにアップする。元素スキル定律・変数検知を発動した時、追加で変形ビーコンを1つ生成する。\n**検知コア**が存在している間、チーム内の自身のフィールド上キャラクターの会心ダメージ+40%。\nまた、変形ビーコンを生成した時、ミティヤ自身の元素エネルギーを10回復する。この効果は8秒ごとに1回のみ発動可能。"
+        },
+        "2": {
+          "nameJa": "慣性の彼方に微睡むもの",
+          "effectText": "**検知コア**が存在している間、極星フィールド内にいるすべての敵の氷元素耐性と雷元素耐性-20%。\nまた、生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、付近にいるチーム内キャラクター全員の元素熟知+123。\n・オーバーロードの場合、チーム内の自身のフィールド上キャラクターの元素熟知+234。"
+        },
+        "3": {
+          "nameJa": "不変なる位相の超弦理論",
+          "effectText": "元素スキル**定律・変数検知**のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "4": {
+          "nameJa": "崩壊より生まれし同位体",
+          "effectText": "フィールド上にミティヤ自身が生成した**検知コア**が存在する時、**変形ビーコン**を5つ消費するたびに、検知コアは周囲の敵にミティヤの元素熟知の300%に相当する、星電導反応ダメージと見なされる雷元素範囲ダメージを1回与える。"
+        },
+        "5": {
+          "nameJa": "万物の秩序定めし周期律",
+          "effectText": "通常攻撃**連鎖反応**のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "6": {
+          "nameJa": "段階的元素跳躍の理の門",
+          "effectText": "**検知コア**が強化される。生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、検知コアは本来の115%のダメージを与える。\n・オーバーロードの場合、**変形ビーコン**を消費する時、34%の確率で新たな変形ビーコンを1つ生成する。\nさらに、付近にいるチームのキャラクター全員の与える星電導反応ダメージが20%**向上**する。"
+        }
+      }
+    }
+  },
+  "originalEffectTexts": {
+    "characters": {
+      "10000136": {
+        "talents": {
+          "combat1": {
+            "nameJa": "連鎖反応",
+            "originalText": "通常攻撃\n最大3段の攻撃を行い、雷元素ダメージを与える。\n\n重撃\n一定のスタミナを消費し、短い詠唱をした後、前方の敵に雷元素範囲ダメージを与える。\nフィールド上にミティヤ自身が生成した**検知コア・オーバーロード**が存在し、かつミティヤが1つ以上の**変形ビーコン**を所持している場合、ミティヤは代わりにスタミナを消費しない特殊重撃段階的爆破を繰り出す。段階的爆破は前方エリアに雷元素範囲ダメージを1回与える。長押し中は継続して変形ビーコンを消費し、変形ビーコンを1つ消費するごとに、前方エリアに星電導反応ダメージと見なされる雷元素範囲ダメージを1回与える。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に雷元素範囲ダメージを与える。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          },
+          "combat2": {
+            "nameJa": "定律・変数検知",
+            "originalText": "理論上比較的安全な当量で、理論上比較的安全な実験を適度に行い、雷元素範囲ダメージを与える。さらに、一回押しと長押しによって異なる方法で**検知コア**を生成する。\n\n元素スキル定律・変数検知を発動してから6秒以内に再度元素スキルを一回押しすると、検知コアの状態を切り替えることができる。この方法で状態を切り替えることができるのは、1.5秒ごとに一回のみ。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          },
+          "combat3": {
+            "nameJa": "解析・変化ノ理",
+            "originalText": "元素をインスピレーションのように爆発させよう！雷元素範囲ダメージを与え、**変形ビーコン**を3つ生成する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive1": {
+            "nameJa": "基準耐圧テスト",
+            "originalText": "元素スキル定律・変数検知によって生成された**検知コア**が強化される。生成された検知コアの状態に応じて、以下の効果が発動する。\n・安定状態の場合、**変形ビーコン**を1つ獲得するごとに、付近にいるチームのキャラクター全員の元素熟知+30。\n・オーバーロードの場合、付近にいるチームのキャラクターが星電導反応を起こした後に獲得できる変形ビーコンの数が増加し、6秒間、1.5秒ごとに変形ビーコンを1つ獲得するようになる。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive2": {
+            "nameJa": "臨界爆発性試薬",
+            "originalText": "**変形ビーコン**の継続時間が10秒まで延長される。さらに、変形ビーコンを生成してから15秒間、ミティヤの会心率+5%。この効果は最大4層まで重ね掛け可能。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive3": {
+            "nameJa": "星光の祝福・極秘プロトコル",
+            "originalText": "チーム内のキャラクターが超電導反応を起こすと、星電導反応へと変わる。星電導反応を起こした時、スターライトプリズムは生成されず、代わりに星電導反応を起こしてから3秒間、周囲に1.5秒ごとにミティヤと共に移動する**変形ビーコン**を1つ生成し、その付近のさらに広いエリアを極星フィールドにする。再び星超電導反応を起こすと、上記効果の継続時間がリセットされる。\nまた、ミティヤの元素熟知1につき、付近にいるチームのキャラクターが起こす星電導反応の基礎ダメージ+0.028%。この方法でアップできる基礎ダメージは最大14%まで。極星フィールド内にいる時、ミティヤは輝映・星電導状態に入る。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive4": {
+            "nameJa": "エネルギー活性触媒",
+            "originalText": "周囲に破壊可能な岩が存在する場合、**検知コア・安定状態**で素早く岩を壊せる。\nまた、ミティヤがチームにいる時、真氷創造物・簡易熱源を作る際にクルースニクエネルギーを消費しない。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+            ]
+          }
+        },
+        "constellations": {
+          "1": {
+            "nameJa": "欠落の痕跡を追う観察者",
+            "originalText": "**変形ビーコン**の所持上限が5つにアップする。元素スキル定律・変数検知を発動した時、追加で変形ビーコンを1つ生成する。\n**検知コア**が存在している間、チーム内の自身のフィールド上キャラクターの会心ダメージ+40%。\nまた、変形ビーコンを生成した時、ミティヤ自身の元素エネルギーを10回復する。この効果は8秒ごとに1回のみ発動可能。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "2": {
+            "nameJa": "慣性の彼方に微睡むもの",
+            "originalText": "**検知コア**が存在している間、極星フィールド内にいるすべての敵の氷元素耐性と雷元素耐性-20%。\nまた、生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、付近にいるチーム内キャラクター全員の元素熟知+123。\n・オーバーロードの場合、チーム内の自身のフィールド上キャラクターの元素熟知+234。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "3": {
+            "nameJa": "不変なる位相の超弦理論",
+            "originalText": "元素スキル**定律・変数検知**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "4": {
+            "nameJa": "崩壊より生まれし同位体",
+            "originalText": "フィールド上にミティヤ自身が生成した**検知コア**が存在する時、**変形ビーコン**を5つ消費するたびに、検知コアは周囲の敵にミティヤの元素熟知の300%に相当する、星電導反応ダメージと見なされる雷元素範囲ダメージを1回与える。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "5": {
+            "nameJa": "万物の秩序定めし周期律",
+            "originalText": "通常攻撃**連鎖反応**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "6": {
+            "nameJa": "段階的元素跳躍の理の門",
+            "originalText": "**検知コア**が強化される。生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、検知コアは本来の115%のダメージを与える。\n・オーバーロードの場合、**変形ビーコン**を消費する時、34%の確率で新たな変形ビーコンを1つ生成する。\nさらに、付近にいるチームのキャラクター全員の与える星電導反応ダメージが20%**向上**する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "talentModifiers": {
+    "10000136": {
+      "passives": [
+        {
+          "sourceId": "passive1",
+          "name": "基準耐圧テスト",
+          "modifiers": [
+            {
+              "sourceText": "元素スキル定律・変数検知によって生成された**検知コア**が強化される。生成された検知コアの状態に応じて、以下の効果が発動する。\n・安定状態の場合、**変形ビーコン**を1つ獲得するごとに、付近にいるチームのキャラクター全員の元素熟知+30。\n・オーバーロードの場合、付近にいるチームのキャラクターが星電導反応を起こした後に獲得できる変形ビーコンの数が増加し、6秒間、1.5秒ごとに変形ビーコンを1つ獲得するようになる。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+              ],
+              "id": "mitya_steady_mastery",
+              "effectLabel": "安定状態・ビーコン所持によるチームの元素熟知",
+              "category": "statBonus",
+              "applyTo": [
+                "elementalMastery"
+              ],
+              "uidHandling": "conditional",
+              "condition": "active",
+              "calculationSupport": "simple",
+              "conditionGroupId": "mitya_detection_core",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "検知コアの状態",
+                "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "検知コアなし"
+                  },
+                  {
+                    "value": "steady0",
+                    "label": "安定状態・ビーコン0個"
+                  },
+                  {
+                    "value": "steady1",
+                    "label": "安定状態・ビーコン1個"
+                  },
+                  {
+                    "value": "steady2",
+                    "label": "安定状態・ビーコン2個"
+                  },
+                  {
+                    "value": "steady3",
+                    "label": "安定状態・ビーコン3個"
+                  },
+                  {
+                    "value": "steady4",
+                    "label": "安定状態・ビーコン4個"
+                  },
+                  {
+                    "value": "steady5",
+                    "label": "安定状態・ビーコン5個",
+                    "minimumConstellation": 1
+                  },
+                  {
+                    "value": "overloadEmpty",
+                    "label": "オーバーロード・ビーコンなし"
+                  },
+                  {
+                    "value": "overload",
+                    "label": "オーバーロード・ビーコンあり"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "steady1",
+                "steady2",
+                "steady3",
+                "steady4",
+                "steady5"
+              ],
+              "targetOwner": "team",
+              "unit": "flat",
+              "valueByCondition": {
+                "steady0": 0,
+                "steady1": 30,
+                "steady2": 60,
+                "steady3": 90,
+                "steady4": 120,
+                "steady5": 120
+              }
+            }
+          ]
+        },
+        {
+          "sourceId": "combat2",
+          "name": "定律・変数検知",
+          "modifiers": [
+            {
+              "sourceText": "理論上比較的安全な当量で、理論上比較的安全な実験を適度に行い、雷元素範囲ダメージを与える。さらに、一回押しと長押しによって異なる方法で**検知コア**を生成する。\n\n元素スキル定律・変数検知を発動してから6秒以内に再度元素スキルを一回押しすると、検知コアの状態を切り替えることができる。この方法で状態を切り替えることができるのは、1.5秒ごとに一回のみ。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/stats-talents.json"
+              ],
+              "id": "mitya_detonation_consumption",
+              "effectLabel": "安定状態コアの爆破・所持ビーコン全消費",
+              "category": "effectOverride",
+              "applyTo": [
+                "stellarConductDamageBonus"
+              ],
+              "uidHandling": "conditional",
+              "condition": "active",
+              "calculationSupport": "simple",
+              "conditionGroupId": "mitya_detection_core",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "検知コアの状態",
+                "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "検知コアなし"
+                  },
+                  {
+                    "value": "steady0",
+                    "label": "安定状態・ビーコン0個"
+                  },
+                  {
+                    "value": "steady1",
+                    "label": "安定状態・ビーコン1個"
+                  },
+                  {
+                    "value": "steady2",
+                    "label": "安定状態・ビーコン2個"
+                  },
+                  {
+                    "value": "steady3",
+                    "label": "安定状態・ビーコン3個"
+                  },
+                  {
+                    "value": "steady4",
+                    "label": "安定状態・ビーコン4個"
+                  },
+                  {
+                    "value": "steady5",
+                    "label": "安定状態・ビーコン5個",
+                    "minimumConstellation": 1
+                  },
+                  {
+                    "value": "overloadEmpty",
+                    "label": "オーバーロード・ビーコンなし"
+                  },
+                  {
+                    "value": "overload",
+                    "label": "オーバーロード・ビーコンあり"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "steady1",
+                "steady2",
+                "steady3",
+                "steady4",
+                "steady5"
+              ],
+              "targetOwner": "self",
+              "targetEffect": "mitya_core_detonation",
+              "unit": "percentOfOriginalDamage",
+              "multiplierTarget": "talentBaseDamage",
+              "valueByCondition": {
+                "steady0": 0,
+                "steady1": 100,
+                "steady2": 200,
+                "steady3": 300,
+                "steady4": 400,
+                "steady5": 500
+              },
+              "preserveConditionGroupId": true
+            }
+          ]
+        },
+        {
+          "sourceId": "passive2",
+          "name": "臨界爆発性試薬",
+          "modifiers": [
+            {
+              "sourceText": "**変形ビーコン**の継続時間が10秒まで延長される。さらに、変形ビーコンを生成してから15秒間、ミティヤの会心率+5%。この効果は最大4層まで重ね掛け可能。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+              ],
+              "id": "mitya_beacon_crit",
+              "effectLabel": "臨界爆発性試薬・ミティヤの会心率",
+              "category": "critBonus",
+              "applyTo": [
+                "critRate"
+              ],
+              "uidHandling": "conditional",
+              "condition": "active",
+              "calculationSupport": "stack",
+              "targetOwner": "self",
+              "unit": "percent",
+              "conditionGroupId": "mitya_beacon_crit",
+              "value": 5,
+              "stack": {
+                "min": 0,
+                "max": 4,
+                "default": 0
+              },
+              "conditionInput": {
+                "type": "stack",
+                "label": "変形ビーコン生成後の会心率アップ",
+                "help": "生成後15秒以内に有効な層数。現在所持するビーコン数とは独立です。",
+                "min": 0,
+                "max": 4,
+                "unit": "層"
+              }
+            }
+          ]
+        },
+        {
+          "sourceId": "passive3",
+          "name": "星光の祝福・極秘プロトコル",
+          "modifiers": [
+            {
+              "sourceText": "チーム内のキャラクターが超電導反応を起こすと、星電導反応へと変わる。星電導反応を起こした時、スターライトプリズムは生成されず、代わりに星電導反応を起こしてから3秒間、周囲に1.5秒ごとにミティヤと共に移動する**変形ビーコン**を1つ生成し、その付近のさらに広いエリアを極星フィールドにする。再び星超電導反応を起こすと、上記効果の継続時間がリセットされる。\nまた、ミティヤの元素熟知1につき、付近にいるチームのキャラクターが起こす星電導反応の基礎ダメージ+0.028%。この方法でアップできる基礎ダメージは最大14%まで。極星フィールド内にいる時、ミティヤは輝映・星電導状態に入る。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-talents.json"
+              ],
+              "id": "mitya_stellar_base",
+              "effectLabel": "星光の祝福・極秘プロトコル",
+              "category": "reactionBaseDamageBonus",
+              "applyTo": [
+                "stellarConductBaseDamageBonus"
+              ],
+              "uidHandling": "conditional",
+              "condition": "always",
+              "calculationSupport": "simple",
+              "targetOwner": "team",
+              "unit": "percent",
+              "rounding": "continuous",
+              "divisor": 1,
+              "ratio": 0.028,
+              "maxValue": 14,
+              "reference": {
+                "stat": "elementalMastery",
+                "source": "selfOrProvider",
+                "allowZero": true,
+                "includeProviderConditionalStats": true
+              }
+            },
+            {
+              "condition": "active",
+              "conditionGroupId": "mitya_polestar_field",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "極星フィールド",
+                "help": "通常の雷・氷元素ダメージ補正と、範囲内の敵への耐性ダウンを指定します。星電導係数は敵・反応設定で選択した付着回数を参照します。",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "補正なし"
+                  },
+                  {
+                    "value": "character",
+                    "label": "キャラのみ範囲内"
+                  },
+                  {
+                    "value": "both",
+                    "label": "キャラと敵が範囲内"
+                  }
+                ]
+              },
+              "id": "mitya_field_elemental_damage",
+              "effectLabel": "極星フィールドの雷・氷元素ダメージ",
+              "category": "damageBonus",
+              "applyTo": [
+                "electroDamageBonus",
+                "cryoDamageBonus"
+              ],
+              "unit": "percent",
+              "targetOwner": "team",
+              "uidHandling": "conditional",
+              "calculationSupport": "simple",
+              "conditionOptionValues": [
+                "character",
+                "both"
+              ],
+              "stack": {
+                "type": "stellarConductField",
+                "min": 0,
+                "max": 12
+              },
+              "valueByStack": {
+                "0": 20,
+                "1": 29,
+                "2": 30,
+                "3": 31,
+                "4": 32,
+                "5": 33,
+                "6": 34,
+                "7": 35,
+                "8": 36,
+                "9": 37,
+                "10": 38,
+                "11": 39,
+                "12": 40
+              },
+              "sourceText": "極星フィールド内の雷・氷元素ダメージを上げます。星電導反応の専用ダメージ補正とは別効果です。",
+              "sourceRefs": [
+                "https://keqingmains.com/misc/stellar-reaction-guide/"
+              ]
+            },
+            {
+              "condition": "active",
+              "conditionGroupId": "mitya_polestar_field",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "極星フィールド",
+                "help": "通常の雷・氷元素ダメージ補正と、範囲内の敵への耐性ダウンを指定します。星電導係数は敵・反応設定で選択した付着回数を参照します。",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "補正なし"
+                  },
+                  {
+                    "value": "character",
+                    "label": "キャラのみ範囲内"
+                  },
+                  {
+                    "value": "both",
+                    "label": "キャラと敵が範囲内"
+                  }
+                ]
+              },
+              "id": "mitya_field_physical_res",
+              "effectLabel": "極星フィールド内の敵・物理耐性ダウン",
+              "category": "resistanceDebuff",
+              "applyTo": [
+                "physicalResistance"
+              ],
+              "unit": "percent",
+              "value": 40,
+              "targetOwner": "enemy",
+              "uidHandling": "conditional",
+              "calculationSupport": "simple",
+              "conditionOptionValue": "both",
+              "sourceText": "極星フィールド内の敵の物理耐性を40ポイント下げます。",
+              "sourceRefs": [
+                "https://keqingmains.com/misc/stellar-reaction-guide/"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "constellationModifiers": {
+    "10000136": {
+      "constellations": {
+        "1": [
+          {
+            "sourceText": "**変形ビーコン**の所持上限が5つにアップする。元素スキル定律・変数検知を発動した時、追加で変形ビーコンを1つ生成する。\n**検知コア**が存在している間、チーム内の自身のフィールド上キャラクターの会心ダメージ+40%。\nまた、変形ビーコンを生成した時、ミティヤ自身の元素エネルギーを10回復する。この効果は8秒ごとに1回のみ発動可能。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c1_core_crit_damage",
+            "effectLabel": "検知コア存在中・出場キャラの会心ダメージ",
+            "category": "critBonus",
+            "applyTo": [
+              "critDamage"
+            ],
+            "uidHandling": "conditional",
+            "condition": "active",
+            "calculationSupport": "simple",
+            "conditionGroupId": "mitya_detection_core",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "検知コアの状態",
+              "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "検知コアなし"
+                },
+                {
+                  "value": "steady0",
+                  "label": "安定状態・ビーコン0個"
+                },
+                {
+                  "value": "steady1",
+                  "label": "安定状態・ビーコン1個"
+                },
+                {
+                  "value": "steady2",
+                  "label": "安定状態・ビーコン2個"
+                },
+                {
+                  "value": "steady3",
+                  "label": "安定状態・ビーコン3個"
+                },
+                {
+                  "value": "steady4",
+                  "label": "安定状態・ビーコン4個"
+                },
+                {
+                  "value": "steady5",
+                  "label": "安定状態・ビーコン5個",
+                  "minimumConstellation": 1
+                },
+                {
+                  "value": "overloadEmpty",
+                  "label": "オーバーロード・ビーコンなし"
+                },
+                {
+                  "value": "overload",
+                  "label": "オーバーロード・ビーコンあり"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "steady0",
+              "steady1",
+              "steady2",
+              "steady3",
+              "steady4",
+              "steady5",
+              "overloadEmpty",
+              "overload"
+            ],
+            "targetOwner": "activeCharacter",
+            "unit": "percent",
+            "value": 40
+          },
+          {
+            "sourceText": "**変形ビーコン**の所持上限が5つにアップする。元素スキル定律・変数検知を発動した時、追加で変形ビーコンを1つ生成する。\n**検知コア**が存在している間、チーム内の自身のフィールド上キャラクターの会心ダメージ+40%。\nまた、変形ビーコンを生成した時、ミティヤ自身の元素エネルギーを10回復する。この効果は8秒ごとに1回のみ発動可能。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c1_fifth_beacon_mastery",
+            "effectLabel": "安定状態・5個目のビーコンによるチームの元素熟知",
+            "category": "statBonus",
+            "applyTo": [
+              "elementalMastery"
+            ],
+            "uidHandling": "conditional",
+            "condition": "active",
+            "calculationSupport": "simple",
+            "conditionGroupId": "mitya_detection_core",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "検知コアの状態",
+              "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "検知コアなし"
+                },
+                {
+                  "value": "steady0",
+                  "label": "安定状態・ビーコン0個"
+                },
+                {
+                  "value": "steady1",
+                  "label": "安定状態・ビーコン1個"
+                },
+                {
+                  "value": "steady2",
+                  "label": "安定状態・ビーコン2個"
+                },
+                {
+                  "value": "steady3",
+                  "label": "安定状態・ビーコン3個"
+                },
+                {
+                  "value": "steady4",
+                  "label": "安定状態・ビーコン4個"
+                },
+                {
+                  "value": "steady5",
+                  "label": "安定状態・ビーコン5個",
+                  "minimumConstellation": 1
+                },
+                {
+                  "value": "overloadEmpty",
+                  "label": "オーバーロード・ビーコンなし"
+                },
+                {
+                  "value": "overload",
+                  "label": "オーバーロード・ビーコンあり"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "steady5"
+            ],
+            "targetOwner": "team",
+            "unit": "flat",
+            "value": 30
+          }
+        ],
+        "2": [
+          {
+            "sourceText": "**検知コア**が存在している間、極星フィールド内にいるすべての敵の氷元素耐性と雷元素耐性-20%。\nまた、生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、付近にいるチーム内キャラクター全員の元素熟知+123。\n・オーバーロードの場合、チーム内の自身のフィールド上キャラクターの元素熟知+234。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c2_field_res",
+            "effectLabel": "極星フィールド内の敵・雷／氷耐性ダウン",
+            "category": "resistanceDebuff",
+            "applyTo": [
+              "electroResistance",
+              "cryoResistance"
+            ],
+            "uidHandling": "conditional",
+            "condition": "active",
+            "calculationSupport": "simple",
+            "targetOwner": "enemy",
+            "unit": "percent",
+            "value": 20,
+            "conditionGroupId": "mitya_polestar_field",
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星フィールド",
+              "help": "通常の雷・氷元素ダメージ補正と、範囲内の敵への耐性ダウンを指定します。星電導係数は敵・反応設定で選択した付着回数を参照します。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "補正なし"
+                },
+                {
+                  "value": "character",
+                  "label": "キャラのみ範囲内"
+                },
+                {
+                  "value": "both",
+                  "label": "キャラと敵が範囲内"
+                }
+              ]
+            },
+            "conditionOptionValue": "both",
+            "requiredCondition": {
+              "source": "talent:passive1",
+              "conditionGroupId": "mitya_detection_core",
+              "options": [
+                "steady0",
+                "steady1",
+                "steady2",
+                "steady3",
+                "steady4",
+                "steady5",
+                "overloadEmpty",
+                "overload"
+              ],
+              "allowConditionInputActivation": true
+            },
+            "shareConditionAcrossSources": true
+          },
+          {
+            "sourceText": "**検知コア**が存在している間、極星フィールド内にいるすべての敵の氷元素耐性と雷元素耐性-20%。\nまた、生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、付近にいるチーム内キャラクター全員の元素熟知+123。\n・オーバーロードの場合、チーム内の自身のフィールド上キャラクターの元素熟知+234。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c2_steady_mastery",
+            "effectLabel": "安定状態・チームの元素熟知",
+            "category": "statBonus",
+            "applyTo": [
+              "elementalMastery"
+            ],
+            "uidHandling": "conditional",
+            "condition": "active",
+            "calculationSupport": "simple",
+            "conditionGroupId": "mitya_detection_core",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "検知コアの状態",
+              "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "検知コアなし"
+                },
+                {
+                  "value": "steady0",
+                  "label": "安定状態・ビーコン0個"
+                },
+                {
+                  "value": "steady1",
+                  "label": "安定状態・ビーコン1個"
+                },
+                {
+                  "value": "steady2",
+                  "label": "安定状態・ビーコン2個"
+                },
+                {
+                  "value": "steady3",
+                  "label": "安定状態・ビーコン3個"
+                },
+                {
+                  "value": "steady4",
+                  "label": "安定状態・ビーコン4個"
+                },
+                {
+                  "value": "steady5",
+                  "label": "安定状態・ビーコン5個",
+                  "minimumConstellation": 1
+                },
+                {
+                  "value": "overloadEmpty",
+                  "label": "オーバーロード・ビーコンなし"
+                },
+                {
+                  "value": "overload",
+                  "label": "オーバーロード・ビーコンあり"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "steady0",
+              "steady1",
+              "steady2",
+              "steady3",
+              "steady4",
+              "steady5"
+            ],
+            "targetOwner": "team",
+            "unit": "flat",
+            "value": 123
+          },
+          {
+            "sourceText": "**検知コア**が存在している間、極星フィールド内にいるすべての敵の氷元素耐性と雷元素耐性-20%。\nまた、生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、付近にいるチーム内キャラクター全員の元素熟知+123。\n・オーバーロードの場合、チーム内の自身のフィールド上キャラクターの元素熟知+234。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c2_overload_mastery",
+            "effectLabel": "オーバーロード・出場キャラの元素熟知",
+            "category": "statBonus",
+            "applyTo": [
+              "elementalMastery"
+            ],
+            "uidHandling": "conditional",
+            "condition": "active",
+            "calculationSupport": "simple",
+            "conditionGroupId": "mitya_detection_core",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "検知コアの状態",
+              "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "検知コアなし"
+                },
+                {
+                  "value": "steady0",
+                  "label": "安定状態・ビーコン0個"
+                },
+                {
+                  "value": "steady1",
+                  "label": "安定状態・ビーコン1個"
+                },
+                {
+                  "value": "steady2",
+                  "label": "安定状態・ビーコン2個"
+                },
+                {
+                  "value": "steady3",
+                  "label": "安定状態・ビーコン3個"
+                },
+                {
+                  "value": "steady4",
+                  "label": "安定状態・ビーコン4個"
+                },
+                {
+                  "value": "steady5",
+                  "label": "安定状態・ビーコン5個",
+                  "minimumConstellation": 1
+                },
+                {
+                  "value": "overloadEmpty",
+                  "label": "オーバーロード・ビーコンなし"
+                },
+                {
+                  "value": "overload",
+                  "label": "オーバーロード・ビーコンあり"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "overloadEmpty",
+              "overload"
+            ],
+            "targetOwner": "activeCharacter",
+            "unit": "flat",
+            "value": 234
+          }
+        ],
+        "3": [
+          {
+            "sourceText": "元素スキル**定律・変数検知**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c3_skill_level",
+            "effectLabel": "元素スキル Lv.+3（最終天賦レベルに含む）",
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "skillTalentLevel"
+            ],
+            "uidHandling": "includedInUidTalentLevels",
+            "condition": "always",
+            "calculationSupport": "displayOnly",
+            "value": 3
+          }
+        ],
+        "4": [
+          {
+            "sourceText": "検知コアが存在する時、変形ビーコンを累計5個消費するたびに発生する雷元素の星電導ダメージを個別の結果行に表示します。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c4_trigger",
+            "effectLabel": "ビーコンを累計5個消費した時の星電導追撃",
+            "category": "extraDamage",
+            "applyTo": [
+              "stellarConductDamageBonus"
+            ],
+            "uidHandling": "conditional",
+            "condition": "always",
+            "calculationSupport": "displayOnly",
+            "targetOwner": "self",
+            "targetEffect": "mitya_c4_stellar"
+          }
+        ],
+        "5": [
+          {
+            "sourceText": "通常攻撃**連鎖反応**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c5_normal_level",
+            "effectLabel": "通常攻撃 Lv.+3（最終天賦レベルに含む）",
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "normalAttackTalentLevel"
+            ],
+            "uidHandling": "includedInUidTalentLevels",
+            "condition": "always",
+            "calculationSupport": "displayOnly",
+            "value": 3
+          }
+        ],
+        "6": [
+          {
+            "sourceText": "**検知コア**が強化される。生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、検知コアは本来の115%のダメージを与える。\n・オーバーロードの場合、**変形ビーコン**を消費する時、34%の確率で新たな変形ビーコンを1つ生成する。\nさらに、付近にいるチームのキャラクター全員の与える星電導反応ダメージが20%**向上**する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c6_steady_multiplier",
+            "effectLabel": "安定状態の検知コア・元の115%のダメージ",
+            "category": "effectOverride",
+            "applyTo": [
+              "skillDamage",
+              "stellarConductDamageBonus"
+            ],
+            "uidHandling": "conditional",
+            "condition": "active",
+            "calculationSupport": "simple",
+            "conditionGroupId": "mitya_detection_core",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "検知コアの状態",
+              "help": "短押しは安定状態、長押しはオーバーロード。現在の形態と変形ビーコンの所持状況を選択します。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "検知コアなし"
+                },
+                {
+                  "value": "steady0",
+                  "label": "安定状態・ビーコン0個"
+                },
+                {
+                  "value": "steady1",
+                  "label": "安定状態・ビーコン1個"
+                },
+                {
+                  "value": "steady2",
+                  "label": "安定状態・ビーコン2個"
+                },
+                {
+                  "value": "steady3",
+                  "label": "安定状態・ビーコン3個"
+                },
+                {
+                  "value": "steady4",
+                  "label": "安定状態・ビーコン4個"
+                },
+                {
+                  "value": "steady5",
+                  "label": "安定状態・ビーコン5個",
+                  "minimumConstellation": 1
+                },
+                {
+                  "value": "overloadEmpty",
+                  "label": "オーバーロード・ビーコンなし"
+                },
+                {
+                  "value": "overload",
+                  "label": "オーバーロード・ビーコンあり"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "steady0",
+              "steady1",
+              "steady2",
+              "steady3",
+              "steady4",
+              "steady5"
+            ],
+            "targetOwner": "self",
+            "unit": "percentOfOriginalDamage",
+            "value": 115,
+            "targetEffect": [
+              "mitya_core_pulse",
+              "mitya_core_overflow",
+              "mitya_core_detonation"
+            ]
+          },
+          {
+            "sourceText": "**検知コア**が強化される。生成した検知コアの状態に応じて以下の効果が発動する。\n・安定状態の場合、検知コアは本来の115%のダメージを与える。\n・オーバーロードの場合、**変形ビーコン**を消費する時、34%の確率で新たな変形ビーコンを1つ生成する。\nさらに、付近にいるチームのキャラクター全員の与える星電導反応ダメージが20%**向上**する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/mitya-currentcalc/japanese-constellations.json"
+            ],
+            "id": "mitya_c6_team_elevation",
+            "effectLabel": "チームの星電導ダメージ20%向上",
+            "category": "effectOverride",
+            "applyTo": [
+              "stellarConductDamageBonus"
+            ],
+            "uidHandling": "conditional",
+            "condition": "always",
+            "calculationSupport": "simple",
+            "targetOwner": "team",
+            "unit": "percentOfOriginalDamage",
+            "value": 120,
+            "reactionTargetsOnly": true
+          }
+        ]
+      }
+    }
+  }
+}

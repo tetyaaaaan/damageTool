@@ -159,9 +159,11 @@
             party: { members: [] }, uiState,
             manualInputs: { ...context.manualInputs, providerStats: { ...(member.stats || {}) } }
         };
-        const localModifiers = Object.entries(calcData.constellationModifiers?.[member.characterId]?.constellations || {})
+        const localModifiers = (calcData.talentModifiers?.[member.characterId]?.passives || []).flatMap((talent) =>
+            (talent.modifiers || []).map((modifier) => ({ modifier, source: `talent:${talent.sourceId}` })));
+        localModifiers.push(...Object.entries(calcData.constellationModifiers?.[member.characterId]?.constellations || {})
             .flatMap(([level, modifiers]) => Number(level) <= Number(member.constellation || 0)
-                ? modifiers.map((modifier) => ({ modifier, source: `constellation:C${level}` })) : []);
+                ? modifiers.map((modifier) => ({ modifier, source: `constellation:C${level}` })) : []));
         const weaponId = member.equipment?.weaponId || "";
         const weaponModifiers = calcData.weaponModifiers?.[weaponId]?.modifiers || [];
         weaponModifiers.forEach((modifier) => localModifiers.push({
@@ -222,6 +224,9 @@
         const normalizedConditionInput = resourceInput || (normalized?.conditionInput
             ? {
                 ...normalized.conditionInput,
+                ...(normalized.conditionInput.type === "option" ? {
+                    options: window.GenshinModifierAnalyzer.conditionOptionsAtConstellation(normalized.conditionInput.options, member.constellation)
+                } : {}),
                 ...(normalized.conditionInput.type === "stack" && Number.isFinite(Number(stackMaximum))
                     ? { max: Number(stackMaximum) }
                     : {})
@@ -334,10 +339,13 @@
         }
         const optionState = context.party?.conditionStates?.[toggleKey]
             || context.uiState?.conditionByModifier?.[analysis?.conditionStateKey];
-        const optionMatches = Array.isArray(partyModifier.conditionOptionValues)
+        const optionUnavailable = (normalized.conditionInput?.options || []).some((option) =>
+            option?.minimumConstellation && String(option.value) === String(optionState?.option)
+            && Number(member.constellation || 0) < Number(option.minimumConstellation));
+        const optionMatches = !optionUnavailable && (Array.isArray(partyModifier.conditionOptionValues)
             ? partyModifier.conditionOptionValues.map(String).includes(String(optionState?.option))
             : partyModifier.conditionOptionValue === undefined
-                || String(optionState?.option) === String(partyModifier.conditionOptionValue);
+                || String(optionState?.option) === String(partyModifier.conditionOptionValue));
         if (!optionMatches) {
             enabled = false;
             if (status === "ready") {

@@ -713,6 +713,10 @@
         return `${analysis.effectGroupKey}:${analysis.calculation}`;
     }
 
+    function conditionOptionsAtConstellation(options, constellation) {
+        return (options || []).filter((option) => Number(option?.minimumConstellation || 0) <= Number(constellation || 0));
+    }
+
     function modifierStateKey(modifier, source = "") {
         if (modifier?.conditionGroupId) return `${source}:group:${modifier.conditionGroupId}`;
         if (modifier?.id) return `${source}:${modifier.id}`;
@@ -811,7 +815,7 @@
         hasComputableExtraDamage,
         hasResolvableValue,
         modifierDedupeKey,
-        modifierStateKey,
+        modifierStateKey, conditionOptionsAtConstellation,
         referenceInputInfo,
         resourceEffectInfo,
         resourceStateKey,
