@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "7.2",
+  "capturedAt": "2026-12-15",
+  "versionEvidence": "https://github.com/theBowja/genshin-db/releases/tag/v5.2.16",
+  "publisherReferences": [
+    "https://genshin.hoyoverse.com/m/ja/news/detail/167187",
+    "https://genshin.hoyoverse.com/ja/news/detail/167139"
+  ],
+  "corroboration": [
+    "https://gachafans.com/genshin/characters/valeriy",
+    "https://wikiwiki.jp/genshinwiki/%E3%83%90%E3%83%AC%E3%83%AA%E3%83%BC",
+    "https://gamewith.jp/genshin/article/show/565499"
+  ],
+  "provider": "theBowja/genshin-db",
+  "revision": "8e5badd60b5d894284ccc927a56c9683529d2592",
+  "authorities": {
+    "namesAndTalentMultipliers": "Version-pinned game-data extraction",
+    "canonicalVerification": false,
+    "inGameMeasurement": false
+  },
+  "records": [
+    {
+      "file": "japanese-characters.json",
+      "url": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/Japanese/characters/valeriy.json",
+      "sha256": "7fb3fba3bcf268bde71bc02fe3a5a85c457e6b1f6a898c074980755ffb5f8f53"
+    },
+    {
+      "file": "japanese-talents.json",
+      "url": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/Japanese/talents/valeriy.json",
+      "sha256": "a8993e56ef3b4e99cf43ceae766549077aaca3f00c5cc3be25bbf75a8789f7b1"
+    },
+    {
+      "file": "japanese-constellations.json",
+      "url": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/Japanese/constellations/valeriy.json",
+      "sha256": "f1993df9364a0005c5aec6b33cdde2ec7959fe2ce5f1d5091d6a04de17f74324"
+    },
+    {
+      "file": "stats-characters.json",
+      "url": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/stats/characters.json",
+      "selection": "/valeriy",
+      "sha256": "8a6bbfd113094e21441c4cffca9966bffb43918d32e3120620f49a8bc4a1bbf7"
+    },
+    {
+      "file": "stats-talents.json",
+      "url": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/stats/talents.json",
+      "selection": "/valeriy",
+      "sha256": "88d1850bab3d0a0933a981192085bc855da93f43426302839d113b7a9155f0f1"
+    }
+  ]
+}

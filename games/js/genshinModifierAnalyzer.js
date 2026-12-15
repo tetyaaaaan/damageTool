@@ -664,7 +664,7 @@
         }
         if (modifier.category === "reactionCritBonus") {
             const calculable = (finiteNumber(modifier.critRate) || finiteNumber(modifier.critDamage)
-                || valueMapHasFiniteNumber(modifier.valueByRefinement))
+                || hasResolvableValue(modifier))
                 && (modifier.applyTo || []).length > 0;
             return {
                 calculable,

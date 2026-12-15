@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "assetPath": "games/images/genshin/characters/10000137.webp",
+  "gameAssetName": "UI_AvatarIcon_Valeriy",
+  "avatarId": 10000137,
+  "sourceSpriteUrl": "https://ghost.mwb.moe/sprite/1943fdee606a1094e4bb7a4a3c323a652850979b9dd303b1f2ffe263fbd962d7.png",
+  "sourceEvidenceUrl": "https://ghost.mwb.moe/en/genshin/first_meeting/1017",
+  "sourceEvidence": "NpcFirstMetExcelConfigData /131 lists avatarID 10000137 and iconName UI_AvatarIcon_Valeriy.",
+  "notes": "The published game sprite was scaled to 96px and padded to the existing square WebP format."
+}

@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional72CurrentCalcCandidate",
+  "candidateId": "provisional:7.2:weapon:14525",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "targetGameVersion": "7.2",
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "暫定仕様",
+  "sourceRefs": [
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+  ],
+  "weapons": {
+    "14525": {
+      "nameJa": "秘星の聖典",
+      "weaponType": "法器",
+      "rarity": 5,
+      "imagePath": "games/images/genshin/weapons/14525.webp",
+      "gameVersion": "7.2",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+        "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+      ]
+    }
+  },
+  "baseStats": {
+    "weapons": {
+      "14525": {
+        "baseProps": {
+          "4": 44.3358,
+          "22": 0.192
+        },
+        "curveIds": {
+          "4": 1304,
+          "22": 2301
+        },
+        "basePromote": [
+          0,
+          31.1,
+          62.2,
+          93.4,
+          124.5,
+          155.6,
+          186.7
+        ],
+        "growthReferenceWeaponId": "14514",
+        "secondaryStat": "critDamage",
+        "secondaryPropId": "22",
+        "secondaryUnit": "percent",
+        "growthBasis": "Lv.1 ATK and CRIT DMG match 14514; shared growth reproduces release Lv.90 ATK 542 and CRIT DMG 88.2%.",
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+          "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+        ]
+      }
+    }
+  },
+  "weaponEffects": {
+    "14525": {
+      "effectNameJa": "星々の軌跡",
+      "effectTextTemplate": "会心ダメージ+{param1}。元素スキルを発動した時、装備者は「晶質調合」効果を獲得し、元素熟知+{param2}、継続時間20秒。継続期間中、付近にいるチーム内キャラクターが元素反応を起こした時、装備者はさらに「炉中の法則」効果を1層獲得し、追加で元素熟知+{param3}。この効果は最大3層まで重ね掛け可能で、「晶質調合」効果が終了するか、元素スキルを再び発動するまで継続する。\n輝映・星電導：「炉中の法則」1層につき、装備者が与える星電導反応ダメージの会心ダメージが追加で+{param4}。\n装備者が待機中でも、上記の効果を発動できる。",
+      "effectParamsByRefinement": {
+        "1": {
+          "param1": "24%",
+          "param2": "48",
+          "param3": "24",
+          "param4": "12%"
+        },
+        "2": {
+          "param1": "30%",
+          "param2": "60",
+          "param3": "30",
+          "param4": "15%"
+        },
+        "3": {
+          "param1": "36%",
+          "param2": "72",
+          "param3": "36",
+          "param4": "18%"
+        },
+        "4": {
+          "param1": "42%",
+          "param2": "84",
+          "param3": "42",
+          "param4": "21%"
+        },
+        "5": {
+          "param1": "48%",
+          "param2": "96",
+          "param3": "48",
+          "param4": "24%"
+        }
+      },
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+        "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+      ]
+    }
+  },
+  "originalEffectTexts": {
+    "weapons": {
+      "14525": {
+        "nameJa": "星々の軌跡",
+        "originalTextTemplate": "会心ダメージ+{param1}。元素スキルを発動した時、装備者は「晶質調合」効果を獲得し、元素熟知+{param2}、継続時間20秒。継続期間中、付近にいるチーム内キャラクターが元素反応を起こした時、装備者はさらに「炉中の法則」効果を1層獲得し、追加で元素熟知+{param3}。この効果は最大3層まで重ね掛け可能で、「晶質調合」効果が終了するか、元素スキルを再び発動するまで継続する。\n輝映・星電導：「炉中の法則」1層につき、装備者が与える星電導反応ダメージの会心ダメージが追加で+{param4}。\n装備者が待機中でも、上記の効果を発動できる。",
+        "originalParamsByRefinement": {
+          "1": {
+            "param1": "24%",
+            "param2": "48",
+            "param3": "24",
+            "param4": "12%"
+          },
+          "2": {
+            "param1": "30%",
+            "param2": "60",
+            "param3": "30",
+            "param4": "15%"
+          },
+          "3": {
+            "param1": "36%",
+            "param2": "72",
+            "param3": "36",
+            "param4": "18%"
+          },
+          "4": {
+            "param1": "42%",
+            "param2": "84",
+            "param3": "42",
+            "param4": "21%"
+          },
+          "5": {
+            "param1": "48%",
+            "param2": "96",
+            "param3": "48",
+            "param4": "24%"
+          }
+        },
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+          "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+        ],
+        "provenance": {
+          "verification": "savedJapaneseRawSourceText",
+          "textPreserved": true
+        }
+      }
+    }
+  },
+  "weaponModifiers": {
+    "14525": {
+      "modifiers": [
+        {
+          "id": "provisional72_w14525_crit_damage",
+          "effectLabel": "星々の軌跡・常時会心ダメージ",
+          "category": "critBonus",
+          "applyTo": [
+            "critDamage"
+          ],
+          "unit": "percent",
+          "condition": "always",
+          "calculationSupport": "simple",
+          "uidHandling": "includedInUidStats",
+          "valueByRefinement": {
+            "1": 24,
+            "2": 30,
+            "3": 36,
+            "4": 42,
+            "5": 48
+          },
+          "sourceRefs": [
+            "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+            "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+          ]
+        },
+        {
+          "condition": "provisional72_w14525_compounding",
+          "conditionInputActivates": true,
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "targetOwner": "self",
+          "sourceRefs": [
+            "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+            "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+          ],
+          "id": "provisional72_w14525_mastery",
+          "effectLabel": "晶質調合・炉中の法則の元素熟知",
+          "category": "statBonus",
+          "applyTo": [
+            "elementalMastery"
+          ],
+          "unit": "flat",
+          "conditionOptionValues": [
+            "zero",
+            "stack1",
+            "radiance1",
+            "stack2",
+            "radiance2",
+            "stack3",
+            "radiance3"
+          ],
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "zero": 48,
+              "stack1": 72,
+              "radiance1": 72,
+              "stack2": 96,
+              "radiance2": 96,
+              "stack3": 120,
+              "radiance3": 120
+            },
+            "2": {
+              "inactive": 0,
+              "zero": 60,
+              "stack1": 90,
+              "radiance1": 90,
+              "stack2": 120,
+              "radiance2": 120,
+              "stack3": 150,
+              "radiance3": 150
+            },
+            "3": {
+              "inactive": 0,
+              "zero": 72,
+              "stack1": 108,
+              "radiance1": 108,
+              "stack2": 144,
+              "radiance2": 144,
+              "stack3": 180,
+              "radiance3": 180
+            },
+            "4": {
+              "inactive": 0,
+              "zero": 84,
+              "stack1": 126,
+              "radiance1": 126,
+              "stack2": 168,
+              "radiance2": 168,
+              "stack3": 210,
+              "radiance3": 210
+            },
+            "5": {
+              "inactive": 0,
+              "zero": 96,
+              "stack1": 144,
+              "radiance1": 144,
+              "stack2": 192,
+              "radiance2": 192,
+              "stack3": 240,
+              "radiance3": 240
+            }
+          }
+        },
+        {
+          "condition": "provisional72_w14525_compounding",
+          "conditionInputActivates": true,
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "targetOwner": "self",
+          "sourceRefs": [
+            "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/japanese-weapon.json",
+            "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/starsealed-edict/capture-manifest.json"
+          ],
+          "id": "provisional72_w14525_stellar_crit",
+          "effectLabel": "炉中の法則・星電導会心ダメージ",
+          "category": "reactionCritBonus",
+          "applyTo": [
+            "stellarConductCrit"
+          ],
+          "unit": "percent",
+          "conditionOptionValues": [
+            "radiance1",
+            "radiance2",
+            "radiance3"
+          ],
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "zero": 0,
+              "stack1": 0,
+              "radiance1": 12,
+              "stack2": 0,
+              "radiance2": 24,
+              "stack3": 0,
+              "radiance3": 36
+            },
+            "2": {
+              "inactive": 0,
+              "zero": 0,
+              "stack1": 0,
+              "radiance1": 15,
+              "stack2": 0,
+              "radiance2": 30,
+              "stack3": 0,
+              "radiance3": 45
+            },
+            "3": {
+              "inactive": 0,
+              "zero": 0,
+              "stack1": 0,
+              "radiance1": 18,
+              "stack2": 0,
+              "radiance2": 36,
+              "stack3": 0,
+              "radiance3": 54
+            },
+            "4": {
+              "inactive": 0,
+              "zero": 0,
+              "stack1": 0,
+              "radiance1": 21,
+              "stack2": 0,
+              "radiance2": 42,
+              "stack3": 0,
+              "radiance3": 63
+            },
+            "5": {
+              "inactive": 0,
+              "zero": 0,
+              "stack1": 0,
+              "radiance1": 24,
+              "stack2": 0,
+              "radiance2": 48,
+              "stack3": 0,
+              "radiance3": 72
+            }
+          }
+        }
+      ]
+    }
+  },
+  "weaponEffectRegistry": {
+    "weapons": {
+      "14525": {
+        "groups": [
+          {
+            "id": "provisional72_w14525_crit_damage",
+            "name": "星々の軌跡・常時会心ダメージ",
+            "targetOwner": "self",
+            "inputPolicy": "reflected",
+            "activation": {
+              "type": "always"
+            },
+            "modifierIds": [
+              "provisional72_w14525_crit_damage"
+            ]
+          },
+          {
+            "id": "provisional72_w14525_compounding",
+            "name": "晶質調合・炉中の法則の現在状態",
+            "description": "元素スキル発動から20秒間の晶質調合中に、現在の炉中の法則の層数と輝映・星電導状態を指定します。スキル再発動時は0層に戻ります。",
+            "targetOwner": "self",
+            "inputPolicy": "calculate",
+            "activation": {
+              "type": "option",
+              "stateKey": "provisional72_w14525_compounding",
+              "label": "晶質調合・炉中の法則の現在状態",
+              "default": "inactive",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "未発動"
+                },
+                {
+                  "value": "zero",
+                  "label": "晶質調合中・0層"
+                },
+                {
+                  "value": "stack1",
+                  "label": "晶質調合中・1層"
+                },
+                {
+                  "value": "radiance1",
+                  "label": "晶質調合中・1層・輝映・星電導中"
+                },
+                {
+                  "value": "stack2",
+                  "label": "晶質調合中・2層"
+                },
+                {
+                  "value": "radiance2",
+                  "label": "晶質調合中・2層・輝映・星電導中"
+                },
+                {
+                  "value": "stack3",
+                  "label": "晶質調合中・3層"
+                },
+                {
+                  "value": "radiance3",
+                  "label": "晶質調合中・3層・輝映・星電導中"
+                }
+              ]
+            },
+            "modifierIds": [
+              "provisional72_w14525_mastery",
+              "provisional72_w14525_stellar_crit"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "deferredUnknowns": [],
+  "currentCalcClassification": {
+    "14525": {
+      "status": "provisionalCalculable",
+      "siteReady": false,
+      "supported": [
+        "会心ダメージ・元素熟知・星電導会心ダメージ",
+        "晶質調合の有効状態と0〜3層の手入力"
+      ],
+      "futureDPS": [
+        "20秒の期限・元素反応による取得・元素スキル再使用時のリセットの自動追跡"
+      ]
+    }
+  }
+}

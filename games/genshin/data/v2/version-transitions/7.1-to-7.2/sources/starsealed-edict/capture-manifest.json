@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "7.2",
+  "capturedAt": "2026-12-15",
+  "versionEvidence": "https://github.com/theBowja/genshin-db/releases/tag/v5.2.16",
+  "publisherReferences": [
+    "https://genshin.hoyoverse.com/ja/news/detail/167139"
+  ],
+  "corroboration": [
+    "https://gi.gachabase.net/weapons/14525/starsealed-edict/release?lang=en",
+    "https://gachafans.com/genshin/weapons/starsealed-edict"
+  ],
+  "provider": "theBowja/genshin-db",
+  "revision": "8e5badd60b5d894284ccc927a56c9683529d2592",
+  "records": [
+    {
+      "file": "japanese-weapon.json",
+      "url": "https://raw.githubusercontent.com/theBowja/genshin-db/8e5badd60b5d894284ccc927a56c9683529d2592/src/data/Japanese/weapons/starsealededict.json",
+      "sha256": "9a465a9267f6a316d342af103ce3acef170baab00a3455416169785fabd40bd4"
+    }
+  ],
+  "icon": {"url": "https://i.gachabase.net/pytZ5DOdLAlx3eX8wisnOLIvX6EMDfEONd_lg7xar0w/q%3A50/f%3Awebp/plain/gi/assets/ee784be8d4af1e3b6d8be997f8404434.png", "path": "games/images/genshin/weapons/14525.webp", "sha256": "91c2e8ddbb0df9dff82d9f342d1cc63db33e7ef13951c8ed255f335206686b01"}
+}

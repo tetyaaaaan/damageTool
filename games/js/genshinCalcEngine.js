@@ -1947,6 +1947,8 @@
     }
 
     function critBonusApplies(modifier, entry) {
+        if (modifier.reactionTargetsOnly && !entry.directReactionId) return false;
+        if (modifier.targetDirectReactionId && modifier.targetDirectReactionId !== entry.directReactionId) return false;
         if (modifier.excludeDirectReactions === true && entry.directReactionId) return false;
         if (Array.isArray(modifier.targetGroups) && !modifier.targetGroups.includes(entry.group)) return false;
         if (Array.isArray(modifier.targetElements) && !modifier.targetElements.includes(entry.element)) return false;
@@ -2076,6 +2078,7 @@
                 }
             } else if (analysis?.calculation === "additiveBaseDamage" && (modifier.reactionTargetsOnly
                 ? effectiveEntry.directReactionId && additiveReactionApplies(modifier, entryReaction)
+                    && (!Array.isArray(modifier.targetElements) || modifier.targetElements.includes(effectiveEntry.element))
                     && !modifier.excludeTargetEffects?.includes(effectiveEntry.effectId || effectiveEntry.id)
                 : modifierTargetsEntry(modifier, effectiveEntry))) {
                 const additiveValue = modifier.reference

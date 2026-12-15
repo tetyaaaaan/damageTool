@@ -22,7 +22,9 @@
         "/games/genshin/data/v2/version-transitions/7.0-to-7.1/weapons-currentcalc-batch1.json",
         "/games/genshin/data/v2/version-transitions/7.0-to-7.1/weapon14524-currentcalc.json",
         "/games/genshin/data/v2/version-transitions/7.0-to-7.1/weapons-currentcalc-batch2.json",
-        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json"
+        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/valeriy-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json"
     ];
 
     const data = {
@@ -115,12 +117,13 @@
                     }
                 });
             });
-            if (document.originalEffectTexts?.characters) {
-                data.originalEffectTexts.characters ||= {};
-                Object.entries(document.originalEffectTexts.characters).forEach(([id, value]) => {
-                    if (data.characters[id]?.dataStatus === "provisional") data.originalEffectTexts.characters[id] ??= value;
+            ["characters", "weapons"].forEach((dataset) => {
+                if (!document.originalEffectTexts?.[dataset]) return;
+                data.originalEffectTexts[dataset] ||= {};
+                Object.entries(document.originalEffectTexts[dataset]).forEach(([id, value]) => {
+                    if (data[dataset][id]?.dataStatus === "provisional") data.originalEffectTexts[dataset][id] ??= value;
                 });
-            }
+            });
         } catch (error) {
             console.warn(`Genshin provisional data load failed: ${path}`, error);
         }

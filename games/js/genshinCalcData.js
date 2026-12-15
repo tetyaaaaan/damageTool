@@ -34,7 +34,9 @@
     };
 
     const PROVISIONAL_72_PATHS = {
-        provisional72Mitya: "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json"
+        provisional72Mitya: "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json",
+        provisional72Valeriy: "/games/genshin/data/v2/version-transitions/7.1-to-7.2/valeriy-currentcalc.json",
+        provisional72Weapon14525: "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json"
     };
 
     const DISPLAY_DATA_PATHS = {
@@ -997,15 +999,16 @@
                 "talentScalings", "talentModifiers", "constellationModifiers",
                 "weaponEffects", "weaponModifiers"
             ].forEach((dataset) => mergeMissingMap(dataset, document[dataset], document));
-            if (document.originalEffectTexts?.characters) {
+            ["characters", "weapons"].forEach((dataset) => {
+                if (!document.originalEffectTexts?.[dataset]) return;
                 data.originalEffectTexts ||= {};
-                data.originalEffectTexts.characters ||= {};
-                Object.entries(document.originalEffectTexts.characters).forEach(([id, value]) => {
-                    if (summary.targets["characters:" + id] === "provisional") {
-                        data.originalEffectTexts.characters[id] ??= value;
+                data.originalEffectTexts[dataset] ||= {};
+                Object.entries(document.originalEffectTexts[dataset]).forEach(([id, value]) => {
+                    if (summary.targets[dataset + ":" + id] === "provisional") {
+                        data.originalEffectTexts[dataset][id] ??= value;
                     }
                 });
-            }
+            });
             if (targetVersion === "7.0" && Object.keys(document.provisionalCurrentCalcSpecs || {}).length) {
                 Object.keys(document.characters || {}).forEach((characterId) => warnings.push({
                     level: "info", kind: "provisional", characterId,
@@ -1129,7 +1132,7 @@
             data.provisional70StellarSwirl
         ], warnings);
         data.provisional71RuntimeSummary = applyProvisional71Data(data, [data.provisional71Vesna, data.provisional71Vodyanitsa, data.provisional71WeaponsBatch1, data.provisional71Weapon14524, data.provisional71WeaponsBatch2], warnings);
-        data.provisional72RuntimeSummary = applyProvisional70Data(data, [data.provisional72Mitya], warnings, "7.2");
+        data.provisional72RuntimeSummary = applyProvisional70Data(data, [data.provisional72Mitya, data.provisional72Valeriy, data.provisional72Weapon14525], warnings, "7.2");
         data.canonicalRuntimeSummary = applyCanonicalRuntime(data, data.canonicalRuntime, warnings, data.versionBaseline, data.upstreamVersionHead);
         data.warnings = warnings.concat(validateCalcData(data));
         cache = data;

@@ -41,6 +41,12 @@
       "proudSkillGroupIds": { "normal": "13631", "skill": "13632", "burst": "13639" },
       "skillDepotId": "13601",
       "source": {"provider":"MeChen618/AstaPS-Resource","revision":"228a5c3f22bf61702f419a5665508c7d24fae92d","gameVersion":"7.2","files":{"avatarSkillDepot":"ExcelBinOutput/AvatarSkillDepotExcelConfigData.json","avatarSkill":"ExcelBinOutput/AvatarSkillExcelConfigData.json"}}
+    },
+    "10000137": {
+      "skillIds": { "normal": "30601", "skill": "30602", "burst": "30605" },
+      "proudSkillGroupIds": { "normal": "13731", "skill": "13732", "burst": "13739" },
+      "skillDepotId": "13701",
+      "source": {"provider":"MeChen618/AstaPS-Resource","revision":"228a5c3f22bf61702f419a5665508c7d24fae92d","gameVersion":"7.2","files":{"avatar":"ExcelBinOutput/AvatarExcelConfigData.json","avatarSkillDepot":"ExcelBinOutput/AvatarSkillDepotExcelConfigData.json","avatarSkill":"ExcelBinOutput/AvatarSkillExcelConfigData.json"}}
     }
   },
   "bySkillDepotId": {
@@ -1604,6 +1610,12 @@
         "burst": "13639"
       },
       "source": {"provider":"MeChen618/AstaPS-Resource","revision":"228a5c3f22bf61702f419a5665508c7d24fae92d","gameVersion":"7.2","files":{"avatarSkillDepot":"ExcelBinOutput/AvatarSkillDepotExcelConfigData.json","avatarSkill":"ExcelBinOutput/AvatarSkillExcelConfigData.json"}}
+    },
+    "13701": {
+      "skillIds": { "normal": "30601", "skill": "30602", "burst": "30605" },
+      "proudSkillGroupIds": { "normal": "13731", "skill": "13732", "burst": "13739" },
+      "skillDepotId": "13701",
+      "source": {"provider":"MeChen618/AstaPS-Resource","revision":"228a5c3f22bf61702f419a5665508c7d24fae92d","gameVersion":"7.2","files":{"avatar":"ExcelBinOutput/AvatarExcelConfigData.json","avatarSkillDepot":"ExcelBinOutput/AvatarSkillDepotExcelConfigData.json","avatarSkill":"ExcelBinOutput/AvatarSkillExcelConfigData.json"}}
     }
   }
 }

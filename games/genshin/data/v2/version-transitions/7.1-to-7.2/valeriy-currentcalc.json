@@ -1,0 +1,1220 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional72CurrentCalcCandidate",
+  "candidateId": "provisional:7.2:character:10000137",
+  "targetGameVersion": "7.2",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "検証中",
+  "characterId": "10000137",
+  "sourceRefs": [
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/capture-manifest.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-characters.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-characters.json",
+    "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+  ],
+  "currentCalcScope": {
+    "referenceDamage": "物理・雷元素の代表ヒットと条件付き補正。",
+    "manualState": "重撃直前の衝撃エネルギー、進撃指令を得た時の輝映状態・消費量、C2・C6効果の継続中かを手入力。",
+    "notSimulated": [
+      "衝撃エネルギーの取得・消費の時間推移",
+      "シールド耐久値"
+    ],
+    "externalConfirmationRequired": [
+      "実機ダメージ比較",
+      "進撃指令の消費・更新順"
+    ]
+  },
+  "characters": {
+    "10000137": {
+      "nameJa": "バレリー",
+      "rarity": 4,
+      "element": "雷",
+      "weaponType": "片手剣",
+      "constellationJa": "ウルスス・マグヌス座",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-characters.json"
+      ],
+      "imagePath": "/games/images/genshin/characters/10000137.webp"
+    }
+  },
+  "baseStats": {
+    "characters": {
+      "10000137": {
+        "baseProps": {
+          "1": 838.8477,
+          "4": 21.3696,
+          "7": 58.94175
+        },
+        "curveIds": {
+          "1": 104,
+          "4": 204,
+          "7": 104
+        },
+        "promoteProps": [
+          {
+            "1": 0,
+            "4": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "1": 626.6622,
+            "4": 15.96456,
+            "6": 0,
+            "7": 44.0325
+          },
+          {
+            "1": 1071.9221,
+            "4": 27.3078,
+            "6": 0.06,
+            "7": 75.31875
+          },
+          {
+            "1": 1665.6022,
+            "4": 42.43212,
+            "6": 0.12,
+            "7": 117.03375
+          },
+          {
+            "1": 2110.862,
+            "4": 53.77536,
+            "6": 0.12,
+            "7": 148.32
+          },
+          {
+            "1": 2556.122,
+            "4": 65.1186,
+            "6": 0.18,
+            "7": 179.60625
+          },
+          {
+            "1": 3001.382,
+            "4": 76.46184,
+            "6": 0.24,
+            "7": 210.8925
+          }
+        ]
+      }
+    }
+  },
+  "talentScalings": {
+    "10000137": {
+      "normalAttack": {
+        "entries": [
+          {
+            "id": "valeriy_normal_1",
+            "label": "1段ダメージ",
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param1"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 32.4839,
+                  "2": 35.128,
+                  "3": 37.772,
+                  "4": 41.5492,
+                  "5": 44.1932,
+                  "6": 47.215,
+                  "7": 51.3699,
+                  "8": 55.5248,
+                  "9": 59.6798,
+                  "10": 64.2124,
+                  "11": 68.745,
+                  "12": 73.2777,
+                  "13": 77.8103,
+                  "14": 82.343,
+                  "15": 86.8756
+                }
+              }
+            ]
+          },
+          {
+            "id": "valeriy_normal_2",
+            "label": "2段ダメージ",
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param2"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 29.326,
+                  "2": 31.713,
+                  "3": 34.1,
+                  "4": 37.51,
+                  "5": 39.897,
+                  "6": 42.625,
+                  "7": 46.376,
+                  "8": 50.127,
+                  "9": 53.878,
+                  "10": 57.97,
+                  "11": 62.062,
+                  "12": 66.154,
+                  "13": 70.246,
+                  "14": 74.338,
+                  "15": 78.43
+                }
+              }
+            ]
+          },
+          {
+            "id": "valeriy_normal_3",
+            "label": "3段ダメージ",
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param3"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 45.4175,
+                  "2": 49.1142,
+                  "3": 52.811,
+                  "4": 58.0921,
+                  "5": 61.7889,
+                  "6": 66.0137,
+                  "7": 71.823,
+                  "8": 77.6322,
+                  "9": 83.4414,
+                  "10": 89.7787,
+                  "11": 96.116,
+                  "12": 102.4533,
+                  "13": 108.7907,
+                  "14": 115.128,
+                  "15": 121.4653
+                }
+              }
+            ]
+          },
+          {
+            "id": "valeriy_charged",
+            "label": "重撃ダメージ",
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param4"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 100.276,
+                  "2": 108.438,
+                  "3": 116.6,
+                  "4": 128.26,
+                  "5": 136.422,
+                  "6": 145.75,
+                  "7": 158.576,
+                  "8": 171.402,
+                  "9": 184.228,
+                  "10": 198.22,
+                  "11": 212.212,
+                  "12": 226.204,
+                  "13": 240.196,
+                  "14": 254.188,
+                  "15": 268.18
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "valeriy_impact_energy",
+                "values": [
+                  "below"
+                ],
+                "defaultValue": "below"
+              }
+            ]
+          },
+          {
+            "id": "valeriy_cannon",
+            "label": "重砲直射・至近爆撃ダメージ",
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param5"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 229.2,
+                  "2": 246.39,
+                  "3": 263.58,
+                  "4": 286.5,
+                  "5": 303.69,
+                  "6": 320.88,
+                  "7": 343.8,
+                  "8": 366.72,
+                  "9": 389.64,
+                  "10": 412.56,
+                  "11": 435.48,
+                  "12": 458.4,
+                  "13": 487.05,
+                  "14": 515.7,
+                  "15": 544.35
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "valeriy_impact_energy",
+                "values": [
+                  "ready"
+                ],
+                "defaultValue": "below"
+              }
+            ]
+          },
+          {
+            "id": "valeriy_plunge",
+            "label": "落下期間のダメージ",
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param11"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 63.9324,
+                  "2": 69.1362,
+                  "3": 74.34,
+                  "4": 81.774,
+                  "5": 86.9778,
+                  "6": 92.925,
+                  "7": 101.1024,
+                  "8": 109.2798,
+                  "9": 117.4572,
+                  "10": 126.378,
+                  "11": 135.2988,
+                  "12": 144.2196,
+                  "13": 153.1404,
+                  "14": 162.0612,
+                  "15": 170.982
+                }
+              }
+            ]
+          },
+          {
+            "id": "valeriy_plunge_low",
+            "label": "低空落下攻撃ダメージ",
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param12"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 127.8377,
+                  "2": 138.2431,
+                  "3": 148.6485,
+                  "4": 163.5134,
+                  "5": 173.9187,
+                  "6": 185.8106,
+                  "7": 202.162,
+                  "8": 218.5133,
+                  "9": 234.8646,
+                  "10": 252.7025,
+                  "11": 270.5403,
+                  "12": 288.3781,
+                  "13": 306.2159,
+                  "14": 324.0537,
+                  "15": 341.8915
+                }
+              }
+            ]
+          },
+          {
+            "id": "valeriy_plunge_high",
+            "label": "高空落下攻撃ダメージ",
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "hitCount": 1,
+            "source": {
+              "section": "combat1",
+              "param": "param13"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 159.6762,
+                  "2": 172.6731,
+                  "3": 185.67,
+                  "4": 204.237,
+                  "5": 217.2339,
+                  "6": 232.0875,
+                  "7": 252.5112,
+                  "8": 272.9349,
+                  "9": 293.3586,
+                  "10": 315.639,
+                  "11": 337.9194,
+                  "12": 360.1998,
+                  "13": 382.4802,
+                  "14": 404.7606,
+                  "15": 427.041
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "skill": {
+        "entries": [
+          {
+            "id": "valeriy_skill",
+            "label": "スキルダメージ",
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat2",
+              "param": "param1"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 166,
+                  "2": 178.45,
+                  "3": 190.9,
+                  "4": 207.5,
+                  "5": 219.95,
+                  "6": 232.4,
+                  "7": 249,
+                  "8": 265.6,
+                  "9": 282.2,
+                  "10": 298.8,
+                  "11": 315.4,
+                  "12": 332,
+                  "13": 352.75,
+                  "14": 373.5,
+                  "15": 394.25
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "burst": {
+        "entries": [
+          {
+            "id": "valeriy_burst",
+            "label": "発動ダメージ",
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat3",
+              "param": "param1"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 135.12,
+                  "2": 145.254,
+                  "3": 155.388,
+                  "4": 168.9,
+                  "5": 179.034,
+                  "6": 189.168,
+                  "7": 202.68,
+                  "8": 216.192,
+                  "9": 229.704,
+                  "10": 243.216,
+                  "11": 256.728,
+                  "12": 270.24,
+                  "13": 287.13,
+                  "14": 304.02,
+                  "15": 320.91
+                }
+              }
+            ]
+          },
+          {
+            "id": "valeriy_burst_shell",
+            "label": "雷霰重弾ダメージ",
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "hitCount": 1,
+            "source": {
+              "section": "combat3",
+              "param": "param2"
+            },
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json",
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/stats-talents.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 31.52,
+                  "2": 33.884,
+                  "3": 36.248,
+                  "4": 39.4,
+                  "5": 41.764,
+                  "6": 44.128,
+                  "7": 47.28,
+                  "8": 50.432,
+                  "9": 53.584,
+                  "10": 56.736,
+                  "11": 59.888,
+                  "12": 63.04,
+                  "13": 66.98,
+                  "14": 70.92,
+                  "15": 74.86
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "characterTalents": {
+    "10000137": {
+      "normalAttack": {
+        "nameJa": "近衛戦法・剣攻盾守",
+        "normalDescriptionJa": "通常攻撃\n剣による最大3段の連続攻撃を行う。\n\n重撃\n一定のスタミナを消費して前方へとびかかり、叩き付け攻撃で周囲の敵に物理ダメージを与える。\nバレリーが40以上の**衝撃エネルギー**を所持している時、すべての衝撃エネルギーを消費し、代わりに特殊重撃**重砲直射・至近爆撃**を行う。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。****"
+      },
+      "skill": {
+        "nameJa": "攻勢防御・要塞突撃",
+        "descriptionJa": "盾を構えて前方に突撃し、雷元素範囲ダメージを与え、**衝撃エネルギー**を40獲得し、蓄雷シールドを展開する。\n蓄雷シールドのダメージ吸収量はバレリーの攻撃力によって決まり、雷元素ダメージに対して250%の吸収効果を持つ。"
+      },
+      "burst": {
+        "nameJa": "集中砲火・雷弾強襲",
+        "descriptionJa": "周囲の敵に雷元素範囲ダメージを与え、上空へ向けて雷霰重弾を発射する。雷霰重弾は弾幕となって地上へ降り注ぎ、周囲の敵に雷元素範囲ダメージを与える。"
+      },
+      "passives": [
+        {
+          "sourceId": "passive1",
+          "nameJa": "弾幕攻撃の奇襲",
+          "descriptionJa": "元素爆発**集中砲火・雷弾強襲**の雷霰重弾が降っている間、付近にいるチーム内の他のフィールド上キャラクターによる雷元素攻撃が敵に命中した時、バレリーは**衝撃エネルギー**を5獲得する。元素爆発の発動1回につき、この方法で獲得できる衝撃エネルギーは最大80まで。"
+        },
+        {
+          "sourceId": "passive2",
+          "nameJa": "突破口への突撃",
+          "descriptionJa": "**進撃指令**が強化される。特殊重撃**重砲直射・至近爆撃**を行う際、**衝撃エネルギー**を1消費するごとに、進撃指令のダメージアップ効果をさらにアップさせる。\n・バレリーが輝映・星電導状態にある場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.9%分アップする。\n・バレリーが輝映・星電導状態にない場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.3%分アップする。"
+        },
+        {
+          "sourceId": "passive3",
+          "nameJa": "極寒適応性",
+          "descriptionJa": "**極星フィールド**内にいる時、バレリーは輝映・星電導状態に入る。"
+        },
+        {
+          "sourceId": "passive4",
+          "nameJa": "氷原行動情報",
+          "descriptionJa": "スネージナヤ（ナド・クライを除く）で20時間かかる探索任務を完了した時、獲得する報酬+25%。"
+        }
+      ]
+    }
+  },
+  "characterConstellations": {
+    "10000137": {
+      "constellations": {
+        "1": {
+          "nameJa": "持続的制圧の法則",
+          "effectText": "特殊重撃**重砲直射・至近爆撃**を行った後、バレリーの元素エネルギーが6回復する。特殊重撃を行う際に消費した**衝撃エネルギー**が40を超えている場合、超えた分10につき、バレリーの元素エネルギーが追加で1.5回復する。1回の特殊重撃重砲直射・至近爆撃につき、この方法による元素エネルギーの回復量は最大15まで。この効果は15秒ごとに最大1回まで発動可能。\nまた、戦闘状態に入るたびに、バレリーが初めて元素スキル**攻勢防御・要塞突撃**を発動する際、通常の150%に相当する衝撃エネルギーを追加で獲得する。"
+        },
+        "2": {
+          "nameJa": "一斉突撃の陣構え",
+          "effectText": "元素スキル**攻勢防御・要塞突撃**を発動してから18秒間、付近にいるチームのキャラクター全員の元素熟知+100。\nまた、蓄雷シールドの展開中にバレリーの**衝撃エネルギー**が上限に達した場合、衝撃エネルギーを獲得できる効果が発動すると、代わりに蓄雷シールドのダメージ吸収量をアップさせる。衝撃エネルギーが上限を1超過するごとに、蓄雷シールドのダメージ吸収量がバレリーの攻撃力の8%分アップする。この方法で変換できる上限を超過した衝撃エネルギーは最大20まで。"
+        },
+        "3": {
+          "nameJa": "白兵戦への心構え",
+          "effectText": "通常攻撃**近衛戦法・剣攻盾守**のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "4": {
+          "nameJa": "消耗を恐れぬ意思",
+          "effectText": "**衝撃エネルギー**の上限+30、獲得効率+30%。\nさらに、固有天賦**弾幕攻撃の奇襲**の効果が強化される。元素爆発を発動するたび、この天賦によって最大104の衝撃エネルギーを獲得できる。固有天賦「弾幕攻撃の奇襲」を解放する必要がある。"
+        },
+        "5": {
+          "nameJa": "各個撃破の気負い",
+          "effectText": "元素スキル**攻勢防御・要塞突撃**のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "6": {
+          "nameJa": "敵陣をも貫く威厳",
+          "effectText": "特殊重撃**重砲直射・至近爆撃**および元素爆発**集中砲火・雷弾強襲**の雷霰重弾が強化される。与えるダメージ+100%、さらに敵に命中後7秒間、その敵が受ける雷元素ダメージの会心率+10%。もし受ける雷元素ダメージが星電導反応ダメージである場合、さらにそのダメージの会心ダメージ+40%。"
+        }
+      }
+    }
+  },
+  "originalEffectTexts": {
+    "characters": {
+      "10000137": {
+        "talents": {
+          "combat1": {
+            "nameJa": "近衛戦法・剣攻盾守",
+            "originalText": "通常攻撃\n剣による最大3段の連続攻撃を行う。\n\n重撃\n一定のスタミナを消費して前方へとびかかり、叩き付け攻撃で周囲の敵に物理ダメージを与える。\nバレリーが40以上の**衝撃エネルギー**を所持している時、すべての衝撃エネルギーを消費し、代わりに特殊重撃**重砲直射・至近爆撃**を行う。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。****",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          },
+          "combat2": {
+            "nameJa": "攻勢防御・要塞突撃",
+            "originalText": "盾を構えて前方に突撃し、雷元素範囲ダメージを与え、**衝撃エネルギー**を40獲得し、蓄雷シールドを展開する。\n蓄雷シールドのダメージ吸収量はバレリーの攻撃力によって決まり、雷元素ダメージに対して250%の吸収効果を持つ。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          },
+          "combat3": {
+            "nameJa": "集中砲火・雷弾強襲",
+            "originalText": "周囲の敵に雷元素範囲ダメージを与え、上空へ向けて雷霰重弾を発射する。雷霰重弾は弾幕となって地上へ降り注ぎ、周囲の敵に雷元素範囲ダメージを与える。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive1": {
+            "nameJa": "弾幕攻撃の奇襲",
+            "originalText": "元素爆発**集中砲火・雷弾強襲**の雷霰重弾が降っている間、付近にいるチーム内の他のフィールド上キャラクターによる雷元素攻撃が敵に命中した時、バレリーは**衝撃エネルギー**を5獲得する。元素爆発の発動1回につき、この方法で獲得できる衝撃エネルギーは最大80まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive2": {
+            "nameJa": "突破口への突撃",
+            "originalText": "**進撃指令**が強化される。特殊重撃**重砲直射・至近爆撃**を行う際、**衝撃エネルギー**を1消費するごとに、進撃指令のダメージアップ効果をさらにアップさせる。\n・バレリーが輝映・星電導状態にある場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.9%分アップする。\n・バレリーが輝映・星電導状態にない場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.3%分アップする。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive3": {
+            "nameJa": "極寒適応性",
+            "originalText": "**極星フィールド**内にいる時、バレリーは輝映・星電導状態に入る。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          },
+          "passive4": {
+            "nameJa": "氷原行動情報",
+            "originalText": "スネージナヤ（ナド・クライを除く）で20時間かかる探索任務を完了した時、獲得する報酬+25%。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+            ]
+          }
+        },
+        "constellations": {
+          "1": {
+            "nameJa": "持続的制圧の法則",
+            "originalText": "特殊重撃**重砲直射・至近爆撃**を行った後、バレリーの元素エネルギーが6回復する。特殊重撃を行う際に消費した**衝撃エネルギー**が40を超えている場合、超えた分10につき、バレリーの元素エネルギーが追加で1.5回復する。1回の特殊重撃重砲直射・至近爆撃につき、この方法による元素エネルギーの回復量は最大15まで。この効果は15秒ごとに最大1回まで発動可能。\nまた、戦闘状態に入るたびに、バレリーが初めて元素スキル**攻勢防御・要塞突撃**を発動する際、通常の150%に相当する衝撃エネルギーを追加で獲得する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "2": {
+            "nameJa": "一斉突撃の陣構え",
+            "originalText": "元素スキル**攻勢防御・要塞突撃**を発動してから18秒間、付近にいるチームのキャラクター全員の元素熟知+100。\nまた、蓄雷シールドの展開中にバレリーの**衝撃エネルギー**が上限に達した場合、衝撃エネルギーを獲得できる効果が発動すると、代わりに蓄雷シールドのダメージ吸収量をアップさせる。衝撃エネルギーが上限を1超過するごとに、蓄雷シールドのダメージ吸収量がバレリーの攻撃力の8%分アップする。この方法で変換できる上限を超過した衝撃エネルギーは最大20まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "3": {
+            "nameJa": "白兵戦への心構え",
+            "originalText": "通常攻撃**近衛戦法・剣攻盾守**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "4": {
+            "nameJa": "消耗を恐れぬ意思",
+            "originalText": "**衝撃エネルギー**の上限+30、獲得効率+30%。\nさらに、固有天賦**弾幕攻撃の奇襲**の効果が強化される。元素爆発を発動するたび、この天賦によって最大104の衝撃エネルギーを獲得できる。固有天賦「弾幕攻撃の奇襲」を解放する必要がある。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "5": {
+            "nameJa": "各個撃破の気負い",
+            "originalText": "元素スキル**攻勢防御・要塞突撃**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ]
+          },
+          "6": {
+            "nameJa": "敵陣をも貫く威厳",
+            "originalText": "特殊重撃**重砲直射・至近爆撃**および元素爆発**集中砲火・雷弾強襲**の雷霰重弾が強化される。与えるダメージ+100%、さらに敵に命中後7秒間、その敵が受ける雷元素ダメージの会心率+10%。もし受ける雷元素ダメージが星電導反応ダメージである場合、さらにそのダメージの会心ダメージ+40%。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "talentModifiers": {
+    "10000137": {
+      "passives": [
+        {
+          "sourceId": "combat1",
+          "name": "近衛戦法・剣攻盾守",
+          "modifiers": [
+            {
+              "sourceText": "通常攻撃\n剣による最大3段の連続攻撃を行う。\n\n重撃\n一定のスタミナを消費して前方へとびかかり、叩き付け攻撃で周囲の敵に物理ダメージを与える。\nバレリーが40以上の**衝撃エネルギー**を所持している時、すべての衝撃エネルギーを消費し、代わりに特殊重撃**重砲直射・至近爆撃**を行う。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。****",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+              ],
+              "id": "valeriy_impact_energy_input",
+              "effectLabel": "特殊重撃の切替",
+              "category": "damageBonus",
+              "applyTo": [
+                "chargedAttackDamageBonus"
+              ],
+              "uidHandling": "conditional",
+              "condition": "active",
+              "calculationSupport": "simple",
+              "conditionGroupId": "valeriy_impact_energy",
+              "conditionInput": {
+                "type": "option",
+                "label": "衝撃エネルギー",
+                "help": "重撃直前の所持状態を選びます。40以上で特殊重撃になります。",
+                "options": [
+                  {
+                    "value": "below",
+                    "label": "40未満"
+                  },
+                  {
+                    "value": "ready",
+                    "label": "40以上"
+                  }
+                ],
+                "defaultValue": "below"
+              },
+              "conditionInputActivates": true,
+              "targetOwner": "self",
+              "unit": "percent",
+              "value": 0,
+              "targetEffect": "valeriy_cannon",
+              "conditionOptionValue": "ready",
+              "shareConditionAcrossSources": true
+            },
+            {
+              "category": "additiveBaseDamage",
+              "targetOwner": "activeCharacter",
+              "unit": "percentOfReference",
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeAppliedStatBonuses": true
+              },
+              "uidHandling": "conditional",
+              "calculationSupport": "special",
+              "condition": "active",
+              "targetElements": [
+                "雷"
+              ],
+              "conditionGroupId": "valeriy_advance_order",
+              "conditionInputActivates": true,
+              "shareConditionAcrossSources": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "進撃指令の状態",
+                "help": "特殊重撃後18秒以内で、有効な層が1層以上残っている場合の1ヒット分。輝映状態は進撃指令を得た時のバレリーの状態です。",
+                "defaultValue": "inactive",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "進撃指令なし"
+                  },
+                  {
+                    "value": "electro",
+                    "label": "進撃指令あり・輝映状態なし"
+                  },
+                  {
+                    "value": "stellar",
+                    "label": "進撃指令あり・輝映・星電導状態"
+                  }
+                ]
+              },
+              "applyTo": [
+                "electroDamageBonus"
+              ],
+              "excludeDirectReactions": true,
+              "id": "valeriy_order_electro",
+              "effectLabel": "進撃指令（通常の雷）",
+              "sourceText": "特殊重撃後の進撃指令。輝映状態に応じて出場キャラクターの対応するダメージ1ヒットにバレリーの攻撃力参照の基礎加算を行う。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+              ],
+              "conditionOptionValue": "electro",
+              "levelSource": "normalAttack",
+              "valueByLevel": {
+                "1": 24.32,
+                "2": 26.144,
+                "3": 27.968,
+                "4": 30.4,
+                "5": 32.224,
+                "6": 34.048,
+                "7": 36.48,
+                "8": 38.912,
+                "9": 41.344,
+                "10": 43.776,
+                "11": 46.208,
+                "12": 48.64,
+                "13": 51.68,
+                "14": 54.72,
+                "15": 57.76
+              }
+            },
+            {
+              "category": "additiveBaseDamage",
+              "targetOwner": "activeCharacter",
+              "unit": "percentOfReference",
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeAppliedStatBonuses": true
+              },
+              "uidHandling": "conditional",
+              "calculationSupport": "special",
+              "condition": "active",
+              "targetElements": [
+                "雷"
+              ],
+              "conditionGroupId": "valeriy_advance_order",
+              "conditionInputActivates": true,
+              "shareConditionAcrossSources": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "進撃指令の状態",
+                "help": "特殊重撃後18秒以内で、有効な層が1層以上残っている場合の1ヒット分。輝映状態は進撃指令を得た時のバレリーの状態です。",
+                "defaultValue": "inactive",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "進撃指令なし"
+                  },
+                  {
+                    "value": "electro",
+                    "label": "進撃指令あり・輝映状態なし"
+                  },
+                  {
+                    "value": "stellar",
+                    "label": "進撃指令あり・輝映・星電導状態"
+                  }
+                ]
+              },
+              "applyTo": [
+                "stellarConductDamage"
+              ],
+              "reactionTargetsOnly": true,
+              "id": "valeriy_order_stellar",
+              "effectLabel": "進撃指令（雷の星電導）",
+              "sourceText": "特殊重撃後の進撃指令。輝映状態に応じて出場キャラクターの対応するダメージ1ヒットにバレリーの攻撃力参照の基礎加算を行う。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+              ],
+              "conditionOptionValue": "stellar",
+              "levelSource": "normalAttack",
+              "valueByLevel": {
+                "1": 72.96,
+                "2": 78.432,
+                "3": 83.904,
+                "4": 91.2,
+                "5": 96.672,
+                "6": 102.144,
+                "7": 109.44,
+                "8": 116.736,
+                "9": 124.032,
+                "10": 131.328,
+                "11": 138.624,
+                "12": 145.92,
+                "13": 155.04,
+                "14": 164.16,
+                "15": 173.28
+              }
+            }
+          ]
+        },
+        {
+          "sourceId": "passive2",
+          "name": "突破口への突撃",
+          "modifiers": [
+            {
+              "category": "additiveBaseDamage",
+              "targetOwner": "activeCharacter",
+              "unit": "percentOfReference",
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeAppliedStatBonuses": true
+              },
+              "uidHandling": "conditional",
+              "calculationSupport": "special",
+              "condition": "active",
+              "targetElements": [
+                "雷"
+              ],
+              "applyTo": [
+                "electroDamageBonus"
+              ],
+              "excludeDirectReactions": true,
+              "id": "valeriy_order_a4_electro",
+              "effectLabel": "進撃指令・消費エネルギーによる加算（通常の雷）",
+              "sourceText": "**進撃指令**が強化される。特殊重撃**重砲直射・至近爆撃**を行う際、**衝撃エネルギー**を1消費するごとに、進撃指令のダメージアップ効果をさらにアップさせる。\n・バレリーが輝映・星電導状態にある場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.9%分アップする。\n・バレリーが輝映・星電導状態にない場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.3%分アップする。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+              ],
+              "conditionGroupId": "valeriy_advance_order_consumed",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "stack",
+                "label": "進撃指令を得た時の衝撃エネルギー消費量",
+                "min": 0,
+                "max": 100,
+                "unit": "",
+                "help": "消費量40～100（4凸以上は130）。消費量未指定なら0。",
+                "default": 0
+              },
+              "stack": {
+                "min": 0,
+                "max": 100,
+                "default": 0,
+                "maxByConstellation": {
+                  "4": 130
+                }
+              },
+              "minimumConditionStack": 40,
+              "valuePerStack": 0.3,
+              "requiredCondition": {
+                "source": "talent:combat1",
+                "conditionGroupId": "valeriy_advance_order",
+                "options": [
+                  "electro"
+                ],
+                "allowConditionInputActivation": true
+              }
+            },
+            {
+              "category": "additiveBaseDamage",
+              "targetOwner": "activeCharacter",
+              "unit": "percentOfReference",
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeAppliedStatBonuses": true
+              },
+              "uidHandling": "conditional",
+              "calculationSupport": "special",
+              "condition": "active",
+              "targetElements": [
+                "雷"
+              ],
+              "applyTo": [
+                "stellarConductDamage"
+              ],
+              "reactionTargetsOnly": true,
+              "id": "valeriy_order_a4_stellar",
+              "effectLabel": "進撃指令・消費エネルギーによる加算（雷の星電導）",
+              "sourceText": "**進撃指令**が強化される。特殊重撃**重砲直射・至近爆撃**を行う際、**衝撃エネルギー**を1消費するごとに、進撃指令のダメージアップ効果をさらにアップさせる。\n・バレリーが輝映・星電導状態にある場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.9%分アップする。\n・バレリーが輝映・星電導状態にない場合、衝撃エネルギーを1消費するごとに進撃指令のダメージアップ効果をバレリーの攻撃力の0.3%分アップする。",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-talents.json"
+              ],
+              "conditionGroupId": "valeriy_advance_order_consumed",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "stack",
+                "label": "進撃指令を得た時の衝撃エネルギー消費量",
+                "min": 0,
+                "max": 100,
+                "unit": "",
+                "help": "消費量40～100（4凸以上は130）。消費量未指定なら0。",
+                "default": 0
+              },
+              "stack": {
+                "min": 0,
+                "max": 100,
+                "default": 0,
+                "maxByConstellation": {
+                  "4": 130
+                }
+              },
+              "minimumConditionStack": 40,
+              "valuePerStack": 0.9,
+              "requiredCondition": {
+                "source": "talent:combat1",
+                "conditionGroupId": "valeriy_advance_order",
+                "options": [
+                  "stellar"
+                ],
+                "allowConditionInputActivation": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "constellationModifiers": {
+    "10000137": {
+      "constellations": {
+        "2": [
+          {
+            "sourceText": "元素スキル**攻勢防御・要塞突撃**を発動してから18秒間、付近にいるチームのキャラクター全員の元素熟知+100。\nまた、蓄雷シールドの展開中にバレリーの**衝撃エネルギー**が上限に達した場合、衝撃エネルギーを獲得できる効果が発動すると、代わりに蓄雷シールドのダメージ吸収量をアップさせる。衝撃エネルギーが上限を1超過するごとに、蓄雷シールドのダメージ吸収量がバレリーの攻撃力の8%分アップする。この方法で変換できる上限を超過した衝撃エネルギーは最大20まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ],
+            "id": "valeriy_skill_em",
+            "effectLabel": "元素スキル後18秒間・チームの元素熟知",
+            "uidHandling": "conditional",
+            "calculationSupport": "simple",
+            "condition": "active",
+            "category": "statBonus",
+            "applyTo": [
+              "elementalMastery"
+            ],
+            "targetOwner": "team",
+            "unit": "flat",
+            "value": 100,
+            "conditionGroupId": "valeriy_c2_after_skill",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionOptionValue": "active",
+            "conditionInput": {
+              "type": "option",
+              "label": "C2・攻勢防御・要塞突撃の発動後18秒間",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "効果なし"
+                },
+                {
+                  "value": "active",
+                  "label": "発動後18秒以内"
+                }
+              ]
+            }
+          }
+        ],
+        "3": [
+          {
+            "sourceText": "通常攻撃**近衛戦法・剣攻盾守**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ],
+            "id": "valeriy_talent_normal",
+            "effectLabel": "通常攻撃 Lv.+3（最終天賦レベルに含む）",
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "normalTalentLevel"
+            ],
+            "uidHandling": "includedInUidTalentLevels",
+            "condition": "always",
+            "calculationSupport": "displayOnly",
+            "value": 3
+          }
+        ],
+        "5": [
+          {
+            "sourceText": "元素スキル**攻勢防御・要塞突撃**のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ],
+            "id": "valeriy_talent_skill",
+            "effectLabel": "元素スキル Lv.+3（最終天賦レベルに含む）",
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "skillTalentLevel"
+            ],
+            "uidHandling": "includedInUidTalentLevels",
+            "condition": "always",
+            "calculationSupport": "displayOnly",
+            "value": 3
+          }
+        ],
+        "6": [
+          {
+            "sourceText": "特殊重撃**重砲直射・至近爆撃**および元素爆発**集中砲火・雷弾強襲**の雷霰重弾が強化される。与えるダメージ+100%、さらに敵に命中後7秒間、その敵が受ける雷元素ダメージの会心率+10%。もし受ける雷元素ダメージが星電導反応ダメージである場合、さらにそのダメージの会心ダメージ+40%。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ],
+            "id": "valeriy_cannon_shell_bonus",
+            "effectLabel": "特殊重撃・雷霰重弾のダメージ",
+            "uidHandling": "conditional",
+            "calculationSupport": "simple",
+            "condition": "always",
+            "category": "damageBonus",
+            "applyTo": [
+              "chargedAttackDamageBonus",
+              "burstDamageBonus"
+            ],
+            "targetOwner": "self",
+            "unit": "percent",
+            "value": 100,
+            "targetEffect": [
+              "valeriy_cannon",
+              "valeriy_burst_shell"
+            ]
+          },
+          {
+            "sourceText": "特殊重撃**重砲直射・至近爆撃**および元素爆発**集中砲火・雷弾強襲**の雷霰重弾が強化される。与えるダメージ+100%、さらに敵に命中後7秒間、その敵が受ける雷元素ダメージの会心率+10%。もし受ける雷元素ダメージが星電導反応ダメージである場合、さらにそのダメージの会心ダメージ+40%。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ],
+            "id": "valeriy_crit_rate",
+            "effectLabel": "特殊重撃・雷霰重弾命中後7秒間・雷ダメージ会心率",
+            "uidHandling": "conditional",
+            "calculationSupport": "simple",
+            "condition": "active",
+            "category": "critBonus",
+            "applyTo": [
+              "critRate"
+            ],
+            "targetOwner": "team",
+            "conditionGroupId": "valeriy_c6_enemy_hit",
+            "shareConditionAcrossSources": true,
+            "unit": "percent",
+            "value": 10,
+            "targetElements": [
+              "雷"
+            ],
+            "conditionInput": {
+              "type": "option",
+              "label": "C6・特殊重撃または雷霰重弾が敵に命中後",
+              "help": "命中した敵に対して7秒間有効。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "効果なし"
+                },
+                {
+                  "value": "hit",
+                  "label": "命中後7秒以内"
+                }
+              ]
+            },
+            "conditionInputActivates": true,
+            "conditionOptionValue": "hit"
+          },
+          {
+            "sourceText": "特殊重撃**重砲直射・至近爆撃**および元素爆発**集中砲火・雷弾強襲**の雷霰重弾が強化される。与えるダメージ+100%、さらに敵に命中後7秒間、その敵が受ける雷元素ダメージの会心率+10%。もし受ける雷元素ダメージが星電導反応ダメージである場合、さらにそのダメージの会心ダメージ+40%。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.1-to-7.2/sources/valeriy-currentcalc/japanese-constellations.json"
+            ],
+            "id": "valeriy_stellar_crit_dmg",
+            "effectLabel": "特殊重撃・雷霰重弾命中後7秒間・雷の星電導ダメージ会心ダメージ",
+            "uidHandling": "conditional",
+            "calculationSupport": "simple",
+            "condition": "active",
+            "category": "critBonus",
+            "applyTo": [
+              "critDamage"
+            ],
+            "targetOwner": "team",
+            "conditionGroupId": "valeriy_c6_enemy_hit",
+            "shareConditionAcrossSources": true,
+            "unit": "percent",
+            "value": 40,
+            "reactionTargetsOnly": true,
+            "targetElements": [
+              "雷"
+            ],
+            "targetDirectReactionId": "stellarConduct",
+            "conditionInput": {
+              "type": "option",
+              "label": "C6・特殊重撃または雷霰重弾が敵に命中後",
+              "help": "命中した敵に対して7秒間有効。",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "効果なし"
+                },
+                {
+                  "value": "hit",
+                  "label": "命中後7秒以内"
+                }
+              ]
+            },
+            "conditionInputActivates": true,
+            "conditionOptionValue": "hit"
+          }
+        ]
+      }
+    }
+  }
+}

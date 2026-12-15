@@ -231,6 +231,7 @@
     };
 
     const MODIFIER_TARGET_LABELS = {
+        stellarConductCrit: "星電導の会心ダメージ",
         stellarConductBaseDamageBonus: "星電導基礎ダメージ",
         stellarSwirlBaseDamageBonus: "星拡散基礎ダメージ",
         atk: "攻撃力", atkFlat: "攻撃力", atkPercent: "攻撃力",

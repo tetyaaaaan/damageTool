@@ -1,0 +1,66 @@
+{
+  "base": {
+    "hp": 838.8477,
+    "attack": 21.3696,
+    "defense": 58.94175,
+    "critrate": 0.05,
+    "critdmg": 0.5
+  },
+  "curve": {
+    "hp": "GROW_CURVE_HP_S4",
+    "attack": "GROW_CURVE_ATTACK_S4",
+    "defense": "GROW_CURVE_HP_S4"
+  },
+  "specialized": "FIGHT_PROP_ATTACK_PERCENT",
+  "promotion": [
+    {
+      "maxlevel": 20,
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "specialized": 0
+    },
+    {
+      "maxlevel": 40,
+      "hp": 626.6622,
+      "attack": 15.96456,
+      "defense": 44.0325,
+      "specialized": 0
+    },
+    {
+      "maxlevel": 50,
+      "hp": 1071.9221,
+      "attack": 27.3078,
+      "defense": 75.31875,
+      "specialized": 0.06
+    },
+    {
+      "maxlevel": 60,
+      "hp": 1665.6022,
+      "attack": 42.43212,
+      "defense": 117.03375,
+      "specialized": 0.12
+    },
+    {
+      "maxlevel": 70,
+      "hp": 2110.862,
+      "attack": 53.77536,
+      "defense": 148.32,
+      "specialized": 0.12
+    },
+    {
+      "maxlevel": 80,
+      "hp": 2556.122,
+      "attack": 65.1186,
+      "defense": 179.60625,
+      "specialized": 0.18
+    },
+    {
+      "maxlevel": 90,
+      "hp": 3001.382,
+      "attack": 76.46184,
+      "defense": 210.8925,
+      "specialized": 0.24
+    }
+  ]
+}
