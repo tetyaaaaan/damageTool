@@ -4,7 +4,7 @@ const test=require("node:test");
 const fs=require("node:fs");
 const path=require("node:path");
 const vm=require("node:vm");
-const {createScenarioHarness,prepareScenarioInputs}=require("./helpers/calcScenarioHarness.cjs");
+const {createScenarioHarness,prepareScenarioInputs,setConditionElement}=require("./helpers/calcScenarioHarness.cjs");
 const ID="10000137";
 const root=path.resolve(__dirname,"../..");
 const overlay=require("../../games/genshin/data/v2/version-transitions/7.1-to-7.2/valeriy-currentcalc.json");
@@ -103,9 +103,55 @@ test("Valeriy support uses provider Normal Attack level and ATK on Electro Stell
     const payload=f.calculate();
     close(payload.context.effectiveStats.elementalMastery,200);
     const active=f.engine.collectActiveModifiers(f.calcData,payload.context);
-    const probe=(element,directReactionId)=>f.engine.applyModifiersToDamageEntry({id:"probe",element,directReactionId,attackType:"skill",damageType:"skill",group:"skill"},payload.context,active).totals;
+    const probe=(element,directReactionId,attackType="skill")=>f.engine.applyModifiersToDamageEntry({id:"probe",element,directReactionId,attackType,damageType:attackType,group:"skill"},payload.context,active).totals;
     const source=overlay.talentModifiers[ID].passives[0].modifiers.find(m=>m.id==="valeriy_order_stellar");
-    close(probe("雷","stellarConduct").reactionAdditiveBaseDamage,1500*(source.valueByLevel[13]+130*0.9)/100);
+    for (const attackType of ["normalAttack", "chargedAttack", "plungingAttack", "skill", "burst"]) {
+        close(probe("雷", "stellarConduct", attackType).reactionAdditiveBaseDamage, 1500 * (source.valueByLevel[13] + 130 * 0.9) / 100);
+    }
     close(probe("氷","stellarConduct").reactionAdditiveBaseDamage,0);
+    close(probe("雷","stellarConduct","extraDamage").reactionAdditiveBaseDamage,0);
+    close(probe("雷","stellarConduct","reaction").reactionAdditiveBaseDamage,0);
     close(probe("雷","").additiveBaseDamage,0);
+});
+
+test("Advance Order adds damage to Razor's skill once and excludes his overflow lightning", () => {
+    const f = fixture();
+    const razorId = "10000020";
+    const lightningId = "t_10000020_lockedPassive_overflow_lightning";
+    prepareScenarioInputs(f.elements, { characterId: razorId, stats: { atk: 2000, critRate: 0, critDamage: 0, elementDamageBonus: 0 } });
+    const lightningModifier = f.calcData.talentModifiers[razorId].passives
+        .find(passive => passive.sourceId === "lockedPassive").modifiers
+        .find(modifier => modifier.id === lightningId);
+    const lightningKey = f.sandbox.GenshinModifierAnalyzer.modifierStateKey(lightningModifier, "talent:lockedPassive");
+    setConditionElement(f.elements, lightningKey, "option", "active");
+    f.request = f.engine.buildCalculationRequestFromForm();
+    f.request.party = {
+        schemaVersion: 2, focusSlot: 1, conditionStates: {}, members: [
+            { slot: 1, enabled: true, role: "main", characterId: razorId, constellation: 0, level: 90,
+                equipment: { weaponId: "", artifactSetIds: [] }, buffStates: {} },
+            { slot: 2, enabled: true, role: "support", characterId: ID, constellation: 4, level: 90,
+                talentLevels: { normal: 13, skill: 1, burst: 1 }, stats: { atk: 1500 },
+                equipment: { weaponId: "", artifactSetIds: [] }, buffStates: {} }
+        ]
+    };
+    const stateKey = "party:2:" + ID + ":group:";
+    f.request.party.conditionStates[stateKey + "valeriy_advance_order_consumed"] = { enabled: true, stack: 40 };
+    const before = f.calculate();
+    f.request.party.conditionStates[stateKey + "valeriy_advance_order"] = { enabled: true, option: "electro" };
+    const after = f.calculate();
+    const find = (payload, id) => payload.results.find(hit => hit.entry.id === id);
+    const skillBefore = find(before, "skilldamage");
+    const skillAfter = find(after, "skilldamage");
+    const lightningBefore = find(before, lightningId);
+    const lightningAfter = find(after, lightningId);
+
+    close(lightningBefore.nonCrit, 1350);
+    close(lightningAfter.nonCrit, lightningBefore.nonCrit);
+    close(lightningAfter.breakdown.additiveBaseDamage, 0);
+    assert.equal(lightningAfter.breakdown.appliedModifiers.some(item => item.modifier.id?.startsWith("valeriy_order_")), false);
+    close(skillAfter.breakdown.additiveBaseDamage, 955.2);
+    close(skillAfter.nonCrit - skillBefore.nonCrit, 955.2 * 0.5 * 0.9);
+    const skillOrderIds = Array.from(skillAfter.breakdown.appliedModifiers)
+        .map(item => item.modifier.id).filter(id => id?.startsWith("valeriy_order_")).sort();
+    assert.deepEqual(skillOrderIds, ["valeriy_order_a4_electro", "valeriy_order_electro"]);
 });

@@ -786,6 +786,13 @@
               "targetElements": [
                 "雷"
               ],
+              "targetAttackTypes": [
+                "normalAttack",
+                "chargedAttack",
+                "plungingAttack",
+                "skill",
+                "burst"
+              ],
               "conditionGroupId": "valeriy_advance_order",
               "conditionInputActivates": true,
               "shareConditionAcrossSources": true,
@@ -853,6 +860,13 @@
               "condition": "active",
               "targetElements": [
                 "雷"
+              ],
+              "targetAttackTypes": [
+                "normalAttack",
+                "chargedAttack",
+                "plungingAttack",
+                "skill",
+                "burst"
               ],
               "conditionGroupId": "valeriy_advance_order",
               "conditionInputActivates": true,
@@ -928,6 +942,13 @@
               "targetElements": [
                 "雷"
               ],
+              "targetAttackTypes": [
+                "normalAttack",
+                "chargedAttack",
+                "plungingAttack",
+                "skill",
+                "burst"
+              ],
               "applyTo": [
                 "electroDamageBonus"
               ],
@@ -983,6 +1004,13 @@
               "condition": "active",
               "targetElements": [
                 "雷"
+              ],
+              "targetAttackTypes": [
+                "normalAttack",
+                "chargedAttack",
+                "plungingAttack",
+                "skill",
+                "burst"
               ],
               "applyTo": [
                 "stellarConductDamage"

@@ -15,7 +15,7 @@ const weapon = require(overlays + "weapon14525-currentcalc.json");
 const weaponKey = "weapon:14525:group:provisional72_w14525_compounding";
 const coreKey = "character:10000136:group:mitya_detection_core";
 
-function scenario(rank, state) {
+function scenario(rank, state, reaction = "stellarConduct") {
     const f = createScenarioHarness();
     const box = vm.createContext({ window: {}, console });
     for (const file of ["genshinDataContract.js", "genshinCalcData.js"]) {
@@ -30,7 +30,7 @@ function scenario(rank, state) {
         stats: { atk: 1600, baseAtk: 900, elementalMastery: 400, critRate: 50, critDamage: 100 }
     });
     setElement(f.elements, "genshinWeaponRefinement", "R" + rank);
-    setElement(f.elements, "genshinJsonReactionOption", "stellarConduct");
+    setElement(f.elements, "genshinJsonReactionOption", reaction);
     setConditionElement(f.elements, coreKey, "option", "overload");
     setConditionElement(f.elements, weaponKey, "option", state);
     const engine = f.sandbox.GenshinCalcEngine;
@@ -70,6 +70,38 @@ test("Starsealed Edict grants EM after skill and shares a legal condition across
             const resistance = 0.9;
             near(stellar.nonCrit, em * 4.032 * (1 + reactionBonus) * baseMultiplier * resistance);
             near(stellar.expected, (stellar.nonCrit + stellar.crit) / 2);
+        }
+    }
+});
+
+test("R1 Radiance weapon CRIT DMG stays scoped to the actual Stellar-Conduct hit across global reaction selections", () => {
+    const results = Object.fromEntries(["none", "stellarConduct"].map(reaction => {
+        const payload = scenario(1, "radiance3", reaction).calculate();
+        return [reaction, Object.fromEntries(["mitya_normal_1", "mitya_burst", "mitya_gradient_stellar"].map(id => {
+            const row = result(payload, id);
+            return [id, row];
+        }))];
+    }));
+
+    for (const reaction of ["none", "stellarConduct"]) {
+        for (const id of ["mitya_normal_1", "mitya_burst"]) {
+            const row = results[reaction][id];
+            assert.equal(row.breakdown.critDamage, 100, `${reaction} ${id} keeps the entered 100% CRIT DMG`);
+            assert.equal(row.breakdown.appliedModifiers.some(item =>
+                item.modifier.id === "provisional72_w14525_stellar_crit"), false,
+            `${reaction} ${id} must not include the weapon's Stellar-Conduct CRIT DMG`);
+        }
+        const stellar = results[reaction].mitya_gradient_stellar;
+        assert.equal(stellar.breakdown.critDamage, 136);
+        const weaponCritEffects = stellar.breakdown.appliedModifiers.filter(item =>
+            item.modifier.id === "provisional72_w14525_stellar_crit");
+        assert.equal(weaponCritEffects.length, 1, `${reaction} special hit receives the weapon effect once`);
+        assert.equal(weaponCritEffects[0].value, 36);
+    }
+
+    for (const id of ["mitya_normal_1", "mitya_burst"]) {
+        for (const field of ["nonCrit", "crit", "expected"]) {
+            near(results.stellarConduct[id][field], results.none[id][field]);
         }
     }
 });

@@ -1900,8 +1900,13 @@
         return reactionTargets.some((target) => applyTo.includes(target));
     }
 
-    function additiveReactionApplies(modifier, reaction) {
-        return modifier.reactionTargetsOnly && modifier.applyTo?.includes(`${reaction?.reactionId}Damage`);
+    function additiveBaseDamageApplies(modifier, entry, reaction) {
+        if (Array.isArray(modifier.targetAttackTypes) && !modifier.targetAttackTypes.includes(entry.attackType)) return false;
+        if (!modifier.reactionTargetsOnly) return modifierTargetsEntry(modifier, entry);
+        return Boolean(entry.directReactionId
+            && modifier.applyTo?.includes(`${reaction?.reactionId}Damage`)
+            && (!Array.isArray(modifier.targetElements) || modifier.targetElements.includes(entry.element))
+            && !modifier.excludeTargetEffects?.includes(entry.effectId || entry.id));
     }
 
     function reactionForDamageEntry(entry, context) {
@@ -2076,11 +2081,7 @@
                 } else {
                     candidates.push({ modifier, source: item.source, reason: "対象entry外" });
                 }
-            } else if (analysis?.calculation === "additiveBaseDamage" && (modifier.reactionTargetsOnly
-                ? effectiveEntry.directReactionId && additiveReactionApplies(modifier, entryReaction)
-                    && (!Array.isArray(modifier.targetElements) || modifier.targetElements.includes(effectiveEntry.element))
-                    && !modifier.excludeTargetEffects?.includes(effectiveEntry.effectId || effectiveEntry.id)
-                : modifierTargetsEntry(modifier, effectiveEntry))) {
+            } else if (analysis?.calculation === "additiveBaseDamage" && additiveBaseDamageApplies(modifier, effectiveEntry, entryReaction)) {
                 const additiveValue = modifier.reference
                     ? resolveReferencedValue(modifier, value, item.valueContext || context)
                     : Number(value) || 0;
@@ -2126,10 +2127,7 @@
                 && (!Array.isArray(modifier.targetElements) || modifier.targetElements.includes(effectiveEntry.element))) {
                 totals.reactionBonus += Number(value) || 0;
                 applied.push(item);
-            } else if (modifier.category === "reactionCritBonus"
-                && (!modifier.applyTo?.includes("stellarReactions")
-                    || String(effectiveEntry.directReactionId || "").startsWith("stellar")
-                    || (effectiveEntry.group === "reaction" && String(entryReaction.reactionId || "").startsWith("stellar")))
+            } else if (modifier.category === "reactionCritBonus" && effectiveEntry.directReactionId
                 && reactionCritApplies(modifier, entryReaction)) {
                 totals.reactionCritRate += Number(modifier.critRate) || 0;
                 totals.reactionCritDamage += Number(modifier.critDamage) || Number(value) || 0;
@@ -2550,7 +2548,8 @@
                 addScoped(item, "reactionBonus", value);
             } else if (item.analysis?.calculation === "scalingReactionBonus" && reactionBonusApplies(modifier, reaction)) {
                 addScoped(item, "reactionBonus", resolveScalingDamageBonus(modifier, item.valueContext || context));
-            } else if (item.analysis?.calculation === "additiveBaseDamage" && additiveReactionApplies(modifier, reaction)) {
+            } else if (item.analysis?.calculation === "additiveBaseDamage" && modifier.reactionTargetsOnly
+                && additiveBaseDamageApplies(modifier, reactionEntry, reaction)) {
                 const additive = modifier.reference ? resolveReferencedValue(modifier, value, item.valueContext || context) : value;
                 if (additive) addScoped({ ...item, value: additive }, "additiveBaseDamage", additive);
             } else if (item.analysis?.calculation === "scalingAdditiveBaseDamage" && reactionBonusApplies(modifier, reaction)) {
