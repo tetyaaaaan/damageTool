@@ -293,6 +293,9 @@
     }
 
     function modifierTargetLabel(modifier = {}) {
+        if (modifier.category === "reactionCritBonus" && modifier.applyTo?.includes("stellarReactions")) {
+            return "星反応の会心ダメージ";
+        }
         const targets = (modifier.applyTo || []).map((target) => (
             window.GenshinUiLabels?.statLabel?.(STAT_ALIASES[target] || target)
                 || MODIFIER_TARGET_LABELS[target]

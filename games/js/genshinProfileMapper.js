@@ -449,6 +449,7 @@
             item?.flat?.reliquarySetId ||
             item?.flat?.reliquarySet?.id ||
             item?.reliquary?.setId ||
+            window.GenshinIdResolver?.resolveArtifactSetIdByNameHash?.(item?.flat?.setNameTextMapHash) ||
             ""
         );
     }

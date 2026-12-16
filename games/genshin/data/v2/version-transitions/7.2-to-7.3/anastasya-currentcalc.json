@@ -1,0 +1,3637 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional73CurrentCalcCandidate",
+  "candidateId": "provisional:7.3:character:10000149",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "targetGameVersion": "7.3",
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "暫定計算",
+  "characterId": "10000149",
+  "characters": {
+    "10000149": {
+      "nameJa": "アナスターシャ",
+      "element": "氷",
+      "weaponType": "弓",
+      "rarity": 5,
+      "constellationJa": "",
+      "imagePath": "games/images/genshin/characters/10000149.webp",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+      ]
+    }
+  },
+  "baseStats": {
+    "characters": {
+      "10000149": {
+        "baseProps": {
+          "1": 991.4528,
+          "4": 27.7438,
+          "7": 60.60779
+        },
+        "curveIds": {
+          "1": 105,
+          "4": 205,
+          "7": 105
+        },
+        "promoteProps": [
+          {},
+          {
+            "1": 850.0811,
+            "4": 23.786062,
+            "7": 51.9669
+          },
+          {
+            "1": 1454.0862,
+            "4": 40.686684,
+            "7": 88.89075,
+            "22": 0.096
+          },
+          {
+            "1": 2259.4263,
+            "4": 63.220848,
+            "7": 138.12254,
+            "22": 0.192
+          },
+          {
+            "1": 2863.4312,
+            "4": 80.121475,
+            "7": 175.0464,
+            "22": 0.192
+          },
+          {
+            "1": 3467.4363,
+            "4": 97.022095,
+            "7": 211.97025,
+            "22": 0.288
+          },
+          {
+            "1": 4071.4412,
+            "4": 113.922714,
+            "7": 248.8941,
+            "22": 0.384
+          }
+        ]
+      }
+    }
+  },
+  "talentScalings": {
+    "10000149": {
+      "normalAttack": {
+        "entries": [
+          {
+            "id": "anastasya_normal_0",
+            "label": "1段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 39.6193,
+                  "2": 42.8442,
+                  "3": 46.068999999999996,
+                  "4": 50.6759,
+                  "5": 53.9007,
+                  "6": 57.5862,
+                  "7": 62.653800000000004,
+                  "8": 67.7214,
+                  "9": 72.789,
+                  "10": 78.3173,
+                  "11": 83.8456,
+                  "12": 89.37389999999999,
+                  "13": 94.9021,
+                  "14": 100.4304,
+                  "15": 105.95870000000001
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_normal_1",
+            "label": "2段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 40.293600000000005,
+                  "2": 43.573299999999996,
+                  "3": 46.853,
+                  "4": 51.53830000000001,
+                  "5": 54.818,
+                  "6": 58.5662,
+                  "7": 63.7201,
+                  "8": 68.87389999999999,
+                  "9": 74.0277,
+                  "10": 79.6501,
+                  "11": 85.2725,
+                  "12": 90.8948,
+                  "13": 96.5172,
+                  "14": 102.1395,
+                  "15": 107.76190000000001
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_normal_2",
+            "label": "3段",
+            "hitCount": 2,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 25.247000000000003,
+                  "2": 27.302,
+                  "3": 29.357,
+                  "4": 32.2927,
+                  "5": 34.347699999999996,
+                  "6": 36.696200000000005,
+                  "7": 39.9255,
+                  "8": 43.1548,
+                  "9": 46.384100000000004,
+                  "10": 49.9069,
+                  "11": 53.429700000000004,
+                  "12": 56.9526,
+                  "13": 60.4754,
+                  "14": 63.9983,
+                  "15": 67.5211
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_normal_3",
+            "label": "4段",
+            "hitCount": 3,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 18.318,
+                  "2": 19.808999999999997,
+                  "3": 21.3,
+                  "4": 23.43,
+                  "5": 24.921,
+                  "6": 26.625,
+                  "7": 28.968,
+                  "8": 31.311,
+                  "9": 33.654,
+                  "10": 36.21,
+                  "11": 38.766,
+                  "12": 41.321999999999996,
+                  "13": 43.878,
+                  "14": 46.434,
+                  "15": 48.99
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_normal_4",
+            "label": "5段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 65.7135,
+                  "2": 71.0622,
+                  "3": 76.411,
+                  "4": 84.0521,
+                  "5": 89.40090000000001,
+                  "6": 95.5137,
+                  "7": 103.91900000000001,
+                  "8": 112.3242,
+                  "9": 120.72940000000001,
+                  "10": 129.8987,
+                  "11": 139.06799999999998,
+                  "12": 148.2373,
+                  "13": 157.4067,
+                  "14": 166.576,
+                  "15": 175.7453
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_aim",
+            "label": "狙い撃ち",
+            "hitCount": 1,
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 43.86,
+                  "2": 47.43,
+                  "3": 51,
+                  "4": 56.10000000000001,
+                  "5": 59.67,
+                  "6": 63.74999999999999,
+                  "7": 69.36,
+                  "8": 74.97,
+                  "9": 80.58,
+                  "10": 86.7,
+                  "11": 92.82000000000001,
+                  "12": 98.94,
+                  "13": 105.06,
+                  "14": 111.17999999999999,
+                  "15": 117.30000000000001
+                }
+              }
+            ],
+            "chargedAttackStage": "aimed",
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_charged",
+            "label": "フルチャージ",
+            "hitCount": 1,
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 124,
+                  "2": 133.29999999999998,
+                  "3": 142.6,
+                  "4": 155,
+                  "5": 164.3,
+                  "6": 173.6,
+                  "7": 186,
+                  "8": 198.4,
+                  "9": 210.8,
+                  "10": 223.20000000000002,
+                  "11": 235.6,
+                  "12": 248,
+                  "13": 263.5,
+                  "14": 279,
+                  "15": 294.5
+                }
+              }
+            ],
+            "chargedAttackStage": "fullyCharged",
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "inactive",
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_plunge",
+            "label": "落下期間",
+            "hitCount": 1,
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 56.8288,
+                  "2": 61.4544,
+                  "3": 66.08000000000001,
+                  "4": 72.688,
+                  "5": 77.31360000000001,
+                  "6": 82.6,
+                  "7": 89.86880000000001,
+                  "8": 97.1376,
+                  "9": 104.4064,
+                  "10": 112.33599999999998,
+                  "11": 120.26559999999999,
+                  "12": 128.1952,
+                  "13": 136.1248,
+                  "14": 144.05440000000002,
+                  "15": 151.984
+                }
+              }
+            ]
+          },
+          {
+            "id": "anastasya_plungeLow",
+            "label": "低空落下",
+            "hitCount": 1,
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 113.63350000000001,
+                  "2": 122.8828,
+                  "3": 132.132,
+                  "4": 145.3452,
+                  "5": 154.5944,
+                  "6": 165.16500000000002,
+                  "7": 179.6995,
+                  "8": 194.234,
+                  "9": 208.76860000000002,
+                  "10": 224.62439999999998,
+                  "11": 240.48020000000002,
+                  "12": 256.3361,
+                  "13": 272.19190000000003,
+                  "14": 288.0478,
+                  "15": 303.9036
+                }
+              }
+            ]
+          },
+          {
+            "id": "anastasya_plungeHigh",
+            "label": "高空落下",
+            "hitCount": 1,
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 141.93439999999998,
+                  "2": 153.4872,
+                  "3": 165.04000000000002,
+                  "4": 181.54399999999998,
+                  "5": 193.0968,
+                  "6": 206.3,
+                  "7": 224.4544,
+                  "8": 242.6088,
+                  "9": 260.76320000000004,
+                  "10": 280.56800000000004,
+                  "11": 300.37280000000004,
+                  "12": 320.17760000000004,
+                  "13": 339.98240000000004,
+                  "14": 359.78720000000004,
+                  "15": 379.59200000000004
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "skill": {
+        "entries": [
+          {
+            "id": "anastasya_tap",
+            "label": "一回押し",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 118.19999999999999,
+                  "2": 127.06500000000001,
+                  "3": 135.93,
+                  "4": 147.75,
+                  "5": 156.61499999999998,
+                  "6": 165.48000000000002,
+                  "7": 177.29999999999998,
+                  "8": 189.12,
+                  "9": 200.94,
+                  "10": 212.76000000000002,
+                  "11": 224.58,
+                  "12": 236.39999999999998,
+                  "13": 251.175,
+                  "14": 265.95,
+                  "15": 280.72499999999997
+                }
+              }
+            ]
+          },
+          {
+            "id": "anastasya_hold",
+            "label": "長押し",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 157.6,
+                  "2": 169.42,
+                  "3": 181.24,
+                  "4": 197,
+                  "5": 208.82,
+                  "6": 220.64,
+                  "7": 236.39999999999998,
+                  "8": 252.16,
+                  "9": 267.91999999999996,
+                  "10": 283.68,
+                  "11": 299.44,
+                  "12": 315.2,
+                  "13": 334.90000000000003,
+                  "14": 354.59999999999997,
+                  "15": 374.3
+                }
+              }
+            ]
+          },
+          {
+            "id": "anastasya_crown",
+            "label": "蒼星の聖冠",
+            "hitCount": 2,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 64,
+                  "2": 68.8,
+                  "3": 73.6,
+                  "4": 80,
+                  "5": 84.8,
+                  "6": 89.60000000000001,
+                  "7": 96,
+                  "8": 102.4,
+                  "9": 108.80000000000001,
+                  "10": 115.19999999999999,
+                  "11": 121.6,
+                  "12": 128,
+                  "13": 136,
+                  "14": 144,
+                  "15": 152
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_crownSC",
+            "label": "蒼星の聖冠・星電導",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 33.6,
+                  "2": 36.120000000000005,
+                  "3": 38.64,
+                  "4": 42,
+                  "5": 44.519999999999996,
+                  "6": 47.04,
+                  "7": 50.4,
+                  "8": 53.76,
+                  "9": 57.120000000000005,
+                  "10": 60.480000000000004,
+                  "11": 63.839999999999996,
+                  "12": 67.2,
+                  "13": 71.39999999999999,
+                  "14": 75.6,
+                  "15": 79.80000000000001
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_crownSS",
+            "label": "蒼星の聖冠・星拡散",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 50.4,
+                  "2": 54.17999999999999,
+                  "3": 57.96,
+                  "4": 63,
+                  "5": 66.78,
+                  "6": 70.56,
+                  "7": 75.6,
+                  "8": 80.64,
+                  "9": 85.68,
+                  "10": 90.72,
+                  "11": 95.76,
+                  "12": 100.8,
+                  "13": 107.1,
+                  "14": 113.39999999999999,
+                  "15": 119.7
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear1",
+            "label": "槍1段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 62.6984,
+                  "2": 67.4008,
+                  "3": 72.1032,
+                  "4": 78.373,
+                  "5": 83.0754,
+                  "6": 87.7778,
+                  "7": 94.0476,
+                  "8": 100.3174,
+                  "9": 106.58730000000001,
+                  "10": 112.8571,
+                  "11": 119.12700000000001,
+                  "12": 125.3968,
+                  "13": 133.2341,
+                  "14": 141.0714,
+                  "15": 148.9087
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear2",
+            "label": "槍2段",
+            "hitCount": 2,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 32.8488,
+                  "2": 35.3125,
+                  "3": 37.7761,
+                  "4": 41.061,
+                  "5": 43.5247,
+                  "6": 45.988299999999995,
+                  "7": 49.2732,
+                  "8": 52.558099999999996,
+                  "9": 55.842999999999996,
+                  "10": 59.12779999999999,
+                  "11": 62.4127,
+                  "12": 65.6976,
+                  "13": 69.8037,
+                  "14": 73.9098,
+                  "15": 78.0159
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear3",
+            "label": "槍3段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 79.7496,
+                  "2": 85.7308,
+                  "3": 91.712,
+                  "4": 99.687,
+                  "5": 105.66819999999998,
+                  "6": 111.64940000000001,
+                  "7": 119.62440000000001,
+                  "8": 127.5994,
+                  "9": 135.5743,
+                  "10": 143.5493,
+                  "11": 151.5242,
+                  "12": 159.4992,
+                  "13": 169.46790000000001,
+                  "14": 179.4366,
+                  "15": 189.4053
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear4",
+            "label": "槍4段",
+            "hitCount": 3,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 29.4176,
+                  "2": 31.6239,
+                  "3": 33.8302,
+                  "4": 36.772,
+                  "5": 38.9783,
+                  "6": 41.184599999999996,
+                  "7": 44.1264,
+                  "8": 47.0682,
+                  "9": 50.009899999999995,
+                  "10": 52.9517,
+                  "11": 55.89340000000001,
+                  "12": 58.8352,
+                  "13": 62.5124,
+                  "14": 66.1896,
+                  "15": 69.8668
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear5",
+            "label": "槍5段",
+            "hitCount": 3,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 35.4328,
+                  "2": 38.0903,
+                  "3": 40.747699999999995,
+                  "4": 44.291000000000004,
+                  "5": 46.948499999999996,
+                  "6": 49.605900000000005,
+                  "7": 53.14919999999999,
+                  "8": 56.6925,
+                  "9": 60.2358,
+                  "10": 63.778999999999996,
+                  "11": 67.3223,
+                  "12": 70.8656,
+                  "13": 75.2947,
+                  "14": 79.7238,
+                  "15": 84.1529
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSC0",
+            "label": "槍1段・星電導",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 43.336200000000005,
+                  "2": 46.5864,
+                  "3": 49.8366,
+                  "4": 54.1702,
+                  "5": 57.42040000000001,
+                  "6": 60.67059999999999,
+                  "7": 65.0042,
+                  "8": 69.33789999999999,
+                  "9": 73.6715,
+                  "10": 78.0051,
+                  "11": 82.3387,
+                  "12": 86.6723,
+                  "13": 92.0893,
+                  "14": 97.5064,
+                  "15": 102.9234
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSS0",
+            "label": "槍1段・星拡散",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 65.0042,
+                  "2": 69.8796,
+                  "3": 74.7549,
+                  "4": 81.25529999999999,
+                  "5": 86.1306,
+                  "6": 91.0059,
+                  "7": 97.5064,
+                  "8": 104.0068,
+                  "9": 110.50720000000001,
+                  "10": 117.0076,
+                  "11": 123.50810000000001,
+                  "12": 130.0085,
+                  "13": 138.13400000000001,
+                  "14": 146.2595,
+                  "15": 154.38510000000002
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSC1",
+            "label": "槍2段・星電導",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 45.4093,
+                  "2": 48.815,
+                  "3": 52.2207,
+                  "4": 56.7616,
+                  "5": 60.167300000000004,
+                  "6": 63.573,
+                  "7": 68.1139,
+                  "8": 72.6548,
+                  "9": 77.1958,
+                  "10": 81.7367,
+                  "11": 86.27759999999999,
+                  "12": 90.8186,
+                  "13": 96.4947,
+                  "14": 102.1709,
+                  "15": 107.84700000000001
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSS1",
+            "label": "槍2段・星拡散",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 68.1139,
+                  "2": 73.2225,
+                  "3": 78.33099999999999,
+                  "4": 85.1424,
+                  "5": 90.2509,
+                  "6": 95.3595,
+                  "7": 102.1709,
+                  "8": 108.9823,
+                  "9": 115.7937,
+                  "10": 122.6051,
+                  "11": 129.4164,
+                  "12": 136.2278,
+                  "13": 144.7421,
+                  "14": 153.25629999999998,
+                  "15": 161.7706
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSC2",
+            "label": "槍3段・星電導",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 55.121900000000004,
+                  "2": 59.2561,
+                  "3": 63.39019999999999,
+                  "4": 68.9024,
+                  "5": 73.0365,
+                  "6": 77.1707,
+                  "7": 82.6829,
+                  "8": 88.19510000000001,
+                  "9": 93.7073,
+                  "10": 99.21950000000001,
+                  "11": 104.73159999999999,
+                  "12": 110.24380000000001,
+                  "13": 117.13409999999999,
+                  "14": 124.0243,
+                  "15": 130.91459999999998
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSS2",
+            "label": "槍3段・星拡散",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 82.6829,
+                  "2": 88.8841,
+                  "3": 95.08529999999999,
+                  "4": 103.3536,
+                  "5": 109.5548,
+                  "6": 115.75599999999999,
+                  "7": 124.0243,
+                  "8": 132.2926,
+                  "9": 140.5609,
+                  "10": 148.8292,
+                  "11": 157.0975,
+                  "12": 165.3658,
+                  "13": 175.7011,
+                  "14": 186.03650000000002,
+                  "15": 196.3718
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSC3",
+            "label": "槍4段・星電導",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 63.002100000000006,
+                  "2": 67.7273,
+                  "3": 72.4525,
+                  "4": 78.7527,
+                  "5": 83.4778,
+                  "6": 88.203,
+                  "7": 94.50319999999999,
+                  "8": 100.80340000000001,
+                  "9": 107.10360000000001,
+                  "10": 113.4038,
+                  "11": 119.7041,
+                  "12": 126.0043,
+                  "13": 133.8795,
+                  "14": 141.7548,
+                  "15": 149.6301
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSS3",
+            "label": "槍4段・星拡散",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 94.50319999999999,
+                  "2": 101.59089999999999,
+                  "3": 108.67869999999999,
+                  "4": 118.12899999999999,
+                  "5": 125.2167,
+                  "6": 132.3045,
+                  "7": 141.7548,
+                  "8": 151.20510000000002,
+                  "9": 160.65540000000001,
+                  "10": 170.1058,
+                  "11": 179.5561,
+                  "12": 189.00639999999999,
+                  "13": 200.8193,
+                  "14": 212.6322,
+                  "15": 224.44510000000002
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSC4",
+            "label": "槍5段・星電導",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 76.87089999999999,
+                  "2": 82.63629999999999,
+                  "3": 88.4016,
+                  "4": 96.0887,
+                  "5": 101.854,
+                  "6": 107.6193,
+                  "7": 115.30640000000001,
+                  "8": 122.9935,
+                  "9": 130.6806,
+                  "10": 138.3677,
+                  "11": 146.0548,
+                  "12": 153.74190000000002,
+                  "13": 163.35070000000002,
+                  "14": 172.9596,
+                  "15": 182.5685
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spearSS4",
+            "label": "槍5段・星拡散",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 115.30640000000001,
+                  "2": 123.95439999999999,
+                  "3": 132.60240000000002,
+                  "4": 144.133,
+                  "5": 152.78099999999998,
+                  "6": 161.429,
+                  "7": 172.9596,
+                  "8": 184.49020000000002,
+                  "9": 196.0209,
+                  "10": 207.55150000000003,
+                  "11": 219.08219999999997,
+                  "12": 230.61280000000002,
+                  "13": 245.02609999999999,
+                  "14": 259.4394,
+                  "15": 273.85269999999997
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_crown_remaining",
+            "label": "蒼星の聖冠（輝映中の氷元素ヒット）",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 64,
+                  "2": 68.8,
+                  "3": 73.6,
+                  "4": 80,
+                  "5": 84.8,
+                  "6": 89.60000000000001,
+                  "7": 96,
+                  "8": 102.4,
+                  "9": 108.80000000000001,
+                  "10": 115.19999999999999,
+                  "11": 121.6,
+                  "12": 128,
+                  "13": 136,
+                  "14": 144,
+                  "15": 152
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct",
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear2_remaining",
+            "label": "槍2段（輝映中の氷元素ヒット）",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 32.8488,
+                  "2": 35.3125,
+                  "3": 37.7761,
+                  "4": 41.061,
+                  "5": 43.5247,
+                  "6": 45.988299999999995,
+                  "7": 49.2732,
+                  "8": 52.558099999999996,
+                  "9": 55.842999999999996,
+                  "10": 59.12779999999999,
+                  "11": 62.4127,
+                  "12": 65.6976,
+                  "13": 69.8037,
+                  "14": 73.9098,
+                  "15": 78.0159
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct",
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear4_remaining",
+            "label": "槍4段（輝映中の氷元素ヒット）",
+            "hitCount": 2,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 29.4176,
+                  "2": 31.6239,
+                  "3": 33.8302,
+                  "4": 36.772,
+                  "5": 38.9783,
+                  "6": 41.184599999999996,
+                  "7": 44.1264,
+                  "8": 47.0682,
+                  "9": 50.009899999999995,
+                  "10": 52.9517,
+                  "11": 55.89340000000001,
+                  "12": 58.8352,
+                  "13": 62.5124,
+                  "14": 66.1896,
+                  "15": 69.8668
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct",
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_spear5_remaining",
+            "label": "槍5段（輝映中の氷元素ヒット）",
+            "hitCount": 2,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "氷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 35.4328,
+                  "2": 38.0903,
+                  "3": 40.747699999999995,
+                  "4": 44.291000000000004,
+                  "5": 46.948499999999996,
+                  "6": 49.605900000000005,
+                  "7": 53.14919999999999,
+                  "8": 56.6925,
+                  "9": 60.2358,
+                  "10": 63.778999999999996,
+                  "11": 67.3223,
+                  "12": 70.8656,
+                  "13": 75.2947,
+                  "14": 79.7238,
+                  "15": 84.1529
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "conduct",
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_triumphSC",
+            "label": "凱旋・星電導",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 222.6667,
+                  "2": 239.3667,
+                  "3": 256.0667,
+                  "4": 278.3333,
+                  "5": 295.0333,
+                  "6": 311.7333,
+                  "7": 334,
+                  "8": 356.26669999999996,
+                  "9": 378.5333,
+                  "10": 400.8,
+                  "11": 423.0667,
+                  "12": 445.33329999999995,
+                  "13": 473.1667,
+                  "14": 501,
+                  "15": 528.8333
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_triumphSS",
+            "label": "凱旋・星拡散",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 334,
+                  "2": 359.05,
+                  "3": 384.1,
+                  "4": 417.5,
+                  "5": 442.55000000000007,
+                  "6": 467.6,
+                  "7": 501,
+                  "8": 534.4,
+                  "9": 567.8,
+                  "10": 601.1999999999999,
+                  "11": 634.6,
+                  "12": 668,
+                  "13": 709.75,
+                  "14": 751.5,
+                  "15": 793.25
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annihilation",
+            "label": "殲滅一段",
+            "hitCount": 5,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 26.72,
+                  "2": 28.724,
+                  "3": 30.728,
+                  "4": 33.4,
+                  "5": 35.404,
+                  "6": 37.408,
+                  "7": 40.08,
+                  "8": 42.752,
+                  "9": 45.424,
+                  "10": 48.096,
+                  "11": 50.768,
+                  "12": 53.44,
+                  "13": 56.779999999999994,
+                  "14": 60.12,
+                  "15": 63.46000000000001
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annSC0",
+            "label": "殲滅・星電導・1段",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 66.8,
+                  "2": 71.81,
+                  "3": 76.82,
+                  "4": 83.5,
+                  "5": 88.51,
+                  "6": 93.52000000000001,
+                  "7": 100.2,
+                  "8": 106.88,
+                  "9": 113.55999999999999,
+                  "10": 120.24,
+                  "11": 126.92000000000002,
+                  "12": 133.6,
+                  "13": 141.95,
+                  "14": 150.29999999999998,
+                  "15": 158.65
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annSS0",
+            "label": "殲滅・星拡散・1段",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 100.2,
+                  "2": 107.715,
+                  "3": 115.23,
+                  "4": 125.25,
+                  "5": 132.765,
+                  "6": 140.28,
+                  "7": 150.29999999999998,
+                  "8": 160.32,
+                  "9": 170.34,
+                  "10": 180.36,
+                  "11": 190.38,
+                  "12": 200.4,
+                  "13": 212.92499999999998,
+                  "14": 225.45000000000002,
+                  "15": 237.975
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annSC1",
+            "label": "殲滅・星電導・2段",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 111.3333,
+                  "2": 119.6833,
+                  "3": 128.0333,
+                  "4": 139.1667,
+                  "5": 147.5167,
+                  "6": 155.8667,
+                  "7": 167,
+                  "8": 178.13330000000002,
+                  "9": 189.26670000000001,
+                  "10": 200.4,
+                  "11": 211.53330000000003,
+                  "12": 222.6667,
+                  "13": 236.58329999999998,
+                  "14": 250.5,
+                  "15": 264.4167
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annSS1",
+            "label": "殲滅・星拡散・2段",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 167,
+                  "2": 179.525,
+                  "3": 192.05,
+                  "4": 208.75,
+                  "5": 221.27500000000003,
+                  "6": 233.8,
+                  "7": 250.5,
+                  "8": 267.2,
+                  "9": 283.9,
+                  "10": 300.59999999999997,
+                  "11": 317.3,
+                  "12": 334,
+                  "13": 354.875,
+                  "14": 375.75,
+                  "15": 396.625
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annSC2",
+            "label": "殲滅・星電導・3段",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 155.8667,
+                  "2": 167.5567,
+                  "3": 179.2467,
+                  "4": 194.8333,
+                  "5": 206.5233,
+                  "6": 218.21329999999998,
+                  "7": 233.8,
+                  "8": 249.3867,
+                  "9": 264.9733,
+                  "10": 280.56,
+                  "11": 296.1467,
+                  "12": 311.7333,
+                  "13": 331.2167,
+                  "14": 350.7,
+                  "15": 370.18330000000003
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_annSS2",
+            "label": "殲滅・星拡散・3段",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 233.8,
+                  "2": 251.335,
+                  "3": 268.87,
+                  "4": 292.25,
+                  "5": 309.785,
+                  "6": 327.32,
+                  "7": 350.7,
+                  "8": 374.08000000000004,
+                  "9": 397.46000000000004,
+                  "10": 420.84000000000003,
+                  "11": 444.21999999999997,
+                  "12": 467.6,
+                  "13": 496.82500000000005,
+                  "14": 526.0500000000001,
+                  "15": 555.275
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_triumphSC_c6",
+            "label": "C6・交代時の凱旋・星電導",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 445.3334,
+                  "2": 478.7334,
+                  "3": 512.1334,
+                  "4": 556.6666,
+                  "5": 590.0666,
+                  "6": 623.4666,
+                  "7": 668,
+                  "8": 712.5333999999999,
+                  "9": 757.0666,
+                  "10": 801.6,
+                  "11": 846.1334,
+                  "12": 890.6665999999999,
+                  "13": 946.3334,
+                  "14": 1002,
+                  "15": 1057.6666
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ],
+            "minimumConstellation": 6
+          },
+          {
+            "id": "anastasya_triumphSS_c6",
+            "label": "C6・交代時の凱旋・星拡散",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 668,
+                  "2": 718.1,
+                  "3": 768.2,
+                  "4": 835,
+                  "5": 885.1000000000001,
+                  "6": 935.2,
+                  "7": 1002,
+                  "8": 1068.8,
+                  "9": 1135.6,
+                  "10": 1202.3999999999999,
+                  "11": 1269.2,
+                  "12": 1336,
+                  "13": 1419.5,
+                  "14": 1503,
+                  "15": 1586.5
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ],
+            "minimumConstellation": 6
+          },
+          {
+            "id": "anastasya_annSC2_c6",
+            "label": "C6・一回押しの殲滅3段・星電導",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 389.66675000000004,
+                  "2": 418.89175,
+                  "3": 448.11675,
+                  "4": 487.08325,
+                  "5": 516.30825,
+                  "6": 545.53325,
+                  "7": 584.5,
+                  "8": 623.4667499999999,
+                  "9": 662.43325,
+                  "10": 701.4,
+                  "11": 740.36675,
+                  "12": 779.3332499999999,
+                  "13": 828.04175,
+                  "14": 876.75,
+                  "15": 925.4582500000001
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ],
+            "minimumConstellation": 6
+          },
+          {
+            "id": "anastasya_annSS2_c6",
+            "label": "C6・一回押しの殲滅3段・星拡散",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 584.5,
+                  "2": 628.3375,
+                  "3": 672.175,
+                  "4": 730.625,
+                  "5": 774.4625000000001,
+                  "6": 818.3,
+                  "7": 876.75,
+                  "8": 935.2,
+                  "9": 993.6500000000001,
+                  "10": 1052.1000000000001,
+                  "11": 1110.55,
+                  "12": 1169,
+                  "13": 1242.0625,
+                  "14": 1315.1250000000002,
+                  "15": 1388.1875
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ],
+            "minimumConstellation": 6
+          }
+        ]
+      },
+      "burst": {
+        "entries": [
+          {
+            "id": "anastasya_burst",
+            "label": "新世界へ",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "氷",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 200.4,
+                  "2": 215.43,
+                  "3": 230.46,
+                  "4": 250.5,
+                  "5": 265.53,
+                  "6": 280.56,
+                  "7": 300.59999999999997,
+                  "8": 320.64,
+                  "9": 340.68,
+                  "10": 360.72,
+                  "11": 380.76,
+                  "12": 400.8,
+                  "13": 425.84999999999997,
+                  "14": 450.90000000000003,
+                  "15": 475.95
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "love",
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_burstExtraSC",
+            "label": "聖冠追加・星電導",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 11.200000000000001,
+                  "2": 12.04,
+                  "3": 12.879999999999999,
+                  "4": 14.000000000000002,
+                  "5": 14.84,
+                  "6": 15.68,
+                  "7": 16.8,
+                  "8": 17.919999999999998,
+                  "9": 19.040000000000003,
+                  "10": 20.16,
+                  "11": 21.279999999999998,
+                  "12": 22.400000000000002,
+                  "13": 23.799999999999997,
+                  "14": 25.2,
+                  "15": 26.6
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_burstExtraSS",
+            "label": "聖冠追加・星拡散",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 16.8,
+                  "2": 18.060000000000002,
+                  "3": 19.32,
+                  "4": 21,
+                  "5": 22.259999999999998,
+                  "6": 23.52,
+                  "7": 25.2,
+                  "8": 26.88,
+                  "9": 28.560000000000002,
+                  "10": 30.240000000000002,
+                  "11": 31.919999999999998,
+                  "12": 33.6,
+                  "13": 35.699999999999996,
+                  "14": 37.8,
+                  "15": 39.900000000000006
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "loveBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_nightSC",
+            "label": "明けゆく極夜・星電導",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "氷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 311.7333,
+                  "2": 335.1133,
+                  "3": 358.4933,
+                  "4": 389.6667,
+                  "5": 413.04670000000004,
+                  "6": 436.4267,
+                  "7": 467.6,
+                  "8": 498.77330000000006,
+                  "9": 529.9467,
+                  "10": 561.12,
+                  "11": 592.2932999999999,
+                  "12": 623.4667,
+                  "13": 662.4333,
+                  "14": 701.4,
+                  "15": 740.3667
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "inactive",
+                  "conduct"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "anastasya_nightSS",
+            "label": "明けゆく極夜・星拡散",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "氷",
+            "directReactionId": "stellarSwirl",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 467.6,
+                  "2": 502.67,
+                  "3": 537.74,
+                  "4": 584.5,
+                  "5": 619.57,
+                  "6": 654.64,
+                  "7": 701.4,
+                  "8": 748.1600000000001,
+                  "9": 794.9200000000001,
+                  "10": 841.6800000000001,
+                  "11": 888.4399999999999,
+                  "12": 935.2,
+                  "13": 993.6500000000001,
+                  "14": 1052.1000000000001,
+                  "15": 1110.55
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "anastasya_blessing",
+                "values": [
+                  "honor",
+                  "honorBurst"
+                ],
+                "defaultValue": "inactive"
+              },
+              {
+                "groupId": "anastasya_radiance",
+                "values": [
+                  "swirl"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "talentModifiers": {
+    "10000149": {
+      "passives": [
+        {
+          "sourceId": "passive1",
+          "name": "煌夜の威厳",
+          "modifiers": [
+            {
+              "id": "anastasya_merit",
+              "effectLabel": "勲功・会心ダメージ",
+              "category": "critBonus",
+              "applyTo": [
+                "critDamage"
+              ],
+              "value": 12,
+              "targetOwner": "team",
+              "unit": "percent",
+              "includeStandaloneReactionCrit": true,
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "conditionGroupId": "anastasya_blessing",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "極星の聖裁・加護と元素爆発",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "加護なし"
+                  },
+                  {
+                    "value": "love",
+                    "label": "慈愛・スキル一回押し後"
+                  },
+                  {
+                    "value": "loveBurst",
+                    "label": "慈愛・「新世界へ」継続中"
+                  },
+                  {
+                    "value": "honor",
+                    "label": "栄光・スキル長押し後"
+                  },
+                  {
+                    "value": "honorBurst",
+                    "label": "栄光・「明けゆく極夜」継続中"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "love",
+                "loveBurst",
+                "honor",
+                "honorBurst"
+              ],
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+              ]
+            }
+          ]
+        },
+        {
+          "sourceId": "passive2",
+          "name": "果たすべき追悼",
+          "modifiers": [
+            {
+              "id": "anastasya_radiance_state",
+              "effectLabel": "輝映で対応する攻撃の分類が変わる",
+              "category": "effectOverride",
+              "applyTo": [],
+              "condition": "active",
+              "calculationSupport": "displayOnly",
+              "uidHandling": "conditional",
+              "conditionGroupId": "anastasya_radiance",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "アナスターシャの輝映・星閃",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "輝映なし"
+                  },
+                  {
+                    "value": "conduct",
+                    "label": "輝映・星電導（極星フィールド内）"
+                  },
+                  {
+                    "value": "swirl",
+                    "label": "輝映・星拡散（付近の星拡散後8秒）"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "conduct",
+                "swirl"
+              ],
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+              ],
+              "showInConditions": true,
+              "sourceText": "極星フィールド内では輝映・星電導、付近の星拡散後8秒は輝映・星拡散。対応する命中の反応分類を切り替えます。"
+            }
+          ]
+        },
+        {
+          "sourceId": "passive3",
+          "name": "星光の祝福・無垢なる再臨",
+          "modifiers": [
+            {
+              "id": "anastasya_stellar_base",
+              "category": "reactionBaseDamageBonus",
+              "applyTo": [
+                "stellarConductBaseDamageBonus",
+                "stellarSwirlBaseDamageBonus"
+              ],
+              "condition": "always",
+              "calculationSupport": "formula",
+              "uidHandling": "conditional",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+              ],
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeProviderConditionalStats": true
+              },
+              "divisor": 100,
+              "ratio": 0.7,
+              "rounding": "continuous",
+              "maxValue": 14,
+              "targetOwner": "team",
+              "effectLabel": "星光の祝福・無垢なる再臨"
+            }
+          ]
+        },
+        {
+          "sourceId": "combat3",
+          "name": "新世界へ",
+          "modifiers": [
+            {
+              "id": "anastasya_new_world",
+              "effectLabel": "新世界へ・付近のチームの星反応ダメージ",
+              "category": "reactionBonus",
+              "applyTo": [
+                "stellarReactions"
+              ],
+              "targetOwner": "team",
+              "unit": "percent",
+              "levelSource": "burst",
+              "valueByLevel": {
+                "1": 16.5,
+                "2": 18,
+                "3": 19.5,
+                "4": 21,
+                "5": 22.5,
+                "6": 24,
+                "7": 25.5,
+                "8": 27,
+                "9": 28.5,
+                "10": 30,
+                "11": 31.8,
+                "12": 33.6,
+                "13": 35.4,
+                "14": 37.2,
+                "15": 39
+              },
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "conditionGroupId": "anastasya_blessing",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "極星の聖裁・加護と元素爆発",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "加護なし"
+                  },
+                  {
+                    "value": "love",
+                    "label": "慈愛・スキル一回押し後"
+                  },
+                  {
+                    "value": "loveBurst",
+                    "label": "慈愛・「新世界へ」継続中"
+                  },
+                  {
+                    "value": "honor",
+                    "label": "栄光・スキル長押し後"
+                  },
+                  {
+                    "value": "honorBurst",
+                    "label": "栄光・「明けゆく極夜」継続中"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "loveBurst"
+              ],
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+              ],
+              "preserveConditionGroupId": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "constellationModifiers": {
+    "10000149": {
+      "constellations": {
+        "1": [
+          {
+            "id": "anastasya_c1_atk",
+            "effectLabel": "勲功・氷元素キャラクターの攻撃力",
+            "category": "statBonus",
+            "applyTo": [
+              "atkPercent"
+            ],
+            "value": 15,
+            "unit": "percent",
+            "targetOwner": "team",
+            "requiredTargetElement": "cryo",
+            "percentBaseOwner": "recipient",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst",
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "anastasya_c1_em",
+            "effectLabel": "勲功・氷元素以外の元素熟知",
+            "category": "statBonus",
+            "applyTo": [
+              "elementalMastery"
+            ],
+            "value": 60,
+            "unit": "flat",
+            "targetOwner": "otherPartyMembers",
+            "target": {
+              "partyElements": [
+                "pyro",
+                "hydro",
+                "anemo",
+                "electro",
+                "dendro",
+                "geo"
+              ]
+            },
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst",
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "2": [
+          {
+            "id": "anastasya_c2_love",
+            "effectLabel": "慈愛・付近のチームの星反応会心ダメージ",
+            "category": "reactionCritBonus",
+            "applyTo": [
+              "stellarReactions"
+            ],
+            "value": 50,
+            "unit": "percent",
+            "targetOwner": "team",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "anastasya_c2_honor",
+            "effectLabel": "栄光・本人の槍通常、明けゆく極夜、殲滅",
+            "category": "effectOverride",
+            "applyTo": [
+              "normalAttack"
+            ],
+            "value": 130,
+            "unit": "percentOfOriginalDamage",
+            "targetOwner": "self",
+            "targetEffect": [
+              "anastasya_spear1",
+              "anastasya_spear2",
+              "anastasya_spear3",
+              "anastasya_spear4",
+              "anastasya_spear5",
+              "anastasya_spearSC0",
+              "anastasya_spearSS0",
+              "anastasya_spearSC1",
+              "anastasya_spearSS1",
+              "anastasya_spearSC2",
+              "anastasya_spearSS2",
+              "anastasya_spearSC3",
+              "anastasya_spearSS3",
+              "anastasya_spearSC4",
+              "anastasya_spearSS4",
+              "anastasya_spear2_remaining",
+              "anastasya_spear4_remaining",
+              "anastasya_spear5_remaining",
+              "anastasya_annihilation",
+              "anastasya_annSC0",
+              "anastasya_annSS0",
+              "anastasya_annSC1",
+              "anastasya_annSS1",
+              "anastasya_annSC2",
+              "anastasya_annSS2",
+              "anastasya_nightSC",
+              "anastasya_nightSS",
+              "anastasya_annSC2_c6",
+              "anastasya_annSS2_c6"
+            ],
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "anastasya_c2_elevation",
+            "effectLabel": "付近のチームの星反応ダメージ向上",
+            "category": "effectOverride",
+            "applyTo": [
+              "stellarConductDamageBonus",
+              "stellarSwirlDamageBonus"
+            ],
+            "value": 105,
+            "targetOwner": "team",
+            "unit": "percentOfOriginalDamage",
+            "reactionTargetsOnly": true,
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst",
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "3": [
+          {
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "burst"
+            ],
+            "value": 3,
+            "condition": "always",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "4": [
+          {
+            "id": "anastasya_c4_crit",
+            "effectLabel": "勲功・会心ダメージ",
+            "category": "critBonus",
+            "applyTo": [
+              "critDamage"
+            ],
+            "value": 3.6,
+            "targetOwner": "team",
+            "unit": "percent",
+            "includeStandaloneReactionCrit": true,
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst",
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "anastasya_c4_atk",
+            "effectLabel": "勲功・氷元素キャラクターの攻撃力",
+            "category": "statBonus",
+            "applyTo": [
+              "atkPercent"
+            ],
+            "value": 4.5,
+            "unit": "percent",
+            "targetOwner": "team",
+            "requiredTargetElement": "cryo",
+            "percentBaseOwner": "recipient",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst",
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "anastasya_c4_em",
+            "effectLabel": "勲功・氷元素以外の元素熟知",
+            "category": "statBonus",
+            "applyTo": [
+              "elementalMastery"
+            ],
+            "value": 18,
+            "unit": "flat",
+            "targetOwner": "otherPartyMembers",
+            "target": {
+              "partyElements": [
+                "pyro",
+                "hydro",
+                "anemo",
+                "electro",
+                "dendro",
+                "geo"
+              ]
+            },
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst",
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "5": [
+          {
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "skill"
+            ],
+            "value": 3,
+            "condition": "always",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "6": [
+          {
+            "id": "anastasya_c6_love",
+            "effectLabel": "慈愛・付近のチームの星反応ダメージ向上",
+            "category": "effectOverride",
+            "applyTo": [
+              "stellarConductDamageBonus",
+              "stellarSwirlDamageBonus"
+            ],
+            "value": 110,
+            "targetOwner": "team",
+            "unit": "percentOfOriginalDamage",
+            "reactionTargetsOnly": true,
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "love",
+              "loveBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "anastasya_c6_honor",
+            "effectLabel": "栄光・本人の星反応ダメージ向上",
+            "category": "effectOverride",
+            "applyTo": [
+              "stellarConductDamageBonus",
+              "stellarSwirlDamageBonus"
+            ],
+            "value": 120,
+            "targetOwner": "self",
+            "unit": "percentOfOriginalDamage",
+            "reactionTargetsOnly": true,
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "anastasya_blessing",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "極星の聖裁・加護と元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "加護なし"
+                },
+                {
+                  "value": "love",
+                  "label": "慈愛・スキル一回押し後"
+                },
+                {
+                  "value": "loveBurst",
+                  "label": "慈愛・「新世界へ」継続中"
+                },
+                {
+                  "value": "honor",
+                  "label": "栄光・スキル長押し後"
+                },
+                {
+                  "value": "honorBurst",
+                  "label": "栄光・「明けゆく極夜」継続中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "honor",
+              "honorBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sourceRefs": [
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+  ],
+  "characterTalents": {
+    "10000149": {
+      "talents": {
+        "normalAttack": {
+          "nameJa": "永冬の暁",
+          "descriptionJa": "通常攻撃\n最大5段の連続射撃を行う。\n\n重撃\nダメージがより高く、より精確な狙い撃ちを発動する。\n照準時、氷元素を矢先に凝集させ、氷元素の力に満ちた矢で敵に氷元素ダメージを与える。\n\n落下攻撃\n空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。"
+        },
+        "skill": {
+          "nameJa": "極星の聖裁",
+          "descriptionJa": "「超越」の本質を明らかにし、氷元素範囲ダメージを与える。一回押しと長押しではそれぞれ異なる方法で力を解放し、異なる加護をもたらす。\n\n一回押し\n「慈愛」の加護をもたらし、王宮に伝わる蒼星の聖冠をかぶる。\n蒼星の聖冠はフィールド上キャラクターと共に移動し、2秒ごとに周囲の敵に氷元素範囲ダメージを2回与える。\n輝映・星閃：蒼星の聖冠が攻撃時に与える2回目のダメージが、対応する星反応ダメージとみなされる氷元素範囲ダメージへと変化する。\n\n長押し\n「栄光」の加護をもたらし、王宮に伝わる見事な槍術を披露する。\nこの状態の時、アナスターシャの通常攻撃は聖なる槍・ドルゴメルノエによる最大5段の連続攻撃に変化し、元素付与によって他の元素に変化しない氷元素範囲ダメージを与えるようになる。この間、重撃は行えない。また、アナスターシャの中断耐性がアップし、水面を移動できるようになる。\n輝映・星閃：聖なる槍による通常攻撃時、各段の攻撃で与える最後のダメージが、対応する星反応ダメージとみなされる氷元素範囲ダメージへと変化する。"
+        },
+        "burst": {
+          "nameJa": "新世界へ",
+          "descriptionJa": "アナスターシャが受けている加護に応じた元素爆発を発動でき、異なる方法で封印の力を扱う。\n\n新世界へ\n「慈愛」の加護を受けている時に発動できる。氷元素範囲ダメージを与え、蒼星の聖冠の継続時間カウントダウンを一時停止させる。\nその間、チーム内の付近にいるキャラクターが与える星反応ダメージがアップする。さらに、蒼星の聖冠が攻撃する時、星電導反応ダメージと見なされる氷元素範囲ダメージを追加で1回与える。また、アナスターシャは待機中に切り替わる時、自身を封印する。封印終了時、特殊な解放元素スキル蒼星の聖勅・凱旋を発動できる。\n\n明けゆく極夜\n「栄光」の加護を受けている時に発動できる。聖なる槍の力を解放し、星電導反応ダメージと見なされる氷元素範囲ダメージを与え、加護の継続時間カウントダウンを一時停止させる。\nまた、アナスターシャはチーム内の最大3名の他のキャラクターを封印する。封印終了時は、特殊な解放元素スキル蒼星の聖勅・殲滅を発動できる。\n\n輝映・星閃：上記のすべての星電導反応ダメージが、対応する星反応ダメージと見なされる氷元素範囲ダメージを与えるよう変化する。"
+        },
+        "passive1": {
+          "nameJa": "煌夜の威厳",
+          "descriptionJa": "アナスターシャが元素スキル極星の聖裁を発動した後、チームの全員が継続時間20秒の勲功を獲得し、会心ダメージ+12%。\nチーム内のキャラクターが「封印」された時、および「封印」終了後の8秒間、そのキャラクターが所持している勲功は、「封印」されていないキャラクターに一時的に均等に分配される。"
+        },
+        "passive2": {
+          "nameJa": "果たすべき追悼",
+          "descriptionJa": "アナスターシャがチームにいる時、チーム内のキャラクターが起こす星反応はそれぞれ以下の効果を獲得する。\n・星電導反応：極星フィールドがバフ効果を与えるたびに、その効果をアップさせる。また、スターライトプリズムを生成する際にも、極星フィールドに直ちにバフ効果を1回発生させる。\n・星拡散反応：星の嵐と流星の嵐は生成された時点でLv.2にアップする。この効果は1秒ごとに1回のみ発動可能。また、星拡散反応の基礎反応係数が10%アップする。"
+        },
+        "passive3": {
+          "nameJa": "星光の祝福・無垢なる再臨",
+          "descriptionJa": "極星フィールド内にいる時/チーム内のキャラクターが付近で星拡散反応を起こした後の8秒間、アナスターシャはそれぞれ輝映・星電導/輝映・星拡散状態に入る。\nチーム内のキャラクターが超電導/氷元素拡散反応を起こすと、超電導/氷元素拡散反応は星電導/星拡散反応へと変わり、アナスターシャの攻撃力に基づいて、チームのキャラクターが与える上記反応の基礎ダメージがアップする。攻撃力100につき、上記反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。"
+        },
+        "passive4": {
+          "nameJa": "深雪の恩寵",
+          "descriptionJa": "非戦闘状態の時、スネージナヤ地域（ナド・クライを除く）ではチーム内のキャラクターのHPが徐々に回復する。この効果は秘境、征討領域、深境螺旋では発動しない。\nまた、アナスターシャがチームにいる時、「グライアイの眼」のエネルギーが減少しない。エネルギーが30%未満の場合、即座に30%まで回復する。"
+        }
+      }
+    }
+  },
+  "originalEffectTexts": {
+    "characters": {
+      "10000149": {
+        "talents": {
+          "combat1": {
+            "nameJa": "永冬の暁",
+            "originalText": "通常攻撃\n最大5段の連続射撃を行う。\n\n重撃\nダメージがより高く、より精確な狙い撃ちを発動する。\n照準時、氷元素を矢先に凝集させ、氷元素の力に満ちた矢で敵に氷元素ダメージを与える。\n\n落下攻撃\n空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "combat2": {
+            "nameJa": "極星の聖裁",
+            "originalText": "「超越」の本質を明らかにし、氷元素範囲ダメージを与える。一回押しと長押しではそれぞれ異なる方法で力を解放し、異なる加護をもたらす。\n\n一回押し\n「慈愛」の加護をもたらし、王宮に伝わる蒼星の聖冠をかぶる。\n蒼星の聖冠はフィールド上キャラクターと共に移動し、2秒ごとに周囲の敵に氷元素範囲ダメージを2回与える。\n輝映・星閃：蒼星の聖冠が攻撃時に与える2回目のダメージが、対応する星反応ダメージとみなされる氷元素範囲ダメージへと変化する。\n\n長押し\n「栄光」の加護をもたらし、王宮に伝わる見事な槍術を披露する。\nこの状態の時、アナスターシャの通常攻撃は聖なる槍・ドルゴメルノエによる最大5段の連続攻撃に変化し、元素付与によって他の元素に変化しない氷元素範囲ダメージを与えるようになる。この間、重撃は行えない。また、アナスターシャの中断耐性がアップし、水面を移動できるようになる。\n輝映・星閃：聖なる槍による通常攻撃時、各段の攻撃で与える最後のダメージが、対応する星反応ダメージとみなされる氷元素範囲ダメージへと変化する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "combat3": {
+            "nameJa": "新世界へ",
+            "originalText": "アナスターシャが受けている加護に応じた元素爆発を発動でき、異なる方法で封印の力を扱う。\n\n新世界へ\n「慈愛」の加護を受けている時に発動できる。氷元素範囲ダメージを与え、蒼星の聖冠の継続時間カウントダウンを一時停止させる。\nその間、チーム内の付近にいるキャラクターが与える星反応ダメージがアップする。さらに、蒼星の聖冠が攻撃する時、星電導反応ダメージと見なされる氷元素範囲ダメージを追加で1回与える。また、アナスターシャは待機中に切り替わる時、自身を封印する。封印終了時、特殊な解放元素スキル蒼星の聖勅・凱旋を発動できる。\n\n明けゆく極夜\n「栄光」の加護を受けている時に発動できる。聖なる槍の力を解放し、星電導反応ダメージと見なされる氷元素範囲ダメージを与え、加護の継続時間カウントダウンを一時停止させる。\nまた、アナスターシャはチーム内の最大3名の他のキャラクターを封印する。封印終了時は、特殊な解放元素スキル蒼星の聖勅・殲滅を発動できる。\n\n輝映・星閃：上記のすべての星電導反応ダメージが、対応する星反応ダメージと見なされる氷元素範囲ダメージを与えるよう変化する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive1": {
+            "nameJa": "煌夜の威厳",
+            "originalText": "アナスターシャが元素スキル極星の聖裁を発動した後、チームの全員が継続時間20秒の勲功を獲得し、会心ダメージ+12%。\nチーム内のキャラクターが「封印」された時、および「封印」終了後の8秒間、そのキャラクターが所持している勲功は、「封印」されていないキャラクターに一時的に均等に分配される。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive2": {
+            "nameJa": "果たすべき追悼",
+            "originalText": "アナスターシャがチームにいる時、チーム内のキャラクターが起こす星反応はそれぞれ以下の効果を獲得する。\n・星電導反応：極星フィールドがバフ効果を与えるたびに、その効果をアップさせる。また、スターライトプリズムを生成する際にも、極星フィールドに直ちにバフ効果を1回発生させる。\n・星拡散反応：星の嵐と流星の嵐は生成された時点でLv.2にアップする。この効果は1秒ごとに1回のみ発動可能。また、星拡散反応の基礎反応係数が10%アップする。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive3": {
+            "nameJa": "星光の祝福・無垢なる再臨",
+            "originalText": "極星フィールド内にいる時/チーム内のキャラクターが付近で星拡散反応を起こした後の8秒間、アナスターシャはそれぞれ輝映・星電導/輝映・星拡散状態に入る。\nチーム内のキャラクターが超電導/氷元素拡散反応を起こすと、超電導/氷元素拡散反応は星電導/星拡散反応へと変わり、アナスターシャの攻撃力に基づいて、チームのキャラクターが与える上記反応の基礎ダメージがアップする。攻撃力100につき、上記反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive4": {
+            "nameJa": "深雪の恩寵",
+            "originalText": "非戦闘状態の時、スネージナヤ地域（ナド・クライを除く）ではチーム内のキャラクターのHPが徐々に回復する。この効果は秘境、征討領域、深境螺旋では発動しない。\nまた、アナスターシャがチームにいる時、「グライアイの眼」のエネルギーが減少しない。エネルギーが30%未満の場合、即座に30%まで回復する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation1": {
+            "nameJa": "往年へ いまだ消えざる心へ",
+            "originalText": "固有天賦煌夜の威厳が強化される。勲功により元素タイプが氷元素のキャラクターの攻撃力がさらに+15%、その他元素タイプのキャラクターの元素熟知がさらに+60。\nまた、キャラクターが「封印」された時、勲功を均等に分配しても、分配元の勲功も消失しなくなる。アナスターシャが元素爆発「新世界へ」を発動して自身を封印した時、他のキャラクターに分配される勲功が本来の300%になる。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation2": {
+            "nameJa": "厳冬へ 共に苦寒を味わう者へ",
+            "originalText": "元素スキル極星の聖裁を発動した後、アナスターシャの受けている加護に応じて、それぞれ以下の効果を獲得する。\n・「慈愛」：チーム内の付近にいるキャラクターが与える星反応ダメージの会心ダメージ+50%、継続時間30秒。\n・「栄光」：アナスターシャの通常攻撃、元素爆発明けゆく極夜、解放元素スキル蒼星の聖勅・殲滅が本来の130%のダメージを与えるようになる。継続時間15秒。\n\nさらに、チーム内の付近にいるキャラクターの与える星反応ダメージが5%向上する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation3": {
+            "nameJa": "白夜よ 死難の傷を燃やし照らせ",
+            "originalText": "元素爆発新世界へのスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation4": {
+            "nameJa": "圧制者に 反抗の歌を捧げ給え",
+            "originalText": "勲功が強化され、会心ダメージ、攻撃力、および元素熟知のアップ効果が本来の130%になる。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation5": {
+            "nameJa": "進軍せよ 朽ちた全てを灰と化せ",
+            "originalText": "元素スキル極星の聖裁のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation6": {
+            "nameJa": "仰ぎ見よ 無垢なる黎明の時が来た",
+            "originalText": "元素スキル極星の聖裁を発動した後、アナスターシャの受けている加護に応じて、それぞれ以下の効果を獲得する。\n・「慈愛」：次に他のキャラクターをフィールド上に切り替えた時、蒼星の聖勅・凱旋と同等の効果を1回発動し、本来の200%のダメージを与える。また、チーム内の付近にいるキャラクターの与える星反応ダメージが10%向上する。\n・「栄光」：次に元素スキルを一回押しした時、蒼星の聖勅・殲滅の3段目の攻撃と同等の効果を1回発動し、本来の250%のダメージを与える。他のキャラクターが「封印」されていない場合、アナスターシャの今回の攻撃は、チーム全員の勲功を所持しているものとみなされる。チーム内の他キャラクターの「封印」状態が終了する時、この効果はクリアされる。また、アナスターシャが与える星反応ダメージが20%向上する。\n\n上記効果は30秒継続し、15秒ごとに1回のみ発動可能。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/anastasya-currentcalc/release-extracted.json"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "characterConstellations": {
+    "10000149": {
+      "constellations": {
+        "1": {
+          "nameJa": "往年へ いまだ消えざる心へ",
+          "effectText": "固有天賦煌夜の威厳が強化される。勲功により元素タイプが氷元素のキャラクターの攻撃力がさらに+15%、その他元素タイプのキャラクターの元素熟知がさらに+60。\nまた、キャラクターが「封印」された時、勲功を均等に分配しても、分配元の勲功も消失しなくなる。アナスターシャが元素爆発「新世界へ」を発動して自身を封印した時、他のキャラクターに分配される勲功が本来の300%になる。"
+        },
+        "2": {
+          "nameJa": "厳冬へ 共に苦寒を味わう者へ",
+          "effectText": "元素スキル極星の聖裁を発動した後、アナスターシャの受けている加護に応じて、それぞれ以下の効果を獲得する。\n・「慈愛」：チーム内の付近にいるキャラクターが与える星反応ダメージの会心ダメージ+50%、継続時間30秒。\n・「栄光」：アナスターシャの通常攻撃、元素爆発明けゆく極夜、解放元素スキル蒼星の聖勅・殲滅が本来の130%のダメージを与えるようになる。継続時間15秒。\n\nさらに、チーム内の付近にいるキャラクターの与える星反応ダメージが5%向上する。"
+        },
+        "3": {
+          "nameJa": "白夜よ 死難の傷を燃やし照らせ",
+          "effectText": "元素爆発新世界へのスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "4": {
+          "nameJa": "圧制者に 反抗の歌を捧げ給え",
+          "effectText": "勲功が強化され、会心ダメージ、攻撃力、および元素熟知のアップ効果が本来の130%になる。"
+        },
+        "5": {
+          "nameJa": "進軍せよ 朽ちた全てを灰と化せ",
+          "effectText": "元素スキル極星の聖裁のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "6": {
+          "nameJa": "仰ぎ見よ 無垢なる黎明の時が来た",
+          "effectText": "元素スキル極星の聖裁を発動した後、アナスターシャの受けている加護に応じて、それぞれ以下の効果を獲得する。\n・「慈愛」：次に他のキャラクターをフィールド上に切り替えた時、蒼星の聖勅・凱旋と同等の効果を1回発動し、本来の200%のダメージを与える。また、チーム内の付近にいるキャラクターの与える星反応ダメージが10%向上する。\n・「栄光」：次に元素スキルを一回押しした時、蒼星の聖勅・殲滅の3段目の攻撃と同等の効果を1回発動し、本来の250%のダメージを与える。他のキャラクターが「封印」されていない場合、アナスターシャの今回の攻撃は、チーム全員の勲功を所持しているものとみなされる。チーム内の他キャラクターの「封印」状態が終了する時、この効果はクリアされる。また、アナスターシャが与える星反応ダメージが20%向上する。\n\n上記効果は30秒継続し、15秒ごとに1回のみ発動可能。"
+        }
+      }
+    }
+  }
+}

@@ -1184,6 +1184,12 @@
         return true;
     }
 
+    function constellationValue(values, constellation) {
+        return Object.entries(values || {})
+            .filter(([minimum]) => Number(minimum) <= Number(constellation || 0))
+            .sort(([left], [right]) => Number(right) - Number(left))[0]?.[1];
+    }
+
     function resolveModifierValue(modifier, context, uiState = context.uiState || {}, analysis = {}) {
         if (!requiredModifierConditionMatches(modifier, context, uiState)) return 0;
         if (Number.isFinite(Number(modifier.minimumConditionStack))) {
@@ -1333,7 +1339,10 @@
                     : context.talentLevels.skill;
             const level = Math.min(Math.max(Math.round(talentLevel || 1), 1), 15);
             const levelValue = numericModifierValue(modifier.valueByLevel[String(level)] ?? modifier.valueByLevel["1"] ?? 0);
-            if (!modifier.valuePerStackByLevel) return levelValue;
+            if (!modifier.valuePerStackByLevel) {
+                const multiplier = Number(constellationValue(modifier.valueMultiplierByConstellation, context.constellation) ?? 1);
+                return levelValue * multiplier;
+            }
             const stack = resourceStack ?? conditionStack
                 ?? uiState.resolvedConditionByGroup?.[modifier.conditionGroupId]
                 ?? uiState.stackByModifier?.[modifier.id] ?? uiState.stack ?? modifier.stack?.default ?? 0;
@@ -1807,7 +1816,8 @@
         const cap = modifier.maxValueByLevel?.[level] ?? modifier.maxValue;
         return {
             stat: targetStat,
-            value: Number.isFinite(Number(cap)) ? Math.min(calculated, Number(cap)) : calculated
+            value: (Number.isFinite(Number(cap)) ? Math.min(calculated, Number(cap)) : calculated)
+                * Number(constellationValue(modifier.transferRatioByConstellation, context.constellation) ?? 1)
         };
     }
 
@@ -1900,6 +1910,15 @@
         return reactionTargets.some((target) => applyTo.includes(target));
     }
 
+    function reactionBonusTargetsEntry(modifier, entry, reaction) {
+        return reactionBonusApplies(modifier, reaction)
+            && (!modifier.applyTo?.includes("stellarReactions") || entry.group === "reaction"
+                || String(entry.directReactionId || "").startsWith("stellar"))
+            && (!modifier.reactionTargetsOnly || Boolean(entry.directReactionId))
+            && (!modifier.targetEffect || modifierTargetsEntry(modifier, entry))
+            && (!Array.isArray(modifier.targetElements) || modifier.targetElements.includes(entry.element));
+    }
+
     function additiveBaseDamageApplies(modifier, entry, reaction) {
         if (Array.isArray(modifier.targetAttackTypes) && !modifier.targetAttackTypes.includes(entry.attackType)) return false;
         if (!modifier.reactionTargetsOnly) return modifierTargetsEntry(modifier, entry);
@@ -1956,7 +1975,8 @@
         if (modifier.targetDirectReactionId && modifier.targetDirectReactionId !== entry.directReactionId) return false;
         if (modifier.excludeDirectReactions === true && entry.directReactionId) return false;
         if (Array.isArray(modifier.targetGroups) && !modifier.targetGroups.includes(entry.group)) return false;
-        if (Array.isArray(modifier.targetElements) && !modifier.targetElements.includes(entry.element)) return false;
+        if (Array.isArray(modifier.targetElements)
+            && !modifier.targetElements.some((element) => normalizeResistanceElement(element) === normalizeResistanceElement(entry.element))) return false;
         if (modifier.targetEffect && !modifierTargetsEntry(modifier, entry)) return false;
         if (modifier.artifactSetId === "15047" && modifier.id === "4pc_crit_rate_after_stellar_swirl"
             && (entry.directReactionId || entry.attackType === "reaction")) {
@@ -2100,7 +2120,7 @@
                 const scalingDamageBonus = resolveScalingDamageBonus(modifier, item.valueContext || context);
                 totals.damageBonus += scalingDamageBonus;
                 applied.push({ ...item, value: scalingDamageBonus });
-            } else if (analysis?.calculation === "scalingReactionBonus" && reactionBonusApplies(modifier, entryReaction)) {
+            } else if (analysis?.calculation === "scalingReactionBonus" && reactionBonusTargetsEntry(modifier, effectiveEntry, entryReaction)) {
                 const scalingReactionBonus = resolveScalingDamageBonus(modifier, item.valueContext || context);
                 totals.reactionBonus += scalingReactionBonus;
                 applied.push({ ...item, value: scalingReactionBonus });
@@ -2121,10 +2141,7 @@
             } else if (modifier.category === "defenseIgnore" && defenseModifierAppliesToEntry(modifier, effectiveEntry)) {
                 totals.defenseIgnore += Math.abs(Number(value) || 0);
                 applied.push(item);
-            } else if (modifier.category === "reactionBonus" && reactionBonusApplies(modifier, entryReaction)
-                && (!modifier.applyTo?.includes("stellarReactions") || effectiveEntry.group === "reaction"
-                    || String(effectiveEntry.directReactionId || "").startsWith("stellar"))
-                && (!Array.isArray(modifier.targetElements) || modifier.targetElements.includes(effectiveEntry.element))) {
+            } else if (modifier.category === "reactionBonus" && reactionBonusTargetsEntry(modifier, effectiveEntry, entryReaction)) {
                 totals.reactionBonus += Number(value) || 0;
                 applied.push(item);
             } else if (modifier.category === "reactionCritBonus" && effectiveEntry.directReactionId
@@ -2544,9 +2561,9 @@
         };
         (collected.applied || []).forEach((item) => {
             const { modifier, value } = item;
-            if (modifier.category === "reactionBonus" && reactionBonusApplies(modifier, reaction)) {
+            if (modifier.category === "reactionBonus" && reactionBonusTargetsEntry(modifier, reactionEntry, reaction)) {
                 addScoped(item, "reactionBonus", value);
-            } else if (item.analysis?.calculation === "scalingReactionBonus" && reactionBonusApplies(modifier, reaction)) {
+            } else if (item.analysis?.calculation === "scalingReactionBonus" && reactionBonusTargetsEntry(modifier, reactionEntry, reaction)) {
                 addScoped(item, "reactionBonus", resolveScalingDamageBonus(modifier, item.valueContext || context));
             } else if (item.analysis?.calculation === "additiveBaseDamage" && modifier.reactionTargetsOnly
                 && additiveBaseDamageApplies(modifier, reactionEntry, reaction)) {
@@ -2669,7 +2686,7 @@
     function buildIndirectLunarResult(context, collected, reaction, calcData) {
         reaction = resolveIndirectReactionVariant(reaction, context);
         if (!reaction.enabled || !Number.isFinite(Number(reaction.coefficient))) return null;
-        const totals = collectReactionTotals(context, collected);
+        const totals = collectReactionTotals({ ...context, reactionOption: reaction }, collected);
         const participants = resolveReactionContributors(context, calcData);
         totals.pendingReasons.push(...participants.problems);
         const weights = reaction.contributionWeights || [1, 0.5, 1 / 12, 1 / 12];

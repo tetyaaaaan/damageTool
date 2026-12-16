@@ -1,0 +1,2154 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional73CurrentCalcCandidate",
+  "candidateId": "provisional:7.3:character:10000147",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "targetGameVersion": "7.3",
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "暫定計算",
+  "characterId": "10000147",
+  "characters": {
+    "10000147": {
+      "nameJa": "ダニカ",
+      "element": "雷",
+      "weaponType": "両手剣",
+      "rarity": 5,
+      "constellationJa": "",
+      "imagePath": "games/images/genshin/characters/10000147.webp",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+      ]
+    }
+  },
+  "baseStats": {
+    "characters": {
+      "10000147": {
+        "baseProps": {
+          "1": 1015.2858,
+          "4": 26.2542,
+          "7": 60.4283
+        },
+        "curveIds": {
+          "1": 105,
+          "4": 205,
+          "7": 105
+        },
+        "promoteProps": [
+          {},
+          {
+            "1": 870.51575,
+            "4": 22.508959,
+            "7": 51.813
+          },
+          {
+            "1": 1489.0402,
+            "4": 38.502167,
+            "6": 0.072,
+            "7": 88.6275
+          },
+          {
+            "1": 2313.7393,
+            "4": 59.826443,
+            "6": 0.144,
+            "7": 137.7135
+          },
+          {
+            "1": 2932.2637,
+            "4": 75.81965,
+            "6": 0.144,
+            "7": 174.528
+          },
+          {
+            "1": 3550.788,
+            "4": 91.81286,
+            "6": 0.216,
+            "7": 211.3425
+          },
+          {
+            "1": 4169.3125,
+            "4": 107.80606,
+            "6": 0.288,
+            "7": 248.157
+          }
+        ]
+      }
+    }
+  },
+  "talentScalings": {
+    "10000147": {
+      "normalAttack": {
+        "entries": [
+          {
+            "id": "danica_normal_0",
+            "label": "1段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 63.5007,
+                  "2": 68.66929999999999,
+                  "3": 73.83800000000001,
+                  "4": 81.2218,
+                  "5": 86.3905,
+                  "6": 92.2975,
+                  "7": 100.4197,
+                  "8": 108.5419,
+                  "9": 116.66399999999999,
+                  "10": 125.5246,
+                  "11": 134.3852,
+                  "12": 143.2457,
+                  "13": 152.1063,
+                  "14": 160.9668,
+                  "15": 169.8274
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_normal2",
+            "label": "2段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 58.0896,
+                  "2": 62.8178,
+                  "3": 67.54599999999999,
+                  "4": 74.3006,
+                  "5": 79.0288,
+                  "6": 84.4325,
+                  "7": 91.8626,
+                  "8": 99.2926,
+                  "9": 106.72269999999999,
+                  "10": 114.82820000000001,
+                  "11": 122.93369999999999,
+                  "12": 131.0392,
+                  "13": 139.1448,
+                  "14": 147.25029999999998,
+                  "15": 155.3558
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_normal3",
+            "label": "3段",
+            "hitCount": 2,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 37.8817,
+                  "2": 40.9651,
+                  "3": 44.048500000000004,
+                  "4": 48.4534,
+                  "5": 51.5367,
+                  "6": 55.0606,
+                  "7": 59.906000000000006,
+                  "8": 64.7513,
+                  "9": 69.5966,
+                  "10": 74.8825,
+                  "11": 80.1683,
+                  "12": 85.4541,
+                  "13": 90.73989999999999,
+                  "14": 96.0257,
+                  "15": 101.31159999999998
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_normal4",
+            "label": "4段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 92.8293,
+                  "2": 100.38510000000001,
+                  "3": 107.941,
+                  "4": 118.7351,
+                  "5": 126.291,
+                  "6": 134.9263,
+                  "7": 146.7998,
+                  "8": 158.67329999999998,
+                  "9": 170.5468,
+                  "10": 183.4997,
+                  "11": 196.4526,
+                  "12": 209.4055,
+                  "13": 222.3585,
+                  "14": 235.31140000000002,
+                  "15": 248.2643
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_charged",
+            "label": "連続重撃",
+            "hitCount": 1,
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 62.522,
+                  "2": 67.611,
+                  "3": 72.7,
+                  "4": 79.97,
+                  "5": 85.059,
+                  "6": 90.875,
+                  "7": 98.872,
+                  "8": 106.86899999999999,
+                  "9": 114.866,
+                  "10": 123.59,
+                  "11": 132.314,
+                  "12": 141.038,
+                  "13": 149.762,
+                  "14": 158.486,
+                  "15": 167.20999999999998
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_chargedEnd",
+            "label": "重撃終了",
+            "hitCount": 1,
+            "attackType": "chargedAttack",
+            "damageType": "charged",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 113.09,
+                  "2": 122.295,
+                  "3": 131.5,
+                  "4": 144.64999999999998,
+                  "5": 153.85500000000002,
+                  "6": 164.375,
+                  "7": 178.84,
+                  "8": 193.305,
+                  "9": 207.77,
+                  "10": 223.55,
+                  "11": 239.32999999999998,
+                  "12": 255.10999999999999,
+                  "13": 270.89,
+                  "14": 286.66999999999996,
+                  "15": 302.45000000000005
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_plunge",
+            "label": "落下期間",
+            "hitCount": 1,
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 74.5878,
+                  "2": 80.6589,
+                  "3": 86.72999999999999,
+                  "4": 95.403,
+                  "5": 101.47409999999999,
+                  "6": 108.4125,
+                  "7": 117.9528,
+                  "8": 127.4931,
+                  "9": 137.0334,
+                  "10": 147.441,
+                  "11": 157.8486,
+                  "12": 168.25619999999998,
+                  "13": 178.66379999999998,
+                  "14": 189.0714,
+                  "15": 199.479
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_plungeLow",
+            "label": "低空落下",
+            "hitCount": 1,
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 149.144,
+                  "2": 161.2836,
+                  "3": 173.42329999999998,
+                  "4": 190.7656,
+                  "5": 202.9052,
+                  "6": 216.77909999999997,
+                  "7": 235.8556,
+                  "8": 254.93220000000002,
+                  "9": 274.0087,
+                  "10": 294.8195,
+                  "11": 315.6303,
+                  "12": 336.4411,
+                  "13": 357.2519,
+                  "14": 378.0627,
+                  "15": 398.87350000000004
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_plungeHigh",
+            "label": "高空落下",
+            "hitCount": 1,
+            "attackType": "plungingAttack",
+            "damageType": "plunging",
+            "element": "physical",
+            "levelSource": "normalAttack",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 186.2889,
+                  "2": 201.452,
+                  "3": 216.615,
+                  "4": 238.2765,
+                  "5": 253.4396,
+                  "6": 270.7688,
+                  "7": 294.5964,
+                  "8": 318.4241,
+                  "9": 342.2517,
+                  "10": 368.2455,
+                  "11": 394.2393,
+                  "12": 420.2331,
+                  "13": 446.2269,
+                  "14": 472.2207,
+                  "15": 498.2145
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "inactive",
+                  "field",
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          }
+        ]
+      },
+      "skill": {
+        "entries": [
+          {
+            "id": "danica_skill",
+            "label": "スキル",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 42.752,
+                  "2": 45.9584,
+                  "3": 49.1648,
+                  "4": 53.44,
+                  "5": 56.6464,
+                  "6": 59.852799999999995,
+                  "7": 64.128,
+                  "8": 68.4032,
+                  "9": 72.6784,
+                  "10": 76.9536,
+                  "11": 81.2288,
+                  "12": 85.504,
+                  "13": 90.848,
+                  "14": 96.192,
+                  "15": 101.536
+                }
+              }
+            ]
+          },
+          {
+            "id": "danica_guard",
+            "label": "護衛の意思",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 67.84,
+                  "2": 72.928,
+                  "3": 78.01599999999999,
+                  "4": 84.8,
+                  "5": 89.888,
+                  "6": 94.976,
+                  "7": 101.76,
+                  "8": 108.544,
+                  "9": 115.328,
+                  "10": 122.112,
+                  "11": 128.89600000000002,
+                  "12": 135.68,
+                  "13": 144.16,
+                  "14": 152.64,
+                  "15": 161.12
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_maid",
+                "values": [
+                  "guard",
+                  "guardBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_sweep",
+            "label": "掃討の意思",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 79.808,
+                  "2": 85.7936,
+                  "3": 91.7792,
+                  "4": 99.76,
+                  "5": 105.7456,
+                  "6": 111.7312,
+                  "7": 119.71199999999999,
+                  "8": 127.6928,
+                  "9": 135.6736,
+                  "10": 143.6544,
+                  "11": 151.6352,
+                  "12": 159.616,
+                  "13": 169.592,
+                  "14": 179.56799999999998,
+                  "15": 189.544
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_maid",
+                "values": [
+                  "sweep",
+                  "sweepBurst",
+                  "sweepOrder",
+                  "sweepOrderBurst"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_anchor",
+            "label": "雷の錨追加攻撃",
+            "hitCount": 1,
+            "attackType": "skill",
+            "damageType": "skill",
+            "element": "雷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 38.080000000000005,
+                  "2": 40.936,
+                  "3": 43.791999999999994,
+                  "4": 47.599999999999994,
+                  "5": 50.456,
+                  "6": 53.312000000000005,
+                  "7": 57.120000000000005,
+                  "8": 60.928000000000004,
+                  "9": 64.736,
+                  "10": 68.54400000000001,
+                  "11": 72.352,
+                  "12": 76.16000000000001,
+                  "13": 80.92,
+                  "14": 85.68,
+                  "15": 90.44
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "offField",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_anchor1",
+            "label": "雷の錨1段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 73.672,
+                  "2": 79.1974,
+                  "3": 84.72279999999999,
+                  "4": 92.09,
+                  "5": 97.6154,
+                  "6": 103.14080000000001,
+                  "7": 110.50800000000001,
+                  "8": 117.8752,
+                  "9": 125.2424,
+                  "10": 132.6096,
+                  "11": 139.9768,
+                  "12": 147.344,
+                  "13": 156.553,
+                  "14": 165.762,
+                  "15": 174.971
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "anchor",
+                  "stellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_anchor2",
+            "label": "雷の錨2段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 67.3944,
+                  "2": 72.449,
+                  "3": 77.50359999999999,
+                  "4": 84.243,
+                  "5": 89.2976,
+                  "6": 94.3522,
+                  "7": 101.0916,
+                  "8": 107.83100000000002,
+                  "9": 114.5705,
+                  "10": 121.3099,
+                  "11": 128.0494,
+                  "12": 134.7888,
+                  "13": 143.2131,
+                  "14": 151.6374,
+                  "15": 160.0617
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "anchor",
+                  "stellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_anchor3",
+            "label": "雷の錨3段",
+            "hitCount": 2,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 43.9492,
+                  "2": 47.2454,
+                  "3": 50.541599999999995,
+                  "4": 54.9365,
+                  "5": 58.2327,
+                  "6": 61.5289,
+                  "7": 65.9238,
+                  "8": 70.3187,
+                  "9": 74.7136,
+                  "10": 79.1086,
+                  "11": 83.5035,
+                  "12": 87.8984,
+                  "13": 93.392,
+                  "14": 98.8857,
+                  "15": 104.3794
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "anchor",
+                  "stellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_anchor4",
+            "label": "雷の錨4段",
+            "hitCount": 1,
+            "attackType": "normalAttack",
+            "damageType": "normal",
+            "element": "雷",
+            "levelSource": "skill",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 107.69839999999999,
+                  "2": 115.7758,
+                  "3": 123.8532,
+                  "4": 134.623,
+                  "5": 142.7004,
+                  "6": 150.7778,
+                  "7": 161.5476,
+                  "8": 172.3174,
+                  "9": 183.0873,
+                  "10": 193.8571,
+                  "11": 204.62699999999998,
+                  "12": 215.39679999999998,
+                  "13": 228.85909999999998,
+                  "14": 242.3214,
+                  "15": 255.7837
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "anchor",
+                  "stellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          }
+        ]
+      },
+      "burst": {
+        "entries": [
+          {
+            "id": "danica_burst1",
+            "label": "爆発1段",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 74.78399999999999,
+                  "2": 80.3928,
+                  "3": 86.0016,
+                  "4": 93.47999999999999,
+                  "5": 99.08879999999999,
+                  "6": 104.6976,
+                  "7": 112.17600000000002,
+                  "8": 119.65440000000001,
+                  "9": 127.1328,
+                  "10": 134.6112,
+                  "11": 142.0896,
+                  "12": 149.56799999999998,
+                  "13": 158.916,
+                  "14": 168.26399999999998,
+                  "15": 177.612
+                }
+              }
+            ]
+          },
+          {
+            "id": "danica_burstSC1",
+            "label": "爆発1段・星電導",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 44.216,
+                  "2": 47.5322,
+                  "3": 50.848400000000005,
+                  "4": 55.269999999999996,
+                  "5": 58.5862,
+                  "6": 61.9024,
+                  "7": 66.32400000000001,
+                  "8": 70.7456,
+                  "9": 75.1672,
+                  "10": 79.5888,
+                  "11": 84.01039999999999,
+                  "12": 88.432,
+                  "13": 93.959,
+                  "14": 99.48599999999999,
+                  "15": 105.013
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "field",
+                  "stellar",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          },
+          {
+            "id": "danica_burst234",
+            "label": "爆発2〜4段",
+            "hitCount": 3,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 11.808,
+                  "2": 12.6936,
+                  "3": 13.5792,
+                  "4": 14.760000000000002,
+                  "5": 15.645600000000002,
+                  "6": 16.5312,
+                  "7": 17.712,
+                  "8": 18.8928,
+                  "9": 20.0736,
+                  "10": 21.2544,
+                  "11": 22.4352,
+                  "12": 23.616,
+                  "13": 25.092,
+                  "14": 26.568,
+                  "15": 28.044000000000004
+                }
+              }
+            ]
+          },
+          {
+            "id": "danica_burst5",
+            "label": "爆発5段",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 86.592,
+                  "2": 93.0864,
+                  "3": 99.5808,
+                  "4": 108.24000000000001,
+                  "5": 114.7344,
+                  "6": 121.2288,
+                  "7": 129.888,
+                  "8": 138.5472,
+                  "9": 147.2064,
+                  "10": 155.8656,
+                  "11": 164.5248,
+                  "12": 173.184,
+                  "13": 184.00799999999998,
+                  "14": 194.832,
+                  "15": 205.656
+                }
+              }
+            ]
+          },
+          {
+            "id": "danica_burstSC5",
+            "label": "爆発5段・星電導",
+            "hitCount": 1,
+            "attackType": "burst",
+            "damageType": "burst",
+            "element": "雷",
+            "directReactionId": "stellarConduct",
+            "levelSource": "burst",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "scalings": [
+              {
+                "stat": "atk",
+                "valuesByLevel": {
+                  "1": 66.29599999999999,
+                  "2": 71.26820000000001,
+                  "3": 76.2404,
+                  "4": 82.87,
+                  "5": 87.8422,
+                  "6": 92.81439999999999,
+                  "7": 99.444,
+                  "8": 106.07359999999998,
+                  "9": 112.70320000000001,
+                  "10": 119.33279999999999,
+                  "11": 125.9624,
+                  "12": 132.59199999999998,
+                  "13": 140.879,
+                  "14": 149.166,
+                  "15": 157.453
+                }
+              }
+            ],
+            "conditionSelectors": [
+              {
+                "groupId": "danica_anchor_state",
+                "values": [
+                  "field",
+                  "stellar",
+                  "offFieldStellar"
+                ],
+                "defaultValue": "inactive"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "talentModifiers": {
+    "10000147": {
+      "passives": [
+        {
+          "sourceId": "passive1",
+          "name": "古波の賛歌",
+          "modifiers": [
+            {
+              "id": "danica_electro_res",
+              "category": "resistanceDebuff",
+              "applyTo": [
+                "electroResistance"
+              ],
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "value": -15,
+              "unit": "percent",
+              "targetOwner": "enemy",
+              "conditionGroupId": "danica_anchor_state",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "雷の錨の範囲・ダニカの出場と輝映",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "錨なし・輝映なし"
+                  },
+                  {
+                    "value": "field",
+                    "label": "錨なし・あるいは敵が範囲外／輝映中"
+                  },
+                  {
+                    "value": "anchor",
+                    "label": "錨の範囲内・ダニカ出場・輝映なし"
+                  },
+                  {
+                    "value": "stellar",
+                    "label": "錨の範囲内・ダニカ出場・輝映中"
+                  },
+                  {
+                    "value": "offField",
+                    "label": "錨の範囲内・ダニカ待機・輝映なし"
+                  },
+                  {
+                    "value": "offFieldStellar",
+                    "label": "錨の範囲内・ダニカ待機・輝映中"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "anchor",
+                "stellar",
+                "offField",
+                "offFieldStellar"
+              ],
+              "effectLabel": "雷の錨の範囲内・雷元素耐性"
+            },
+            {
+              "id": "danica_stellar_electro_res",
+              "category": "resistanceDebuff",
+              "applyTo": [
+                "electroResistance"
+              ],
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "value": -15,
+              "unit": "percent",
+              "targetOwner": "enemy",
+              "conditionGroupId": "danica_anchor_state",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "雷の錨の範囲・ダニカの出場と輝映",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "錨なし・輝映なし"
+                  },
+                  {
+                    "value": "field",
+                    "label": "錨なし・あるいは敵が範囲外／輝映中"
+                  },
+                  {
+                    "value": "anchor",
+                    "label": "錨の範囲内・ダニカ出場・輝映なし"
+                  },
+                  {
+                    "value": "stellar",
+                    "label": "錨の範囲内・ダニカ出場・輝映中"
+                  },
+                  {
+                    "value": "offField",
+                    "label": "錨の範囲内・ダニカ待機・輝映なし"
+                  },
+                  {
+                    "value": "offFieldStellar",
+                    "label": "錨の範囲内・ダニカ待機・輝映中"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "stellar",
+                "offFieldStellar"
+              ],
+              "effectLabel": "雷の錨の範囲内・輝映による追加の雷元素耐性低下"
+            },
+            {
+              "id": "danica_stellar_cryo_res",
+              "category": "resistanceDebuff",
+              "applyTo": [
+                "cryoResistance"
+              ],
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "value": -30,
+              "unit": "percent",
+              "targetOwner": "enemy",
+              "conditionGroupId": "danica_anchor_state",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "雷の錨の範囲・ダニカの出場と輝映",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "錨なし・輝映なし"
+                  },
+                  {
+                    "value": "field",
+                    "label": "錨なし・あるいは敵が範囲外／輝映中"
+                  },
+                  {
+                    "value": "anchor",
+                    "label": "錨の範囲内・ダニカ出場・輝映なし"
+                  },
+                  {
+                    "value": "stellar",
+                    "label": "錨の範囲内・ダニカ出場・輝映中"
+                  },
+                  {
+                    "value": "offField",
+                    "label": "錨の範囲内・ダニカ待機・輝映なし"
+                  },
+                  {
+                    "value": "offFieldStellar",
+                    "label": "錨の範囲内・ダニカ待機・輝映中"
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "stellar",
+                "offFieldStellar"
+              ],
+              "effectLabel": "雷の錨の範囲内・輝映による氷元素耐性低下"
+            }
+          ]
+        },
+        {
+          "sourceId": "passive2",
+          "name": "掃除の時間",
+          "modifiers": [
+            {
+              "id": "danica_guard_atk",
+              "category": "statBonus",
+              "applyTo": [
+                "atkPercent"
+              ],
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "value": 20,
+              "unit": "percent",
+              "conditionGroupId": "danica_maid",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "ダニカの侍女状態・元素爆発",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "侍女状態なし"
+                  },
+                  {
+                    "value": "guard",
+                    "label": "護衛の侍女"
+                  },
+                  {
+                    "value": "guardBurst",
+                    "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                  },
+                  {
+                    "value": "sweep",
+                    "label": "掃討の侍女"
+                  },
+                  {
+                    "value": "sweepBurst",
+                    "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                  },
+                  {
+                    "value": "sweepOrder",
+                    "label": "掃討命令（C2）による掃討",
+                    "minimumConstellation": 2
+                  },
+                  {
+                    "value": "sweepOrderBurst",
+                    "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                    "minimumConstellation": 2
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "guard",
+                "guardBurst"
+              ],
+              "effectLabel": "護衛の侍女・本人の攻撃力",
+              "targetOwner": "self"
+            }
+          ]
+        },
+        {
+          "sourceId": "passive3",
+          "name": "星光の祝福・抜かりなし",
+          "modifiers": [
+            {
+              "id": "danica_stellar_base",
+              "category": "reactionBaseDamageBonus",
+              "applyTo": [
+                "stellarConductBaseDamageBonus"
+              ],
+              "condition": "always",
+              "calculationSupport": "formula",
+              "uidHandling": "conditional",
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeAppliedStatBonuses": true,
+                "includeProviderConditionalStats": true
+              },
+              "divisor": 100,
+              "ratio": 0.7,
+              "rounding": "continuous",
+              "maxValue": 14,
+              "targetOwner": "team",
+              "effectLabel": "星光の祝福・抜かりなし"
+            }
+          ]
+        },
+        {
+          "sourceId": "combat3",
+          "modifiers": [
+            {
+              "id": "danica_burst_team_atk",
+              "effectLabel": "世祓いの威儀・護衛の侍女によるチーム攻撃力",
+              "category": "scalingBonus",
+              "applyTo": [
+                "atkFlat"
+              ],
+              "reference": {
+                "stat": "atk",
+                "source": "self",
+                "includeProviderConditionalStats": true
+              },
+              "levelSource": "burst",
+              "valueByLevel": {
+                "1": 5.5,
+                "2": 6,
+                "3": 6.5,
+                "4": 7,
+                "5": 7.5,
+                "6": 8,
+                "7": 8.5,
+                "8": 9,
+                "9": 9.5,
+                "10": 10,
+                "11": 10.6,
+                "12": 11.2,
+                "13": 11.8,
+                "14": 12.4,
+                "15": 13
+              },
+              "maxValueByLevel": {
+                "1": 220,
+                "2": 240,
+                "3": 260,
+                "4": 280,
+                "5": 300,
+                "6": 320,
+                "7": 340,
+                "8": 360,
+                "9": 380,
+                "10": 400,
+                "11": 424,
+                "12": 448,
+                "13": 472,
+                "14": 496,
+                "15": 520
+              },
+              "transferRatioByConstellation": {
+                "1": 2
+              },
+              "unit": "percent",
+              "targetOwner": "team",
+              "customCalculation": "postStatReference",
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "conditionGroupId": "danica_maid",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "ダニカの侍女状態・元素爆発",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "侍女状態なし"
+                  },
+                  {
+                    "value": "guard",
+                    "label": "護衛の侍女"
+                  },
+                  {
+                    "value": "guardBurst",
+                    "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                  },
+                  {
+                    "value": "sweep",
+                    "label": "掃討の侍女"
+                  },
+                  {
+                    "value": "sweepBurst",
+                    "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                  },
+                  {
+                    "value": "sweepOrder",
+                    "label": "掃討命令（C2）による掃討",
+                    "minimumConstellation": 2
+                  },
+                  {
+                    "value": "sweepOrderBurst",
+                    "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                    "minimumConstellation": 2
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "guardBurst"
+              ],
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "preserveConditionGroupId": true
+            },
+            {
+              "id": "danica_burst_sweep",
+              "effectLabel": "世祓いの威儀・掃討の意思の星電導ダメージ",
+              "category": "reactionBonus",
+              "applyTo": [
+                "stellarReactions"
+              ],
+              "targetEffect": "danica_sweep",
+              "levelSource": "burst",
+              "valueByLevel": {
+                "1": 39.04,
+                "2": 41.968,
+                "3": 44.896,
+                "4": 48.8,
+                "5": 51.728,
+                "6": 54.656,
+                "7": 58.56,
+                "8": 62.464,
+                "9": 66.368,
+                "10": 70.272,
+                "11": 74.176,
+                "12": 78.08,
+                "13": 82.96,
+                "14": 87.84,
+                "15": 92.72
+              },
+              "valueMultiplierByConstellation": {
+                "1": 2.2
+              },
+              "unit": "percent",
+              "targetOwner": "self",
+              "condition": "active",
+              "calculationSupport": "toggle",
+              "uidHandling": "conditional",
+              "conditionGroupId": "danica_maid",
+              "shareConditionAcrossSources": true,
+              "conditionInputActivates": true,
+              "conditionInput": {
+                "type": "option",
+                "label": "ダニカの侍女状態・元素爆発",
+                "options": [
+                  {
+                    "value": "inactive",
+                    "label": "侍女状態なし"
+                  },
+                  {
+                    "value": "guard",
+                    "label": "護衛の侍女"
+                  },
+                  {
+                    "value": "guardBurst",
+                    "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                  },
+                  {
+                    "value": "sweep",
+                    "label": "掃討の侍女"
+                  },
+                  {
+                    "value": "sweepBurst",
+                    "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                  },
+                  {
+                    "value": "sweepOrder",
+                    "label": "掃討命令（C2）による掃討",
+                    "minimumConstellation": 2
+                  },
+                  {
+                    "value": "sweepOrderBurst",
+                    "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                    "minimumConstellation": 2
+                  }
+                ]
+              },
+              "conditionOptionValues": [
+                "sweepBurst",
+                "sweepOrderBurst"
+              ],
+              "sourceRefs": [
+                "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+              ],
+              "preserveConditionGroupId": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "constellationModifiers": {
+    "10000147": {
+      "constellations": {
+        "1": [],
+        "2": [
+          {
+            "id": "danica_c2_hymn",
+            "effectLabel": "祝歌1層・星電導の基礎加算",
+            "category": "additiveBaseDamage",
+            "applyTo": [
+              "stellarConductDamage"
+            ],
+            "value": 80,
+            "unit": "percentOfReference",
+            "reference": {
+              "stat": "atk",
+              "source": "self",
+              "includeProviderConditionalStats": true,
+              "includeAppliedStatBonuses": true
+            },
+            "reactionTargetsOnly": true,
+            "targetOwner": "team",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_hymn",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "C2・計算する一撃での祝歌の消費",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "消費なし"
+                },
+                {
+                  "value": "one",
+                  "label": "祝歌1層・通常消費"
+                },
+                {
+                  "value": "sweep",
+                  "label": "本人の掃討の侍女・特別消費"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "one"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "danica_c2_sweep_hymn",
+            "effectLabel": "掃討の侍女の祝歌・星電導の基礎加算",
+            "category": "additiveBaseDamage",
+            "applyTo": [
+              "stellarConductDamage"
+            ],
+            "value": 500,
+            "unit": "percentOfReference",
+            "reference": {
+              "stat": "atk",
+              "source": "self",
+              "includeProviderConditionalStats": true,
+              "includeAppliedStatBonuses": true
+            },
+            "reactionTargetsOnly": true,
+            "targetOwner": "self",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_hymn",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "C2・計算する一撃での祝歌の消費",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "消費なし"
+                },
+                {
+                  "value": "one",
+                  "label": "祝歌1層・通常消費"
+                },
+                {
+                  "value": "sweep",
+                  "label": "本人の掃討の侍女・特別消費"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "sweep"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ],
+            "requiredCondition": {
+              "source": "character:10000147",
+              "conditionGroupId": "danica_maid",
+              "options": [
+                "sweep",
+                "sweepBurst",
+                "sweepOrder",
+                "sweepOrderBurst"
+              ]
+            }
+          },
+          {
+            "id": "danica_c2_sweep_order",
+            "effectLabel": "掃討命令による掃討の意思",
+            "category": "effectOverride",
+            "applyTo": [
+              "stellarConductDamageBonus"
+            ],
+            "targetEffect": "danica_sweep",
+            "unit": "percentOfOriginalDamage",
+            "value": 150,
+            "targetOwner": "self",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_maid",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "ダニカの侍女状態・元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "侍女状態なし"
+                },
+                {
+                  "value": "guard",
+                  "label": "護衛の侍女"
+                },
+                {
+                  "value": "guardBurst",
+                  "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweep",
+                  "label": "掃討の侍女"
+                },
+                {
+                  "value": "sweepBurst",
+                  "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweepOrder",
+                  "label": "掃討命令（C2）による掃討",
+                  "minimumConstellation": 2
+                },
+                {
+                  "value": "sweepOrderBurst",
+                  "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                  "minimumConstellation": 2
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "sweepOrder",
+              "sweepOrderBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "3": [
+          {
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "burst"
+            ],
+            "value": 3,
+            "condition": "always",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "4": [],
+        "5": [
+          {
+            "category": "talentLevelBonus",
+            "applyTo": [
+              "skill"
+            ],
+            "value": 3,
+            "condition": "always",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          }
+        ],
+        "6": [
+          {
+            "id": "danica_c6_stellar",
+            "effectLabel": "雷の錨・付近のチームの星電導ダメージ向上",
+            "category": "effectOverride",
+            "applyTo": [
+              "stellarConductDamageBonus"
+            ],
+            "value": 115,
+            "targetOwner": "team",
+            "unit": "percentOfOriginalDamage",
+            "reactionTargetsOnly": true,
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_anchor_state",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "雷の錨の範囲・ダニカの出場と輝映",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "錨なし・輝映なし"
+                },
+                {
+                  "value": "field",
+                  "label": "錨なし・あるいは敵が範囲外／輝映中"
+                },
+                {
+                  "value": "anchor",
+                  "label": "錨の範囲内・ダニカ出場・輝映なし"
+                },
+                {
+                  "value": "stellar",
+                  "label": "錨の範囲内・ダニカ出場・輝映中"
+                },
+                {
+                  "value": "offField",
+                  "label": "錨の範囲内・ダニカ待機・輝映なし"
+                },
+                {
+                  "value": "offFieldStellar",
+                  "label": "錨の範囲内・ダニカ待機・輝映中"
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "anchor",
+              "stellar",
+              "offField",
+              "offFieldStellar"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "danica_c6_guard",
+            "effectLabel": "護衛の侍女・出場中キャラクターの星電導ダメージ",
+            "category": "scalingBonus",
+            "applyTo": [
+              "stellarConductDamageBonus"
+            ],
+            "reference": {
+              "stat": "atk",
+              "source": "self",
+              "includeProviderConditionalStats": true
+            },
+            "divisor": 1000,
+            "ratio": 10,
+            "maxValue": 40,
+            "unit": "percent",
+            "targetOwner": "activeCharacter",
+            "reactionTargetsOnly": true,
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_maid",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "ダニカの侍女状態・元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "侍女状態なし"
+                },
+                {
+                  "value": "guard",
+                  "label": "護衛の侍女"
+                },
+                {
+                  "value": "guardBurst",
+                  "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweep",
+                  "label": "掃討の侍女"
+                },
+                {
+                  "value": "sweepBurst",
+                  "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweepOrder",
+                  "label": "掃討命令（C2）による掃討",
+                  "minimumConstellation": 2
+                },
+                {
+                  "value": "sweepOrderBurst",
+                  "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                  "minimumConstellation": 2
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "guard",
+              "guardBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "danica_c6_sweep_critRate",
+            "effectLabel": "掃討の意思・攻撃力に応じた会心補正",
+            "category": "critBonus",
+            "applyTo": [
+              "critRate"
+            ],
+            "customCalculation": "cappedStatRatio",
+            "value": 0,
+            "reference": {
+              "stat": "atk",
+              "source": "self",
+              "includeProviderConditionalStats": true,
+              "includeAppliedStatBonuses": true
+            },
+            "ratio": 0.005,
+            "maxValue": 10,
+            "unit": "percent",
+            "targetEffect": "danica_sweep",
+            "targetOwner": "self",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_maid",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "ダニカの侍女状態・元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "侍女状態なし"
+                },
+                {
+                  "value": "guard",
+                  "label": "護衛の侍女"
+                },
+                {
+                  "value": "guardBurst",
+                  "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweep",
+                  "label": "掃討の侍女"
+                },
+                {
+                  "value": "sweepBurst",
+                  "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweepOrder",
+                  "label": "掃討命令（C2）による掃討",
+                  "minimumConstellation": 2
+                },
+                {
+                  "value": "sweepOrderBurst",
+                  "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                  "minimumConstellation": 2
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "sweep",
+              "sweepBurst",
+              "sweepOrder",
+              "sweepOrderBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          {
+            "id": "danica_c6_sweep_critDamage",
+            "effectLabel": "掃討の意思・攻撃力に応じた会心補正",
+            "category": "critBonus",
+            "applyTo": [
+              "critDamage"
+            ],
+            "customCalculation": "cappedStatRatio",
+            "value": 0,
+            "reference": {
+              "stat": "atk",
+              "source": "self",
+              "includeProviderConditionalStats": true,
+              "includeAppliedStatBonuses": true
+            },
+            "ratio": 0.05,
+            "maxValue": 100,
+            "unit": "percent",
+            "targetEffect": "danica_sweep",
+            "targetOwner": "self",
+            "condition": "active",
+            "calculationSupport": "toggle",
+            "uidHandling": "conditional",
+            "conditionGroupId": "danica_maid",
+            "shareConditionAcrossSources": true,
+            "conditionInputActivates": true,
+            "conditionInput": {
+              "type": "option",
+              "label": "ダニカの侍女状態・元素爆発",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "侍女状態なし"
+                },
+                {
+                  "value": "guard",
+                  "label": "護衛の侍女"
+                },
+                {
+                  "value": "guardBurst",
+                  "label": "護衛の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweep",
+                  "label": "掃討の侍女"
+                },
+                {
+                  "value": "sweepBurst",
+                  "label": "掃討の侍女・輝映中に爆発発動後20秒以内"
+                },
+                {
+                  "value": "sweepOrder",
+                  "label": "掃討命令（C2）による掃討",
+                  "minimumConstellation": 2
+                },
+                {
+                  "value": "sweepOrderBurst",
+                  "label": "掃討命令（C2）による掃討・輝映中に爆発発動後20秒以内",
+                  "minimumConstellation": 2
+                }
+              ]
+            },
+            "conditionOptionValues": [
+              "sweep",
+              "sweepBurst",
+              "sweepOrder",
+              "sweepOrderBurst"
+            ],
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sourceRefs": [
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+  ],
+  "characterTalents": {
+    "10000147": {
+      "talents": {
+        "normalAttack": {
+          "nameJa": "穢れなき規律",
+          "descriptionJa": "通常攻撃\n最大4段の連続攻撃を行う。\n\n重撃\n継続的にスタミナを消費し、素早く連続で斬撃を繰り出す。\n重撃終了時、より強力な一撃を放つ。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。"
+        },
+        "skill": {
+          "nameJa": "塵を払う錨",
+          "descriptionJa": "鎖と錨を振り回して周囲の敵に雷元素範囲ダメージを与え、侍女として欠かせない雷の錨を召喚する。\n雷の錨はチーム内の自身のキャラクターと共に移動し、ダニカがフィールド上にいるかどうかに応じて、異なる方法で戦闘をサポートする。\n・ダニカが待機中の場合、チーム内のフィールド上キャラクターの雷元素または氷元素攻撃が敵に命中した時、雷の錨が追加攻撃を行い、雷元素範囲ダメージを与える。この効果は1.5秒ごとに1回のみ発動可能。\n・ダニカがフィールド上にいる場合、ダニカの通常攻撃は雷の錨を振り回す攻撃に変わり、元素付与によって他の元素に変化しない雷元素ダメージを与える。この状態の時、重撃と落下攻撃は発動できない。\n\nまた、雷の錨が存在している間、フィールド上にいる他のチーム内キャラクターによる雷元素または氷元素攻撃が敵に命中した時、またはダニカが雷の錨を振り回す通常攻撃が敵に命中した時、ダニカは特殊な塵払いの心得を獲得する。\n塵払いの心得が上限に達した時、ダニカがフィールド上にいるかどうかに応じて、すべての塵払いの心得を消費して対応する特殊元素スキルを発動できる。\n・ダニカが待機中の場合、ダニカがフィールド上に登場する時に特殊元素スキル護衛の意思を発動して護衛シールドを展開し、ダニカは「護衛の侍女」状態に入る。\n・ダニカがフィールド上にいる場合、ダニカは特殊元素スキル掃討の意思を発動し、「掃討の侍女」状態に入る。\n\n雷の錨が存在する間は、再度元素スキルを発動しても、すでに存在している雷の錨の継続時間はリセットされない。"
+        },
+        "burst": {
+          "nameJa": "世祓いの威儀",
+          "descriptionJa": "女皇の側近としての作法をもって戦場を統べ、5段の連続攻撃でそれぞれ雷元素範囲ダメージを与える。\n\n輝映・星電導\n・1段目と5段目の攻撃は、追加で星電導反応ダメージとみなされる雷元素範囲ダメージを与える。\n・元素爆発を発動してから20秒間、ダニカが「侍女」状態にある場合、それぞれの状態に応じた強化効果を獲得する。\n「護衛の侍女」状態：チーム全員の攻撃力がアップする。アップ量はダニカの攻撃力を基準とする。\n「掃討の侍女」状態：ダニカの塵払いの心得を上限まで獲得し、特殊元素スキル掃討の意思の与えるダメージをアップさせる。\n「侍女」状態が解除されると、対応する強化効果も解除される。"
+        },
+        "passive1": {
+          "nameJa": "古波の賛歌",
+          "descriptionJa": "雷の錨は、追加で周囲にいる敵の雷元素耐性-15%の効果を得る。\n輝映・星電導：雷の錨の周囲にいる敵の雷元素耐性がさらに-15%、氷元素耐性-30%。"
+        },
+        "passive2": {
+          "nameJa": "掃除の時間",
+          "descriptionJa": "掃討の意思発動後、ダニカの攻撃速度+20%。さらに、雷の錨を振るう通常攻撃が敵に命中した時、追加で塵払いの心得を25獲得する。この効果は最大3層まで重ね掛け可能。\n護衛の意思発動後、ダニカの攻撃力+20%。\n上記の効果はそれぞれ対応する「侍女」状態が終了するまで継続する。"
+        },
+        "passive3": {
+          "nameJa": "星光の祝福・抜かりなし",
+          "descriptionJa": "チーム内のキャラクターが超電導反応を起こすと、超電導反応は星電導反応へと変わり、ダニカの攻撃力に基づいて、チームのキャラクターが与える星電導反応の基礎ダメージがアップする。攻撃力100につき、星電導反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。\nまた、極星フィールドにいる間、ダニカは輝映・星電導状態に入る。"
+        },
+        "passive4": {
+          "nameJa": "霜雪に屈せず",
+          "descriptionJa": "極寒環境にいる際、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%、スタミナ消費-10%。この効果は秘境、征討領域、深境螺旋では発動しない。また、疾走効果は重ね掛け不可。"
+        }
+      }
+    }
+  },
+  "originalEffectTexts": {
+    "characters": {
+      "10000147": {
+        "talents": {
+          "combat1": {
+            "nameJa": "穢れなき規律",
+            "originalText": "通常攻撃\n最大4段の連続攻撃を行う。\n\n重撃\n継続的にスタミナを消費し、素早く連続で斬撃を繰り出す。\n重撃終了時、より強力な一撃を放つ。\n\n落下攻撃\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "combat2": {
+            "nameJa": "塵を払う錨",
+            "originalText": "鎖と錨を振り回して周囲の敵に雷元素範囲ダメージを与え、侍女として欠かせない雷の錨を召喚する。\n雷の錨はチーム内の自身のキャラクターと共に移動し、ダニカがフィールド上にいるかどうかに応じて、異なる方法で戦闘をサポートする。\n・ダニカが待機中の場合、チーム内のフィールド上キャラクターの雷元素または氷元素攻撃が敵に命中した時、雷の錨が追加攻撃を行い、雷元素範囲ダメージを与える。この効果は1.5秒ごとに1回のみ発動可能。\n・ダニカがフィールド上にいる場合、ダニカの通常攻撃は雷の錨を振り回す攻撃に変わり、元素付与によって他の元素に変化しない雷元素ダメージを与える。この状態の時、重撃と落下攻撃は発動できない。\n\nまた、雷の錨が存在している間、フィールド上にいる他のチーム内キャラクターによる雷元素または氷元素攻撃が敵に命中した時、またはダニカが雷の錨を振り回す通常攻撃が敵に命中した時、ダニカは特殊な塵払いの心得を獲得する。\n塵払いの心得が上限に達した時、ダニカがフィールド上にいるかどうかに応じて、すべての塵払いの心得を消費して対応する特殊元素スキルを発動できる。\n・ダニカが待機中の場合、ダニカがフィールド上に登場する時に特殊元素スキル護衛の意思を発動して護衛シールドを展開し、ダニカは「護衛の侍女」状態に入る。\n・ダニカがフィールド上にいる場合、ダニカは特殊元素スキル掃討の意思を発動し、「掃討の侍女」状態に入る。\n\n雷の錨が存在する間は、再度元素スキルを発動しても、すでに存在している雷の錨の継続時間はリセットされない。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "combat3": {
+            "nameJa": "世祓いの威儀",
+            "originalText": "女皇の側近としての作法をもって戦場を統べ、5段の連続攻撃でそれぞれ雷元素範囲ダメージを与える。\n\n輝映・星電導\n・1段目と5段目の攻撃は、追加で星電導反応ダメージとみなされる雷元素範囲ダメージを与える。\n・元素爆発を発動してから20秒間、ダニカが「侍女」状態にある場合、それぞれの状態に応じた強化効果を獲得する。\n「護衛の侍女」状態：チーム全員の攻撃力がアップする。アップ量はダニカの攻撃力を基準とする。\n「掃討の侍女」状態：ダニカの塵払いの心得を上限まで獲得し、特殊元素スキル掃討の意思の与えるダメージをアップさせる。\n「侍女」状態が解除されると、対応する強化効果も解除される。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive1": {
+            "nameJa": "古波の賛歌",
+            "originalText": "雷の錨は、追加で周囲にいる敵の雷元素耐性-15%の効果を得る。\n輝映・星電導：雷の錨の周囲にいる敵の雷元素耐性がさらに-15%、氷元素耐性-30%。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive2": {
+            "nameJa": "掃除の時間",
+            "originalText": "掃討の意思発動後、ダニカの攻撃速度+20%。さらに、雷の錨を振るう通常攻撃が敵に命中した時、追加で塵払いの心得を25獲得する。この効果は最大3層まで重ね掛け可能。\n護衛の意思発動後、ダニカの攻撃力+20%。\n上記の効果はそれぞれ対応する「侍女」状態が終了するまで継続する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive3": {
+            "nameJa": "星光の祝福・抜かりなし",
+            "originalText": "チーム内のキャラクターが超電導反応を起こすと、超電導反応は星電導反応へと変わり、ダニカの攻撃力に基づいて、チームのキャラクターが与える星電導反応の基礎ダメージがアップする。攻撃力100につき、星電導反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。\nまた、極星フィールドにいる間、ダニカは輝映・星電導状態に入る。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "passive4": {
+            "nameJa": "霜雪に屈せず",
+            "originalText": "極寒環境にいる際、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%、スタミナ消費-10%。この効果は秘境、征討領域、深境螺旋では発動しない。また、疾走効果は重ね掛け不可。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation1": {
+            "nameJa": "氷の宮殿の侍女",
+            "originalText": "特殊元素スキル掃討の意思、または護衛の意思を発動した時、追加でダニカの元素エネルギーを20回復する。この効果は14秒ごとに1回のみ発動可能。\nまた、元素爆発世祓いの威儀を発動した後、「掃討の侍女」状態による強化効果は元の120%分アップする。また、「護衛の侍女」状態による強化効果は元の100%分アップする。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation2": {
+            "nameJa": "熱砂に佇む静寂",
+            "originalText": "戦闘状態に入るたび、ダニカは直ちに特殊元素スキル護衛の意思を発動できる。\nこの方法で特殊元素スキルを発動した後の6秒間、ダニカは「掃討命令」の効果を獲得する。効果期間中、ダニカの通常攻撃を長押しすると、特殊元素スキル掃討の意思を発動し、本来の150%分のダメージを与え、「掃討の侍女」状態に切り替わる。ダニカが退場する時、「掃討命令」効果は解除される。\n上記効果は、雷の錨の継続時間以内に一度しか発動しない。\n\n雷の錨を召喚する時、ダニカはさらに周囲のチーム全員に祝歌を10層付与する。\nこの効果を持つキャラクターが星電導反応ダメージを与える時、祝歌を1層消費して与えるダメージをアップする。ダメージアップ量はダニカの攻撃力の80%分に相当する。\nまた、ダニカが「掃討の侍女」状態で星電導反応ダメージを与える時、祝歌を最大2層消費して与えるダメージをアップできる。ダメージアップ量はダニカの攻撃力の500%分に相当する。\n雷の錨の継続時間がリセットされた時、または通常攻撃の長押しで特殊元素スキル掃討の意思を発動した時、周囲のチーム全員が持つ祝歌の層数はリセットされる。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation3": {
+            "nameJa": "刃の森を巡る影",
+            "originalText": "元素爆発世祓いの威儀のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation4": {
+            "nameJa": "苦寒の地の加護",
+            "originalText": "護衛シールドに守られているフィールド上キャラクターが敵に星電導反応ダメージを与えた時、付近にいるチーム内の他キャラクターの元素エネルギーを3回復する。この効果は3.5秒ごとに1回のみ発動可能。\nまた、ダニカが「掃討の侍女」状態に入った時にも護衛シールドが展開され、この状態の終了時あるいは退場時まで継続する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation5": {
+            "nameJa": "不協和音の調停",
+            "originalText": "元素スキル塵を払う錨のスキルLv.+3。\n最大Lv.15まで。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          },
+          "constellation6": {
+            "nameJa": "暁に目覚める星",
+            "originalText": "雷の錨が存在する時、付近にいるチーム内キャラクターが与える星電導反応ダメージは15%向上する。\nまた、ダニカの「侍女」状態が以下のように強化される。\n・「護衛の侍女」状態の時、ダニカの攻撃力1000につき、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+10%、最大40%まで。\n・「掃討の侍女」状態の時、ダニカの攻撃力500につき、ダニカの特殊元素スキル掃討の意思の会心率+2.5%、会心ダメージ+25%。この方式でアップできる会心率は最大10%、会心ダメージは最大100%まで。\n上記の強化効果は、ダニカが対応する「侍女」状態を解除するまで継続する。",
+            "sourceRefs": [
+              "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/danica-currentcalc/release-extracted.json"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "characterConstellations": {
+    "10000147": {
+      "constellations": {
+        "1": {
+          "nameJa": "氷の宮殿の侍女",
+          "effectText": "特殊元素スキル掃討の意思、または護衛の意思を発動した時、追加でダニカの元素エネルギーを20回復する。この効果は14秒ごとに1回のみ発動可能。\nまた、元素爆発世祓いの威儀を発動した後、「掃討の侍女」状態による強化効果は元の120%分アップする。また、「護衛の侍女」状態による強化効果は元の100%分アップする。"
+        },
+        "2": {
+          "nameJa": "熱砂に佇む静寂",
+          "effectText": "戦闘状態に入るたび、ダニカは直ちに特殊元素スキル護衛の意思を発動できる。\nこの方法で特殊元素スキルを発動した後の6秒間、ダニカは「掃討命令」の効果を獲得する。効果期間中、ダニカの通常攻撃を長押しすると、特殊元素スキル掃討の意思を発動し、本来の150%分のダメージを与え、「掃討の侍女」状態に切り替わる。ダニカが退場する時、「掃討命令」効果は解除される。\n上記効果は、雷の錨の継続時間以内に一度しか発動しない。\n\n雷の錨を召喚する時、ダニカはさらに周囲のチーム全員に祝歌を10層付与する。\nこの効果を持つキャラクターが星電導反応ダメージを与える時、祝歌を1層消費して与えるダメージをアップする。ダメージアップ量はダニカの攻撃力の80%分に相当する。\nまた、ダニカが「掃討の侍女」状態で星電導反応ダメージを与える時、祝歌を最大2層消費して与えるダメージをアップできる。ダメージアップ量はダニカの攻撃力の500%分に相当する。\n雷の錨の継続時間がリセットされた時、または通常攻撃の長押しで特殊元素スキル掃討の意思を発動した時、周囲のチーム全員が持つ祝歌の層数はリセットされる。"
+        },
+        "3": {
+          "nameJa": "刃の森を巡る影",
+          "effectText": "元素爆発世祓いの威儀のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "4": {
+          "nameJa": "苦寒の地の加護",
+          "effectText": "護衛シールドに守られているフィールド上キャラクターが敵に星電導反応ダメージを与えた時、付近にいるチーム内の他キャラクターの元素エネルギーを3回復する。この効果は3.5秒ごとに1回のみ発動可能。\nまた、ダニカが「掃討の侍女」状態に入った時にも護衛シールドが展開され、この状態の終了時あるいは退場時まで継続する。"
+        },
+        "5": {
+          "nameJa": "不協和音の調停",
+          "effectText": "元素スキル塵を払う錨のスキルLv.+3。\n最大Lv.15まで。"
+        },
+        "6": {
+          "nameJa": "暁に目覚める星",
+          "effectText": "雷の錨が存在する時、付近にいるチーム内キャラクターが与える星電導反応ダメージは15%向上する。\nまた、ダニカの「侍女」状態が以下のように強化される。\n・「護衛の侍女」状態の時、ダニカの攻撃力1000につき、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+10%、最大40%まで。\n・「掃討の侍女」状態の時、ダニカの攻撃力500につき、ダニカの特殊元素スキル掃討の意思の会心率+2.5%、会心ダメージ+25%。この方式でアップできる会心率は最大10%、会心ダメージは最大100%まで。\n上記の強化効果は、ダニカが対応する「侍女」状態を解除するまで継続する。"
+        }
+      }
+    }
+  }
+}

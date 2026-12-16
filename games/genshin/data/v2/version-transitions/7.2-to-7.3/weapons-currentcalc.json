@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional73CurrentCalcCandidate",
+  "targetGameVersion": "7.3",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "暫定仕様",
+  "sourceRefs": [
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517.txt",
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517.txt",
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438.txt",
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438-release-stats.json",
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517-release-stats.json",
+    "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517-release-stats.json"
+  ],
+  "weapons": {
+    "12438": {
+      "nameJa": "炎烈獅牙",
+      "weaponType": "両手剣",
+      "rarity": 4,
+      "imagePath": "games/images/genshin/weapons/12438.webp",
+      "gameVersion": "7.3",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438.txt"
+      ]
+    },
+    "12517": {
+      "nameJa": "春の水",
+      "weaponType": "両手剣",
+      "rarity": 5,
+      "imagePath": "games/images/genshin/weapons/12517.webp",
+      "gameVersion": "7.3",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517.txt"
+      ]
+    },
+    "15517": {
+      "nameJa": "白銀の夜明け",
+      "weaponType": "弓",
+      "rarity": 5,
+      "imagePath": "games/images/genshin/weapons/15517.webp",
+      "gameVersion": "7.3",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517.txt"
+      ]
+    }
+  },
+  "baseStats": {
+    "weapons": {
+      "12438": {
+        "baseProps": {
+          "4": 42.401,
+          "23": 0.1
+        },
+        "curveIds": {
+          "4": 1201,
+          "23": 2201
+        },
+        "basePromote": [
+          0,
+          25.9,
+          51.9,
+          77.8,
+          103.7,
+          129.7,
+          155.6
+        ],
+        "secondaryStat": "energyRecharge",
+        "secondaryPropId": "23",
+        "secondaryUnit": "percent",
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438.txt",
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438-release-stats.json"
+        ]
+      },
+      "12517": {
+        "baseProps": {
+          "4": 49.1377,
+          "6": 0.036
+        },
+        "curveIds": {
+          "4": 1303,
+          "6": 2301
+        },
+        "basePromote": [
+          0,
+          31.1,
+          62.2,
+          93.4,
+          124.5,
+          155.6,
+          186.7
+        ],
+        "secondaryStat": "atkPercent",
+        "secondaryPropId": "6",
+        "secondaryUnit": "percent",
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517.txt",
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517-release-stats.json"
+        ]
+      },
+      "15517": {
+        "baseProps": {
+          "4": 47.537,
+          "22": 0.096
+        },
+        "curveIds": {
+          "4": 1302,
+          "22": 2301
+        },
+        "basePromote": [
+          0,
+          31.1,
+          62.2,
+          93.4,
+          124.5,
+          155.6,
+          186.7
+        ],
+        "secondaryStat": "critDamage",
+        "secondaryPropId": "22",
+        "secondaryUnit": "percent",
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517.txt",
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517-release-stats.json"
+        ]
+      }
+    }
+  },
+  "weaponModifiers": {
+    "12438": {
+      "modifiers": [
+        {
+          "id": "w12438_atk",
+          "category": "statBonus",
+          "applyTo": [
+            "atkPercent"
+          ],
+          "value": 20,
+          "condition": "active",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "valueByRefinement": {
+            "1": 20,
+            "2": 25,
+            "3": 30,
+            "4": 35,
+            "5": 40
+          },
+          "conditionGroupId": "w12438_spark",
+          "conditionInputActivates": true,
+          "conditionInput": {
+            "type": "option",
+            "label": "煌生の火花",
+            "options": [
+              {
+                "value": "inactive",
+                "label": "未獲得"
+              },
+              {
+                "value": "active",
+                "label": "5秒以上待機後・有効"
+              }
+            ],
+            "help": "5秒以上待機で獲得し、出場が10秒を超えると解除。"
+          },
+          "conditionOptionValues": [
+            "active"
+          ],
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "active": 20
+            },
+            "2": {
+              "inactive": 0,
+              "active": 25
+            },
+            "3": {
+              "inactive": 0,
+              "active": 30
+            },
+            "4": {
+              "inactive": 0,
+              "active": 35
+            },
+            "5": {
+              "inactive": 0,
+              "active": 40
+            }
+          },
+          "effectLabel": "誓いてし歌・攻撃力"
+        },
+        {
+          "id": "w12438_entry",
+          "category": "extraDamage",
+          "applyTo": [
+            "extraDamage"
+          ],
+          "reference": {
+            "stat": "atk"
+          },
+          "valueByRefinement": {
+            "1": 280,
+            "2": 350,
+            "3": 420,
+            "4": 490,
+            "5": 560
+          },
+          "condition": "active",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "element": "physical",
+          "conditionGroupId": "w12438_entry_state",
+          "conditionInputActivates": true,
+          "conditionInput": {
+            "type": "option",
+            "label": "戦闘中の出場時範囲ダメージ",
+            "options": [
+              {
+                "value": "inactive",
+                "label": "発動なし"
+              },
+              {
+                "value": "active",
+                "label": "出場時に発動"
+              }
+            ],
+            "help": "戦闘中の出場時の1回を計算。再発動は14秒後。ダメージの元素は実機確認待ちです。"
+          },
+          "conditionOptionValues": [
+            "active"
+          ],
+          "sourceText": "戦闘中に装備者が出場すると、攻撃力参照の範囲ダメージを与える。14秒ごとに1回まで。",
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "active": 280
+            },
+            "2": {
+              "inactive": 0,
+              "active": 350
+            },
+            "3": {
+              "inactive": 0,
+              "active": 420
+            },
+            "4": {
+              "inactive": 0,
+              "active": 490
+            },
+            "5": {
+              "inactive": 0,
+              "active": 560
+            }
+          },
+          "effectLabel": "誓いてし歌・出場時範囲ダメージ",
+          "label": "誓いてし歌・出場時範囲ダメージ（物理扱い・暫定）"
+        }
+      ]
+    },
+    "12517": {
+      "modifiers": [
+        {
+          "id": "w12517_atk",
+          "category": "statBonus",
+          "applyTo": [
+            "atkPercent"
+          ],
+          "value": 16,
+          "condition": "always",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "includedInUidStats",
+          "valueByRefinement": {
+            "1": 16,
+            "2": 20,
+            "3": 24,
+            "4": 28,
+            "5": 32
+          },
+          "effectLabel": "波砕く雷鳴・攻撃力"
+        },
+        {
+          "id": "w12517_upgrade_atk",
+          "category": "statBonus",
+          "applyTo": [
+            "atkPercent"
+          ],
+          "value": 16,
+          "condition": "active",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "valueByRefinement": {
+            "1": 16,
+            "2": 20,
+            "3": 24,
+            "4": 28,
+            "5": 32
+          },
+          "conditionGroupId": "w12517_state",
+          "conditionInputActivates": true,
+          "conditionInput": {
+            "type": "option",
+            "label": "侍女の掟",
+            "options": [
+              {
+                "value": "inactive",
+                "label": "未発動"
+              },
+              {
+                "value": "electro",
+                "label": "雷元素攻撃命中後"
+              },
+              {
+                "value": "enhanced",
+                "label": "星電導で強化"
+              }
+            ],
+            "help": "雷元素攻撃命中後15秒間、出場キャラの星電導を強化。装備者の星電導でさらに強化。"
+          },
+          "conditionOptionValues": [
+            "enhanced"
+          ],
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "electro": 0,
+              "enhanced": 16
+            },
+            "2": {
+              "inactive": 0,
+              "electro": 0,
+              "enhanced": 20
+            },
+            "3": {
+              "inactive": 0,
+              "electro": 0,
+              "enhanced": 24
+            },
+            "4": {
+              "inactive": 0,
+              "electro": 0,
+              "enhanced": 28
+            },
+            "5": {
+              "inactive": 0,
+              "electro": 0,
+              "enhanced": 32
+            }
+          },
+          "effectLabel": "波砕く雷鳴・攻撃力"
+        },
+        {
+          "id": "w12517_stellar",
+          "category": "reactionBonus",
+          "applyTo": [
+            "stellarConductDamageBonus"
+          ],
+          "value": 20,
+          "condition": "active",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "electro": 20,
+              "enhanced": 40
+            },
+            "2": {
+              "inactive": 0,
+              "electro": 25,
+              "enhanced": 50
+            },
+            "3": {
+              "inactive": 0,
+              "electro": 30,
+              "enhanced": 60
+            },
+            "4": {
+              "inactive": 0,
+              "electro": 35,
+              "enhanced": 70
+            },
+            "5": {
+              "inactive": 0,
+              "electro": 40,
+              "enhanced": 80
+            }
+          },
+          "conditionGroupId": "w12517_state",
+          "conditionInputActivates": true,
+          "conditionInput": {
+            "type": "option",
+            "label": "侍女の掟",
+            "options": [
+              {
+                "value": "inactive",
+                "label": "未発動"
+              },
+              {
+                "value": "electro",
+                "label": "雷元素攻撃命中後"
+              },
+              {
+                "value": "enhanced",
+                "label": "星電導で強化"
+              }
+            ],
+            "help": "雷元素攻撃命中後15秒間、出場キャラの星電導を強化。装備者の星電導でさらに強化。"
+          },
+          "conditionOptionValues": [
+            "electro",
+            "enhanced"
+          ],
+          "recipientRole": "activeCharacter",
+          "reactionTargetsOnly": true,
+          "targetOwner": "activeCharacter",
+          "effectLabel": "波砕く雷鳴・星電導ダメージ"
+        }
+      ]
+    },
+    "15517": {
+      "modifiers": [
+        {
+          "id": "w15517_atk",
+          "category": "statBonus",
+          "applyTo": [
+            "atkPercent"
+          ],
+          "value": 40,
+          "condition": "active",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "valueByRefinement": {
+            "1": 40,
+            "2": 52,
+            "3": 64,
+            "4": 76,
+            "5": 88
+          },
+          "conditionGroupId": "w15517_state",
+          "conditionInputActivates": true,
+          "conditionInput": {
+            "type": "option",
+            "label": "白星の礼節",
+            "options": [
+              {
+                "value": "inactive",
+                "label": "未発動"
+              },
+              {
+                "value": "active",
+                "label": "元素スキル・元素爆発発動後"
+              }
+            ],
+            "help": "スキルまたは爆発発動後6秒。星反応の発生・ダメージで3秒延長（最大8回）。"
+          },
+          "conditionOptionValues": [
+            "active"
+          ],
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "active": 40
+            },
+            "2": {
+              "inactive": 0,
+              "active": 52
+            },
+            "3": {
+              "inactive": 0,
+              "active": 64
+            },
+            "4": {
+              "inactive": 0,
+              "active": 76
+            },
+            "5": {
+              "inactive": 0,
+              "active": 88
+            }
+          },
+          "effectLabel": "白星の礼節・攻撃力"
+        },
+        {
+          "id": "w15517_stellar_crit",
+          "category": "reactionCritBonus",
+          "applyTo": [
+            "stellarReactions"
+          ],
+          "value": 40,
+          "condition": "active",
+          "unit": "percent",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "valueByRefinement": {
+            "1": 40,
+            "2": 52,
+            "3": 64,
+            "4": 76,
+            "5": 88
+          },
+          "conditionGroupId": "w15517_state",
+          "conditionInputActivates": true,
+          "conditionInput": {
+            "type": "option",
+            "label": "白星の礼節",
+            "options": [
+              {
+                "value": "inactive",
+                "label": "未発動"
+              },
+              {
+                "value": "active",
+                "label": "元素スキル・元素爆発発動後"
+              }
+            ],
+            "help": "スキルまたは爆発発動後6秒。星反応の発生・ダメージで3秒延長（最大8回）。"
+          },
+          "conditionOptionValues": [
+            "active"
+          ],
+          "valueByRefinementByCondition": {
+            "1": {
+              "inactive": 0,
+              "active": 40
+            },
+            "2": {
+              "inactive": 0,
+              "active": 52
+            },
+            "3": {
+              "inactive": 0,
+              "active": 64
+            },
+            "4": {
+              "inactive": 0,
+              "active": 76
+            },
+            "5": {
+              "inactive": 0,
+              "active": 88
+            }
+          },
+          "effectLabel": "白星の礼節・星反応会心ダメージ"
+        }
+      ]
+    }
+  },
+  "weaponEffectRegistry": {
+    "weapons": {
+      "12438": {
+        "groups": [
+          {
+            "id": "w12438_spark",
+            "name": "煌生の火花",
+            "targetOwner": "self",
+            "inputPolicy": "calculate",
+            "activation": {
+              "type": "option",
+              "stateKey": "w12438_spark",
+              "label": "煌生の火花の有無",
+              "default": "inactive",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "未獲得"
+                },
+                {
+                  "value": "active",
+                  "label": "5秒以上待機後・有効"
+                }
+              ]
+            },
+            "modifierIds": [
+              "w12438_atk"
+            ],
+            "partyTargetingResolved": false,
+            "description": "5秒以上待機で獲得し、出場が10秒を超えると解除。"
+          },
+          {
+            "id": "w12438_entry_state",
+            "name": "戦闘中の出場時範囲ダメージ",
+            "targetOwner": "self",
+            "inputPolicy": "calculate",
+            "activation": {
+              "type": "option",
+              "stateKey": "w12438_entry_state",
+              "label": "出場時範囲ダメージの発動",
+              "default": "inactive",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "発動なし"
+                },
+                {
+                  "value": "active",
+                  "label": "出場時に発動"
+                }
+              ]
+            },
+            "modifierIds": [
+              "w12438_entry"
+            ],
+            "partyTargetingResolved": false,
+            "description": "戦闘中の出場時の1回を計算。再発動は14秒後。ダメージの元素は実機確認待ちです。"
+          }
+        ]
+      },
+      "12517": {
+        "groups": [
+          {
+            "id": "w12517_atk",
+            "name": "波砕く雷鳴・攻撃力",
+            "targetOwner": "self",
+            "inputPolicy": "reflected",
+            "activation": {
+              "type": "always"
+            },
+            "modifierIds": [
+              "w12517_atk"
+            ],
+            "partyTargetingResolved": false,
+            "description": "雷元素攻撃命中後15秒間、出場キャラの星電導を強化。装備者の星電導でさらに強化。"
+          },
+          {
+            "id": "w12517_state",
+            "name": "侍女の掟",
+            "targetOwner": "activeCharacter",
+            "inputPolicy": "calculate",
+            "activation": {
+              "type": "option",
+              "stateKey": "w12517_state",
+              "label": "侍女の掟",
+              "default": "inactive",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "未発動"
+                },
+                {
+                  "value": "electro",
+                  "label": "雷元素攻撃命中後"
+                },
+                {
+                  "value": "enhanced",
+                  "label": "星電導で強化"
+                }
+              ]
+            },
+            "modifierIds": [
+              "w12517_upgrade_atk",
+              "w12517_stellar"
+            ],
+            "partyTargetingResolved": true,
+            "description": "雷元素攻撃命中後15秒間、出場キャラの星電導を強化。装備者の星電導でさらに強化。",
+            "modifierOverrides": {
+              "w12517_upgrade_atk": {
+                "targetOwner": "self"
+              }
+            }
+          }
+        ]
+      },
+      "15517": {
+        "groups": [
+          {
+            "id": "w15517_state",
+            "name": "白星の礼節",
+            "targetOwner": "self",
+            "inputPolicy": "calculate",
+            "activation": {
+              "type": "option",
+              "stateKey": "w15517_state",
+              "label": "白星の礼節",
+              "default": "inactive",
+              "options": [
+                {
+                  "value": "inactive",
+                  "label": "未発動"
+                },
+                {
+                  "value": "active",
+                  "label": "スキル・爆発発動後"
+                }
+              ]
+            },
+            "modifierIds": [
+              "w15517_atk",
+              "w15517_stellar_crit"
+            ],
+            "partyTargetingResolved": false,
+            "description": "元素スキル・爆発発動後6秒間、攻撃力と星反応会心ダメージを強化。星反応で延長。"
+          }
+        ]
+      }
+    }
+  },
+  "originalEffectTexts": {
+    "weapons": {
+      "12438": {
+        "nameJa": "誓いてし歌",
+        "originalTextByRefinement": {
+          "1": "装備者がチームで待機中の状態が5秒以上続くと、「煌生の火花」効果を獲得し、攻撃力+20%。さらに、チームが戦闘状態にある時、装備者が出撃すると、周囲の敵に装備者の攻撃力の280%分の範囲ダメージを与える。この効果は14秒ごとに1回のみ発動可能。装備者が待機中でない状態が10秒を超えると、「煌生の火花」効果は解除される。",
+          "2": "装備者がチームで待機中の状態が5秒以上続くと、「煌生の火花」効果を獲得し、攻撃力+25%。さらに、チームが戦闘状態にある時、装備者が出撃すると、周囲の敵に装備者の攻撃力の350%分の範囲ダメージを与える。この効果は14秒ごとに1回のみ発動可能。装備者が待機中でない状態が10秒を超えると、「煌生の火花」効果は解除される。",
+          "3": "装備者がチームで待機中の状態が5秒以上続くと、「煌生の火花」効果を獲得し、攻撃力+30%。さらに、チームが戦闘状態にある時、装備者が出撃すると、周囲の敵に装備者の攻撃力の420%分の範囲ダメージを与える。この効果は14秒ごとに1回のみ発動可能。装備者が待機中でない状態が10秒を超えると、「煌生の火花」効果は解除される。",
+          "4": "装備者がチームで待機中の状態が5秒以上続くと、「煌生の火花」効果を獲得し、攻撃力+35%。さらに、チームが戦闘状態にある時、装備者が出撃すると、周囲の敵に装備者の攻撃力の490%分の範囲ダメージを与える。この効果は14秒ごとに1回のみ発動可能。装備者が待機中でない状態が10秒を超えると、「煌生の火花」効果は解除される。",
+          "5": "装備者がチームで待機中の状態が5秒以上続くと、「煌生の火花」効果を獲得し、攻撃力+40%。さらに、チームが戦闘状態にある時、装備者が出撃すると、周囲の敵に装備者の攻撃力の560%分の範囲ダメージを与える。この効果は14秒ごとに1回のみ発動可能。装備者が待機中でない状態が10秒を超えると、「煌生の火花」効果は解除される。"
+        },
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438.txt",
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438-release-stats.json"
+        ]
+      },
+      "12517": {
+        "nameJa": "波砕く雷鳴",
+        "originalTextByRefinement": {
+          "1": "装備者の攻撃力+16%。装備者の雷元素攻撃が敵に命中すると、「侍女の掟」効果を獲得し、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+20%、継続時間15秒。効果継続期間中、装備者が星電導反応を起こすか、星電導反応ダメージと見なされる攻撃を敵に命中させると、上記の効果が強化され、装備者の攻撃力がさらに+16%、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージがさらに+20%。装備者が待機中でも、上記の効果を発動できる。",
+          "2": "装備者の攻撃力+20%。装備者の雷元素攻撃が敵に命中すると、「侍女の掟」効果を獲得し、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+25%、継続時間15秒。効果継続期間中、装備者が星電導反応を起こすか、星電導反応ダメージと見なされる攻撃を敵に命中させると、上記の効果が強化され、装備者の攻撃力がさらに+20%、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージがさらに+25%。装備者が待機中でも、上記の効果を発動できる。",
+          "3": "装備者の攻撃力+24%。装備者の雷元素攻撃が敵に命中すると、「侍女の掟」効果を獲得し、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+30%、継続時間15秒。効果継続期間中、装備者が星電導反応を起こすか、星電導反応ダメージと見なされる攻撃を敵に命中させると、上記の効果が強化され、装備者の攻撃力がさらに+24%、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージがさらに+30%。装備者が待機中でも、上記の効果を発動できる。",
+          "4": "装備者の攻撃力+28%。装備者の雷元素攻撃が敵に命中すると、「侍女の掟」効果を獲得し、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+35%、継続時間15秒。効果継続期間中、装備者が星電導反応を起こすか、星電導反応ダメージと見なされる攻撃を敵に命中させると、上記の効果が強化され、装備者の攻撃力がさらに+28%、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージがさらに+35%。装備者が待機中でも、上記の効果を発動できる。",
+          "5": "装備者の攻撃力+32%。装備者の雷元素攻撃が敵に命中すると、「侍女の掟」効果を獲得し、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+40%、継続時間15秒。効果継続期間中、装備者が星電導反応を起こすか、星電導反応ダメージと見なされる攻撃を敵に命中させると、上記の効果が強化され、装備者の攻撃力がさらに+32%、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージがさらに+40%。装備者が待機中でも、上記の効果を発動できる。"
+        },
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517.txt",
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517-release-stats.json"
+        ]
+      },
+      "15517": {
+        "nameJa": "白星の礼節",
+        "originalTextByRefinement": {
+          "1": "装備者が元素スキルまたは元素爆発を発動した時、「ペールクラウンの遺産」を獲得し、攻撃力+40%、星反応の会心ダメージ+40%、継続時間6秒。継続期間中、装備者が星反応を起こした時、または星反応ダメージを与えた時、この効果の継続時間は3秒延長される。各継続期間中最大8回まで発動でき、0.1秒ごとに1回のみ発動可能。また、装備者が星反応を起こした時、または星反応ダメージを与えた時、さらに装備者の元素エネルギーを10回復する。この効果は18秒に1回のみ発動可能。装備者が待機中でも、上記の効果を発動できる。",
+          "2": "装備者が元素スキルまたは元素爆発を発動した時、「ペールクラウンの遺産」を獲得し、攻撃力+52%、星反応の会心ダメージ+52%、継続時間6秒。継続期間中、装備者が星反応を起こした時、または星反応ダメージを与えた時、この効果の継続時間は3秒延長される。各継続期間中最大8回まで発動でき、0.1秒ごとに1回のみ発動可能。また、装備者が星反応を起こした時、または星反応ダメージを与えた時、さらに装備者の元素エネルギーを10.5回復する。この効果は18秒に1回のみ発動可能。装備者が待機中でも、上記の効果を発動できる。",
+          "3": "装備者が元素スキルまたは元素爆発を発動した時、「ペールクラウンの遺産」を獲得し、攻撃力+64%、星反応の会心ダメージ+64%、継続時間6秒。継続期間中、装備者が星反応を起こした時、または星反応ダメージを与えた時、この効果の継続時間は3秒延長される。各継続期間中最大8回まで発動でき、0.1秒ごとに1回のみ発動可能。また、装備者が星反応を起こした時、または星反応ダメージを与えた時、さらに装備者の元素エネルギーを11回復する。この効果は18秒に1回のみ発動可能。装備者が待機中でも、上記の効果を発動できる。",
+          "4": "装備者が元素スキルまたは元素爆発を発動した時、「ペールクラウンの遺産」を獲得し、攻撃力+76%、星反応の会心ダメージ+76%、継続時間6秒。継続期間中、装備者が星反応を起こした時、または星反応ダメージを与えた時、この効果の継続時間は3秒延長される。各継続期間中最大8回まで発動でき、0.1秒ごとに1回のみ発動可能。また、装備者が星反応を起こした時、または星反応ダメージを与えた時、さらに装備者の元素エネルギーを11.5回復する。この効果は18秒に1回のみ発動可能。装備者が待機中でも、上記の効果を発動できる。",
+          "5": "装備者が元素スキルまたは元素爆発を発動した時、「ペールクラウンの遺産」を獲得し、攻撃力+88%、星反応の会心ダメージ+88%、継続時間6秒。継続期間中、装備者が星反応を起こした時、または星反応ダメージを与えた時、この効果の継続時間は3秒延長される。各継続期間中最大8回まで発動でき、0.1秒ごとに1回のみ発動可能。また、装備者が星反応を起こした時、または星反応ダメージを与えた時、さらに装備者の元素エネルギーを12回復する。この効果は18秒に1回のみ発動可能。装備者が待機中でも、上記の効果を発動できる。"
+        },
+        "sourceRefs": [
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517.txt",
+          "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517-release-stats.json"
+        ]
+      }
+    }
+  },
+  "weaponEffects": {
+    "12438": {
+      "effectNameJa": "誓いてし歌",
+      "effectTextTemplate": "装備者がチームで待機中の状態が5秒以上続くと、「煌生の火花」効果を獲得し、攻撃力+20%。さらに、チームが戦闘状態にある時、装備者が出撃すると、周囲の敵に装備者の攻撃力の280%分の範囲ダメージを与える。この効果は14秒ごとに1回のみ発動可能。装備者が待機中でない状態が10秒を超えると、「煌生の火花」効果は解除される。",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438.txt",
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12438-release-stats.json"
+      ]
+    },
+    "12517": {
+      "effectNameJa": "波砕く雷鳴",
+      "effectTextTemplate": "装備者の攻撃力+16%。装備者の雷元素攻撃が敵に命中すると、「侍女の掟」効果を獲得し、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージ+20%、継続時間15秒。効果継続期間中、装備者が星電導反応を起こすか、星電導反応ダメージと見なされる攻撃を敵に命中させると、上記の効果が強化され、装備者の攻撃力がさらに+16%、フィールド上にいるチーム内キャラクターが与える星電導反応ダメージがさらに+20%。装備者が待機中でも、上記の効果を発動できる。",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517.txt",
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/12517-release-stats.json"
+      ]
+    },
+    "15517": {
+      "effectNameJa": "白星の礼節",
+      "effectTextTemplate": "装備者が元素スキルまたは元素爆発を発動した時、「ペールクラウンの遺産」を獲得し、攻撃力+40%、星反応の会心ダメージ+40%、継続時間6秒。継続期間中、装備者が星反応を起こした時、または星反応ダメージを与えた時、この効果の継続時間は3秒延長される。各継続期間中最大8回まで発動でき、0.1秒ごとに1回のみ発動可能。また、装備者が星反応を起こした時、または星反応ダメージを与えた時、さらに装備者の元素エネルギーを10回復する。この効果は18秒に1回のみ発動可能。装備者が待機中でも、上記の効果を発動できる。",
+      "sourceRefs": [
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517.txt",
+        "games/genshin/data/v2/version-transitions/7.2-to-7.3/sources/weapons/15517-release-stats.json"
+      ]
+    }
+  }
+}

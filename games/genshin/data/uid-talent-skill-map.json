@@ -47,6 +47,48 @@
       "proudSkillGroupIds": { "normal": "13731", "skill": "13732", "burst": "13739" },
       "skillDepotId": "13701",
       "source": {"provider":"MeChen618/AstaPS-Resource","revision":"228a5c3f22bf61702f419a5665508c7d24fae92d","gameVersion":"7.2","files":{"avatar":"ExcelBinOutput/AvatarExcelConfigData.json","avatarSkillDepot":"ExcelBinOutput/AvatarSkillDepotExcelConfigData.json","avatarSkill":"ExcelBinOutput/AvatarSkillExcelConfigData.json"}}
+    },
+    "10000149": {
+      "skillDepotId": "14901",
+      "skillIds": {
+        "normal": "11491",
+        "skill": "11492",
+        "burst": "11495"
+      },
+      "proudSkillGroupIds": {
+        "normal": "14931",
+        "skill": "14932",
+        "burst": "14939"
+      },
+      "source": {
+        "provider": "EnkaNetwork/API-docs",
+        "revision": "6e70e46574421b5eca54318e2c20949b0fb260fb",
+        "gameVersion": "7.3",
+        "files": {
+          "avatars": "store/gi/avatars.json"
+        }
+      }
+    },
+    "10000147": {
+      "skillDepotId": "14701",
+      "skillIds": {
+        "normal": "11471",
+        "skill": "11472",
+        "burst": "11475"
+      },
+      "proudSkillGroupIds": {
+        "normal": "14731",
+        "skill": "14732",
+        "burst": "14739"
+      },
+      "source": {
+        "provider": "EnkaNetwork/API-docs",
+        "revision": "6e70e46574421b5eca54318e2c20949b0fb260fb",
+        "gameVersion": "7.3",
+        "files": {
+          "avatars": "store/gi/avatars.json"
+        }
+      }
     }
   },
   "bySkillDepotId": {

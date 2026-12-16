@@ -13,7 +13,10 @@
         "/games/genshin/data/v2/version-transitions/7.0-to-7.1/weapons-currentcalc-batch2.json",
         "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json",
         "/games/genshin/data/v2/version-transitions/7.1-to-7.2/valeriy-currentcalc.json",
-        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json"
+        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/anastasya-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/danica-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/weapons-currentcalc.json"
     ];
     const ASCENSION_LEVELS = [20, 40, 50, 60, 70, 80];
     let data = { curves: {}, characters: {}, weapons: {}, maxLevel: 100 };
@@ -163,7 +166,7 @@
     function applyProvisionalBaseStats(target, document) {
         const boundary = document?.statusDetails || document;
         if (document?.schemaVersion !== 1 || document?.status !== "candidatePrepared"
-            || document?.nonCanonical !== true || !["7.0", "7.1", "7.2"].includes(document?.targetGameVersion)
+            || document?.nonCanonical !== true || !["7.0", "7.1", "7.2", "7.3"].includes(document?.targetGameVersion)
             || boundary?.canonical !== false || boundary?.verificationComplete !== false
             || boundary?.runtimeConnected !== false || boundary?.failClosedCanonical !== true) return;
         let source = document.baseStats || {};

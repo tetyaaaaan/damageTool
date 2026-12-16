@@ -133,7 +133,7 @@
     }
 
     // Opt-in provider references resolve conditional stats locally, without recipient buffs or party recursion.
-    function providerConditionalStats(calcData, context, member) {
+    function providerConditionalStats(calcData, context, member, excludedModifierId) {
         const engine = window.GenshinCalcEngine;
         if (!engine?.collectActiveModifiers || !engine?.buildEffectiveStats) return member.stats || {};
         const uiState = { conditionByModifier: {}, checkboxByModifier: {}, stackByModifier: {}, toggleByModifier: {} };
@@ -177,13 +177,14 @@
             uiState.conditionByModifier[key] = { ...state, enabled: state.enabled ?? (Number(state.stack) > 0 || (state.option !== undefined && state.option !== 'inactive')) };
         });
         const collected = engine.collectActiveModifiers(calcData, providerContext);
-        return engine.buildEffectiveStats(providerContext, collected).effectiveStats;
+        const applied = collected.applied.filter(({ modifier }) => modifier.id !== excludedModifierId);
+        return engine.buildEffectiveStats(providerContext, { applied }).effectiveStats;
     }
 
     function buildCandidate({ calcData, context, member, sourceKind, sourceId, modifier, modifierIndex, description, sourceName }) {
         const requiredProviderStats = providerStatRequirements(modifier, description);
         const memberStats = { ...(modifier.reference?.includeProviderConditionalStats
-            ? providerConditionalStats(calcData, context, member) : member.stats || {}) };
+            ? providerConditionalStats(calcData, context, member, modifier.id) : member.stats || {}) };
         const usesProviderStats = requiredProviderStats.length > 0;
         const providerContext = {
             ...context,

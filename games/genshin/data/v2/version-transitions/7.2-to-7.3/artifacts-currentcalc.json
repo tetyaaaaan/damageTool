@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "kind": "genshinProvisional73CurrentCalcCandidate",
+  "targetGameVersion": "7.3",
+  "status": "candidatePrepared",
+  "nonCanonical": true,
+  "canonical": false,
+  "verificationComplete": false,
+  "runtimeConnected": false,
+  "failClosedCanonical": true,
+  "labelJa": "暫定仕様",
+  "sourceRefs": [
+    "https://genshin.hoyoverse.com/ja/news/detail/168359",
+    "https://raw.githubusercontent.com/EnkaNetwork/API-docs/6e70e46574421b5eca54318e2c20949b0fb260fb/store/gi/relics.json"
+  ],
+  "artifactSets": {
+    "15049": {
+      "nameJa": "創始の遺物",
+      "shortNameJa": "創始の遺物",
+      "nameReading": "そうしのいぶつ",
+      "gameVersion": "7.3",
+      "nameTextMapHash": "888412587",
+      "imagePath": "games/images/genshin/artifacts/15049.webp"
+    },
+    "15050": {
+      "nameJa": "遥天奉翠華引",
+      "shortNameJa": "遥天奉翠華引",
+      "nameReading": "ようてんほうすいかいん",
+      "gameVersion": "7.3",
+      "nameTextMapHash": "3803297027",
+      "imagePath": "games/images/genshin/artifacts/15050.webp"
+    }
+  },
+  "artifactSetEffects": {
+    "15049": {
+      "twoPieceEffect": "攻撃力+18%。",
+      "fourPieceEffect": "装備者が元素スキル、元素爆発を発動した時、または通常攻撃を行った時、「星火」を1点獲得する。これは最大2点まで所持できる。「星火」を所持している時、装備者は「不滅の光」を獲得し、与える氷元素ダメージの会心率+20%。このダメージが星反応ダメージであった場合、会心率が追加で+20%。装備者がフィールド上にいる時、3秒ごとに「星火」は1点クリアされる。「星火」がすべて消えると、「不滅の光」もクリアされる。"
+    },
+    "15050": {
+      "twoPieceEffect": "元素チャージ効率+20%。",
+      "fourPieceEffect": "装備者の元素スキルと元素爆発のダメージ+25%。"
+    }
+  },
+  "artifactSetModifiers": {
+    "15049": {
+      "onePiece": [],
+      "twoPiece": [
+        {
+          "id": "2pc_atk_percent",
+          "category": "statBonus",
+          "applyTo": [
+            "atkPercent"
+          ],
+          "unit": "percent",
+          "condition": "always",
+          "calculationSupport": "simple",
+          "uidHandling": "includedInUidStats",
+          "value": 18
+        }
+      ],
+      "fourPiece": [
+        {
+          "id": "4pc_critrate_cryo_starlight",
+          "category": "critBonus",
+          "applyTo": [
+            "critRate"
+          ],
+          "unit": "percent",
+          "condition": "afterStarlight",
+          "conditionGroupId": "artifact15049Starlight",
+          "calculationSupport": "stack",
+          "uidHandling": "conditional",
+          "targetElements": [
+            "氷"
+          ],
+          "includeStandaloneReactionCrit": true,
+          "conditionInput": {
+            "min": 0,
+            "label": "星火",
+            "max": 2,
+            "unit": "点",
+            "type": "stack"
+          },
+          "stack": {
+            "default": 0,
+            "max": 2,
+            "min": 0
+          },
+          "valueByStack": {
+            "0": 0,
+            "2": 20,
+            "1": 20
+          },
+          "conditionInputActivates": true
+        },
+        {
+          "id": "4pc_critrate_stellar_swirl_cryo",
+          "category": "critBonus",
+          "applyTo": [
+            "critRate"
+          ],
+          "unit": "percent",
+          "condition": "afterStarlight",
+          "conditionGroupId": "artifact15049Starlight",
+          "calculationSupport": "stack",
+          "uidHandling": "conditional",
+          "targetElements": [
+            "氷"
+          ],
+          "targetDirectReactionId": "stellarSwirl",
+          "reactionTargetsOnly": true,
+          "includeStandaloneReactionCrit": true,
+          "conditionInput": {
+            "min": 0,
+            "label": "星火",
+            "max": 2,
+            "unit": "点",
+            "type": "stack"
+          },
+          "stack": {
+            "default": 0,
+            "max": 2,
+            "min": 0
+          },
+          "valueByStack": {
+            "0": 0,
+            "2": 20,
+            "1": 20
+          },
+          "conditionInputActivates": true
+        },
+        {
+          "id": "4pc_critrate_stellar_conduct_cryo",
+          "category": "critBonus",
+          "applyTo": [
+            "critRate"
+          ],
+          "unit": "percent",
+          "condition": "afterStarlight",
+          "conditionGroupId": "artifact15049Starlight",
+          "calculationSupport": "stack",
+          "uidHandling": "conditional",
+          "targetElements": [
+            "氷"
+          ],
+          "targetDirectReactionId": "stellarConduct",
+          "reactionTargetsOnly": true,
+          "includeStandaloneReactionCrit": true,
+          "conditionInput": {
+            "min": 0,
+            "label": "星火",
+            "max": 2,
+            "unit": "点",
+            "type": "stack"
+          },
+          "stack": {
+            "default": 0,
+            "max": 2,
+            "min": 0
+          },
+          "valueByStack": {
+            "0": 0,
+            "2": 20,
+            "1": 20
+          },
+          "conditionInputActivates": true
+        }
+      ]
+    },
+    "15050": {
+      "onePiece": [],
+      "twoPiece": [
+        {
+          "id": "2pc_energy_recharge",
+          "category": "statBonus",
+          "applyTo": [
+            "energyRecharge"
+          ],
+          "unit": "percent",
+          "condition": "always",
+          "calculationSupport": "simple",
+          "uidHandling": "includedInUidStats",
+          "value": 20
+        }
+      ],
+      "fourPiece": [
+        {
+          "id": "4pc_skill_burst_damage",
+          "category": "damageBonus",
+          "applyTo": [
+            "skillDamageBonus",
+            "burstDamageBonus"
+          ],
+          "unit": "percent",
+          "condition": "always",
+          "calculationSupport": "simple",
+          "uidHandling": "conditional",
+          "value": 25
+        }
+      ]
+    }
+  },
+  "originalEffectTexts": {
+    "artifacts": {
+      "15049": {
+        "source": {
+          "url": "https://genshin.hoyoverse.com/ja/news/detail/168359",
+          "kind": "officialRelease"
+        },
+        "fourPiece": {
+          "originalText": "装備者が元素スキル、元素爆発を発動した時、または通常攻撃を行った時、「星火」を1点獲得する。これは最大2点まで所持できる。「星火」を所持している時、装備者は「不滅の光」を獲得し、与える氷元素ダメージの会心率+20%。このダメージが星反応ダメージであった場合、会心率が追加で+20%。装備者がフィールド上にいる時、3秒ごとに「星火」は1点クリアされる。「星火」がすべて消えると、「不滅の光」もクリアされる。",
+          "sourceRefs": [
+            "https://genshin.hoyoverse.com/ja/news/detail/168359"
+          ]
+        },
+        "nameJa": "創始の遺物",
+        "twoPiece": {
+          "originalText": "攻撃力+18%。",
+          "sourceRefs": [
+            "https://genshin.hoyoverse.com/ja/news/detail/168359"
+          ]
+        }
+      },
+      "15050": {
+        "source": {
+          "url": "https://genshin.hoyoverse.com/ja/news/detail/168359",
+          "kind": "officialRelease"
+        },
+        "fourPiece": {
+          "originalText": "装備者の元素スキルと元素爆発のダメージ+25%。",
+          "sourceRefs": [
+            "https://genshin.hoyoverse.com/ja/news/detail/168359"
+          ]
+        },
+        "nameJa": "遥天奉翠華引",
+        "twoPiece": {
+          "originalText": "元素チャージ効率+20%。",
+          "sourceRefs": [
+            "https://genshin.hoyoverse.com/ja/news/detail/168359"
+          ]
+        }
+      }
+    }
+  }
+}

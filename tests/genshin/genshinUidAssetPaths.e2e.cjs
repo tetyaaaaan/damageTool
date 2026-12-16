@@ -54,6 +54,15 @@ const valeriyAvatar = {
     talentIdList: [1371, 1372, 1373, 1374, 1375]
 };
 
+const artifactSlots = ["EQUIP_BRACER", "EQUIP_NECKLACE", "EQUIP_SHOES", "EQUIP_RING"];
+const releaseArtifacts = (itemIds, setNameTextMapHash) => itemIds.map((itemId, index) => ({
+    itemId,
+    reliquary: { level: 20 },
+    flat: { itemType: "ITEM_RELIQUARY", setNameTextMapHash, equipType: artifactSlots[index], rankLevel: 5 }
+}));
+const epochalAdvent = releaseArtifacts(["49513", "49523", "49533", "49543"], "888412587");
+const empyreanSojourn = releaseArtifacts(["50513", "50523", "50533", "50543"], "3803297027");
+
 const profileFixture = {
     playerInfo: { uid: "800000000", nickname: "Image fixture", level: 60, worldLevel: 8 },
     ttl: 0,
@@ -67,7 +76,14 @@ const profileFixture = {
         avatar("10000150", "", "11437", "15047", 7),
         { ...avatar("10000148", "", "11436", "15042", 8), skillLevelMap: { unmappedNormal: 9, unmappedSkill: 8, unmappedBurst: 7 } },
         { ...mityaAvatar, equipList: [weaponFixture, ...mityaAvatar.equipList.slice(1)] },
-        valeriyAvatar
+        valeriyAvatar,
+        { ...avatar("10000149", "", "15517", "15049", 10),
+            skillLevelMap: { 11495: 7, 11491: 9, 11492: 8 }, proudSkillExtraLevelMap: { 14939: 3, 14932: 3 },
+            talentIdList: [1491, 1492, 1493, 1494, 1495], equipList: [weapon("15517"), ...epochalAdvent] },
+        { ...avatar("10000147", "", "12517", "15050", 11),
+            skillLevelMap: { 11475: 6, 11471: 10, 11472: 9 }, proudSkillExtraLevelMap: { 14732: 3, 14739: 3 },
+            talentIdList: [1471, 1472, 1473, 1474, 1475], equipList: [weapon("12517"), ...empyreanSojourn] },
+        { ...avatar("10000020", "", "12438", "15050", 12), equipList: [weapon("12438"), ...empyreanSojourn] }
     ]
 };
 
@@ -198,9 +214,14 @@ async function main() {
         await waitFor(client, 'document.querySelectorAll(".genshin-uid-character-image").length === 1');
         await waitFor(client, 'document.querySelector(".genshin-uid-character-image")?.complete === true');
         await waitFor(client, 'document.getElementById("genshinUidMessage")?.dataset.type === "success"');
-        assert.deepEqual(await evaluate(client, '[...document.getElementById("genshinProfileCharacterSelect").options].map(option=>Number(option.value))'), [8, 9, 0, 1, 2, 6, 3, 7, 4, 5], "UID character list follows the shared implementation order");
+        assert.deepEqual(await evaluate(client, '[...document.getElementById("genshinProfileCharacterSelect").options].map(option=>Number(option.value))'), [10, 11, 8, 9, 0, 1, 2, 6, 3, 7, 12, 4, 5], "UID character list follows the shared implementation order");
 
         const cases = [
+            { index: 10, id: "10000149", name: "アナスターシャ", character: "10000149", weapon: "15517", artifact: "15049",
+                talents: { normal: 9, skill: 11, burst: 10 } },
+            { index: 11, id: "10000147", name: "ダニカ", character: "10000147", weapon: "12517", artifact: "15050",
+                talents: { normal: 10, skill: 12, burst: 9 } },
+            { index: 12, id: "10000020", name: "レザー", character: "10000020", weapon: "12438", artifact: "15050" },
             { index: 8, id: "10000136", name: "ミティヤ", character: "10000136", weapon: "14525", artifact: "15042" },
             { index: 9, id: "10000137", name: "バレリー", character: "10000137", weapon: "11501", artifact: "15042" },
             { index: 0, id: "10000140", name: "ヴォジャニーツァ", character: "10000140", weapon: "14524", artifact: "15047" },
@@ -252,6 +273,15 @@ async function main() {
             })()`);
             assert.equal(calculation.characterId, item.id, `${item.name} calculation uses selected UID identity`);
             assert.ok(calculation.results.length > 0 && calculation.results.some((value) => value > 0), `${item.name} produces a nonzero calculated hit`);
+            if (item.index >= 10) {
+                assert.equal(await evaluate(client, "window.__uidAssetCalcPayload.context.artifactSetIds[0]"), item.artifact);
+                assert.equal(await evaluate(client, "window.__uidAssetCalcPayload.context.effectiveStats.atk"), 1800);
+                assert.equal(await evaluate(client, "window.__uidAssetCalcPayload.context.effectiveStats.energyRecharge"), 120);
+                if (item.talents) {
+                    assert.deepEqual(await evaluate(client, "window.__uidAssetCalcPayload.calculationRequest.talentLevels"), item.talents);
+                    assert.equal(await evaluate(client, "window.__uidAssetCalcPayload.context.constellation"), 5);
+                }
+            }
             if (item.id === "10000136") {
                 const expected = { normal: 12, skill: 11, burst: 7 };
                 assert.deepEqual(await evaluate(client, "window.__uidAssetCalcPayload.calculationRequest.talentLevels"), expected);
@@ -320,7 +350,7 @@ async function main() {
                 await evaluate(client, 'document.getElementById("genshinReflectCharacter").click()');
                 await waitFor(client, 'document.getElementById("genshinSelectionDialog").open');
                 const ordered = await evaluate(client, '[...document.querySelectorAll("#genshinSelectionList [data-selection-id]")].map(e=>e.dataset.selectionId)');
-                assert.deepEqual(ordered.slice(0, 6), ["10000136","10000137","10000140","10000143","10000150","10000148"]);
+                assert.deepEqual(ordered.slice(0, 8), ["10000149","10000147","10000136","10000137","10000140","10000143","10000150","10000148"]);
                 assert.deepEqual(ordered, await evaluate(client, 'window.GenshinIdResolver.listCharacters().map(character=>character.id)'), "main modal uses the shared inventory order after reload");
                 assert.doesNotMatch(await evaluate(client, 'document.getElementById("genshinSelectionList").innerText'), /検証中|暫定仕様/);
                 await evaluate(client, 'document.querySelector(\'#genshinSelectionList [data-selection-id="10000143"]\').click()');
@@ -365,7 +395,7 @@ async function main() {
         await evaluate(client, '(() => {["Normal","Skill","Burst"].forEach((kind,index)=>{const field=document.getElementById(`genshin${kind}TalentLevel`);field.value=String(9-index);field.dispatchEvent(new Event("input",{bubbles:true}));});document.getElementById("genshinJsonCalcButtonBottom").click();})()');
         await waitFor(client, "Boolean(window.__uidAssetCalcPayload)");
         assert.deepEqual(await evaluate(client, "window.__uidAssetCalcPayload.calculationRequest.talentLevels"), { normal: 9, skill: 8, burst: 7 });
-        console.log("[genshin-uid-assets-e2e] PASS UID fixture -> resolver paths -> browser-loaded 7.0–7.2 images -> selected calculator identity");
+        console.log("[genshin-uid-assets-e2e] PASS UID fixture -> resolver paths -> browser-loaded 7.0–7.3 images -> selected calculator identity");
     } finally {
         try { client?.socket.close(); } catch {}
         if (browser && !browser.killed) {

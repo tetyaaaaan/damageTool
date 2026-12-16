@@ -24,7 +24,11 @@
         "/games/genshin/data/v2/version-transitions/7.0-to-7.1/weapons-currentcalc-batch2.json",
         "/games/genshin/data/v2/version-transitions/7.1-to-7.2/mitya-currentcalc.json",
         "/games/genshin/data/v2/version-transitions/7.1-to-7.2/valeriy-currentcalc.json",
-        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json"
+        "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/anastasya-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/danica-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/weapons-currentcalc.json",
+        "/games/genshin/data/v2/version-transitions/7.2-to-7.3/artifacts-currentcalc.json"
     ];
 
     const data = {
@@ -62,7 +66,7 @@
             const document = await response.json();
             const boundary = document?.statusDetails || document;
             if (document?.schemaVersion !== 1 || document?.status !== "candidatePrepared"
-                || document?.nonCanonical !== true || !["7.0", "7.1", "7.2"].includes(document?.targetGameVersion)
+                || document?.nonCanonical !== true || !["7.0", "7.1", "7.2", "7.3"].includes(document?.targetGameVersion)
                 || boundary?.canonical !== false || boundary?.verificationComplete !== false
                 || boundary?.runtimeConnected !== false || boundary?.failClosedCanonical !== true) return;
             if (Array.isArray(document.characters)) {
@@ -106,7 +110,7 @@
                     }
                 });
             }
-            ["characters", "characterTalents", "characterConstellations", "weapons", "weaponEffects"].forEach((key) => {
+            ["characters", "characterTalents", "characterConstellations", "weapons", "weaponEffects", "artifactSets", "artifactSetEffects"].forEach((key) => {
                 Object.entries(document[key] || {}).forEach(([id, value]) => {
                     if (!Object.prototype.hasOwnProperty.call(data[key], id)) {
                         data[key][id] = {
@@ -117,11 +121,11 @@
                     }
                 });
             });
-            ["characters", "weapons"].forEach((dataset) => {
+            Object.entries({ characters: "characters", weapons: "weapons", artifacts: "artifactSets" }).forEach(([dataset, displayDataset]) => {
                 if (!document.originalEffectTexts?.[dataset]) return;
                 data.originalEffectTexts[dataset] ||= {};
                 Object.entries(document.originalEffectTexts[dataset]).forEach(([id, value]) => {
-                    if (data[dataset][id]?.dataStatus === "provisional") data.originalEffectTexts[dataset][id] ??= value;
+                    if (data[displayDataset][id]?.dataStatus === "provisional") data.originalEffectTexts[dataset][id] ??= value;
                 });
             });
         } catch (error) {
@@ -247,6 +251,12 @@
         return findEntry(data.weaponEffects, id);
     }
 
+    function resolveArtifactSetIdByNameHash(nameHash) {
+        const hash = normalizeId(nameHash);
+        if (!hash) return "";
+        return Object.keys(data.artifactSets).find((id) => normalizeId(data.artifactSets[id]?.nameTextMapHash) === hash) || "";
+    }
+
     function resolveArtifactSet(id) {
         return findEntry(data.artifactSets, id);
     }
@@ -311,6 +321,7 @@
         resolveWeapon,
         resolveWeaponEffect,
         resolveArtifactSet,
+        resolveArtifactSetIdByNameHash,
         resolveArtifactSetEffect,
         resolveCharacterImagePath,
         resolveWeaponImagePath,

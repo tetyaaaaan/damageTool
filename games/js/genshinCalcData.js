@@ -39,6 +39,13 @@
         provisional72Weapon14525: "/games/genshin/data/v2/version-transitions/7.1-to-7.2/weapon14525-currentcalc.json"
     };
 
+    const PROVISIONAL_73_PATHS = {
+        provisional73Anastasya: "/games/genshin/data/v2/version-transitions/7.2-to-7.3/anastasya-currentcalc.json",
+        provisional73Danica: "/games/genshin/data/v2/version-transitions/7.2-to-7.3/danica-currentcalc.json",
+        provisional73Weapons: "/games/genshin/data/v2/version-transitions/7.2-to-7.3/weapons-currentcalc.json",
+        provisional73Artifacts: "/games/genshin/data/v2/version-transitions/7.2-to-7.3/artifacts-currentcalc.json"
+    };
+
     const DISPLAY_DATA_PATHS = {
         originalEffectTexts: "/games/genshin/data/original/effect-texts-ja.json",
         characterConstellations: "/games/genshin/data/character-constellations.json",
@@ -963,7 +970,10 @@
 
     function applyProvisional70Data(data, documents, warnings = [], targetVersion = "7.0") {
         const summary = { offered: 0, applied: 0, rejected: 0, skippedCanonical: 0, targets: {} };
-        const displayDatasets = new Set(["characters", "weapons", "characterTalents", "characterConstellations", "weaponEffects"]);
+        const displayDatasets = new Set([
+            "characters", "weapons", "characterTalents", "characterConstellations",
+            "weaponEffects", "artifactSets", "artifactSetEffects"
+        ]);
         const mark = (value, document, entityId) => {
             if (!value || typeof value !== "object" || Array.isArray(value)) return value;
             return {
@@ -997,14 +1007,14 @@
             [
                 "characters", "weapons", "characterTalents", "characterConstellations",
                 "talentScalings", "talentModifiers", "constellationModifiers",
-                "weaponEffects", "weaponModifiers"
+                "weaponEffects", "weaponModifiers", "artifactSets", "artifactSetEffects", "artifactSetModifiers"
             ].forEach((dataset) => mergeMissingMap(dataset, document[dataset], document));
-            ["characters", "weapons"].forEach((dataset) => {
+            Object.entries({ characters: "characters", weapons: "weapons", artifacts: "artifactSets" }).forEach(([dataset, displayDataset]) => {
                 if (!document.originalEffectTexts?.[dataset]) return;
                 data.originalEffectTexts ||= {};
                 data.originalEffectTexts[dataset] ||= {};
                 Object.entries(document.originalEffectTexts[dataset]).forEach(([id, value]) => {
-                    if (summary.targets[dataset + ":" + id] === "provisional") {
+                    if (summary.targets[displayDataset + ":" + id] === "provisional") {
                         data.originalEffectTexts[dataset][id] ??= value;
                     }
                 });
@@ -1122,7 +1132,7 @@
         if (cache) return cache;
         const warnings = [];
         const entries = await Promise.all(
-            Object.entries({ ...CALC_PATHS, ...DISPLAY_DATA_PATHS, ...PROVISIONAL_70_PATHS, ...PROVISIONAL_71_PATHS, ...PROVISIONAL_72_PATHS }).map(async ([key, path]) => [key, await fetchJson(key, path, warnings)])
+            Object.entries({ ...CALC_PATHS, ...DISPLAY_DATA_PATHS, ...PROVISIONAL_70_PATHS, ...PROVISIONAL_71_PATHS, ...PROVISIONAL_72_PATHS, ...PROVISIONAL_73_PATHS }).map(async ([key, path]) => [key, await fetchJson(key, path, warnings)])
         );
         const data = Object.fromEntries(entries);
         data.provisionalRuntimeSummary = applyProvisional70Data(data, [
@@ -1133,6 +1143,7 @@
         ], warnings);
         data.provisional71RuntimeSummary = applyProvisional71Data(data, [data.provisional71Vesna, data.provisional71Vodyanitsa, data.provisional71WeaponsBatch1, data.provisional71Weapon14524, data.provisional71WeaponsBatch2], warnings);
         data.provisional72RuntimeSummary = applyProvisional70Data(data, [data.provisional72Mitya, data.provisional72Valeriy, data.provisional72Weapon14525], warnings, "7.2");
+        data.provisional73RuntimeSummary = applyProvisional70Data(data, Object.keys(PROVISIONAL_73_PATHS).map((key) => data[key]), warnings, "7.3");
         data.canonicalRuntimeSummary = applyCanonicalRuntime(data, data.canonicalRuntime, warnings, data.versionBaseline, data.upstreamVersionHead);
         data.warnings = warnings.concat(validateCalcData(data));
         cache = data;

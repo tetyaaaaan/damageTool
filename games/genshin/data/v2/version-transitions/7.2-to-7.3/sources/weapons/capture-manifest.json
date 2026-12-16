@@ -1,0 +1,36 @@
+{
+  "version": "7.3.0",
+  "branch": "REL",
+  "revision": "R49816948",
+  "dataRevision": "D49815652",
+  "official": "https://genshin.hoyoverse.com/ja/news/detail/168359",
+  "records": [
+    {
+      "id": "12438",
+      "url": "https://gi.gachabase.net/weapons/12438/blazing-lionfang/release?lang=ja",
+      "file": "12438.txt",
+      "sha256": "55223508db960f617caa9d6ddcf50c182ce9d1d23459dbd3dcbef2c0ab772e91",
+      "iconSha256": "0f58d3f0ba24ea3173232f630a0174f9d046f3be66564983c6be5141282484c3",
+      "releaseStats": "12438-release-stats.json",
+      "releaseStatsSha256": "aa111f92c41decc386de9d6dc04f33e0a8b92ee9bcce52cc9e1c621e922aa8aa"
+    },
+    {
+      "id": "12517",
+      "url": "https://gi.gachabase.net/weapons/12517/springwater/release?lang=ja",
+      "file": "12517.txt",
+      "sha256": "d543725980ae03b24ae3e695f6f7aa04c16ca05d642e862136bc464e206b5dc7",
+      "iconSha256": "5858c995c84f16afaf770cd04ca81d08d182056711132480490f32f3bf79ed4b",
+      "releaseStats": "12517-release-stats.json",
+      "releaseStatsSha256": "fc8a7c5693b56e5fdd362fdb8189c4587d9b79cef5aa70fb2c9d5c6b8405dff0"
+    },
+    {
+      "id": "15517",
+      "url": "https://gi.gachabase.net/weapons/15517/silverdawn/release?lang=ja",
+      "file": "15517.txt",
+      "sha256": "466b5602210a61d1b9eca626af98a2370069367e47c39852b0b97938fa0714e2",
+      "iconSha256": "c9d1d847e4fbc7409e0f3a5bdc309590f187439d9af907a1973138d7526cbe60",
+      "releaseStats": "15517-release-stats.json",
+      "releaseStatsSha256": "751e17c088d85b308815aa8efabf4e2689b59843946989bc6ad16cb22ce827b5"
+    }
+  ]
+}
